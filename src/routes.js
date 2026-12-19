@@ -50,7 +50,7 @@ export const routes = [
         ['(a) Caddy zum Start, Bahn zurück', 'Sa Caddy hin, So zurück. Caddy 2 × 95 min; So Riedlingen → Donaueschingen ca. 1:45 h, 0 Umstiege {g}geschätzt{/g}, Sonntagstakt {u}unsicher{/u}; Räder 0 €; Parken in Donaueschingen: Betreiber, Preis, Nachtregel {u}nicht gefunden{/u}'],
         ['(b) Caddy zum Ziel, Bahn zum Start', 'Sa Caddy nach Riedlingen, Zug zum Start. Caddy 2 × 154 min; Bahn ca. 1:45 h {g}geschätzt{/g}; Räder 0 € (Sa); Parken in Riedlingen {u}nicht gefunden{/u}'],
         ['(c) ohne Caddy', 'Sa hin ca. 1:20 h, 0 Umstiege; So zurück ca. 3:15 h, 1 Umstieg {g}geschätzt{/g}, Sonntagstakt {u}unsicher{/u}; Räder 0 € (Sa, So)'],
-        ['(d) Vorschlag: Fr abends mit dem Caddy zum Start', 'Fr nach Ankunft der Eltern Caddy nach Donaueschingen, dort übernachten, Sa früh losradeln; So wie (a) zurück. Nutzen: früher Start, kein volles Radabteil am Feiertagmorgen. Aufwand: Nacht in Donaueschingen extra ({u}nicht recherchiert{/u}), Parken 2 Nächte ({u}Regeln unbekannt{/u}). Möglich, wenn früher Start wichtig ist {u}Einschätzung{/u}'],
+        ['(d) Vorschlag: Fr abends mit dem Caddy zum Start', 'Fr nach Ankunft der Eltern Caddy nach Donaueschingen, dort übernachten, Sa früh losradeln; So wie (a) zurück. Nutzen: früher Start, kein volles Radabteil am Feiertagsmorgen. Aufwand: Nacht in Donaueschingen extra ({u}nicht recherchiert{/u}), Parken 2 Nächte ({u}Regeln unbekannt{/u}). Möglich, wenn früher Start wichtig ist {u}Einschätzung{/u}'],
       ],
     },
     unterkunft: [
@@ -355,17 +355,17 @@ export const mama = {
       f('So abends', 'Riedlingen → Offenburg, alle drei', 154, 'riedlingen', 'offenburg'),
     ],
     orte: [
-      { wann: 'Start · Sa vormittag', ort: 'Donaueschingen', ideen: [
+      { wann: 'Start · Sa Vormittag', ort: 'Donaueschingen', ideen: [
         ['Donauquelle und Schlosspark: frei zugänglich, Abschied am Start', 'https://www.schwarzwald-tourismus.info/schwarzwald/staedte/der-perfekte-tag/donaueschingen'],
         ['Museum Art.Plus: Fr–So und Feiertag 11–17 Uhr, Eintritt frei → Sa und So offen', 'https://www.museum-art-plus.com/en/your-visit/'],
         ['Fürstenberg Bräustüble: täglich 11–23 Uhr; Brauereiführung, Termine {u}nicht gefunden{/u}', 'https://www.fuerstenberg-beer.com/brewing-and-beer-culture/braeustueble'],
       ] },
-      { wann: 'Mitte · Sa nachmittag, So vormittag', ort: 'Beuron, Fridingen, Sigmaringen', ideen: [
+      { wann: 'Mitte · Sa Nachmittag, So Vormittag', ort: 'Beuron, Fridingen, Sigmaringen', ideen: [
         ['Knopfmacherfelsen: Aussicht ins Durchbruchstal, großer Parkplatz, Berghaus-Café; 14 min ab Beuron', 'https://lgrbwissen.lgrb-bw.de/printpdf/24702'],
         ['Erzabtei Beuron: Klosterkirche und Gnadenkapelle; laut ADAC täglich 5–20 Uhr {u}unsicher{/u}', 'https://maps.adac.de/poi/erzabtei-beuron-beuron'],
-        ['Schloss Sigmaringen (So vormittag): 2026 ab 10.3. täglich 9:30–17:30 Uhr → So wahrscheinlich offen {u}2027 unsicher{/u}', 'https://www.hohenzollern-schloss.de/en/information-for-visitors'],
+        ['Schloss Sigmaringen (So Vormittag): 2026 ab 10.3. täglich 9:30–17:30 Uhr → So wahrscheinlich offen {u}2027 unsicher{/u}', 'https://www.hohenzollern-schloss.de/en/information-for-visitors'],
       ] },
-      { wann: 'Ziel · So nachmittag', ort: 'Riedlingen', ideen: [
+      { wann: 'Ziel · So Nachmittag', ort: 'Riedlingen', ideen: [
         ['Heuneburg – Keltenstadt Pyrene (15 min): 2026 Di–So und Feiertag 10–17 Uhr ab 1.4. → So wahrscheinlich offen {u}2027 unsicher{/u}', 'https://www.heuneburg-pyrene.de/fileadmin/Broschueren/Veranstaltungen_2026/Heuneburg_SSG_WB_Jahresprogramm_2026_260225_Web_geschuetzt.pdf'],
         ['Altstadt und Museum „Schöne Stiege“: So 14–17 Uhr, „vorübergehend geschlossen“ gemeldet {u}unsicher{/u}', 'https://whichmuseum.com/museum/museum-beautiful-staircase-riedlingen-31584/opening-hours'],
         ['Wimsener Höhle bei Zwiefalten: laut ADAC täglich 10–18 Uhr {u}unsicher{/u}', 'https://maps.adac.de/poi/wimsener-hoehle-reutlingen'],
@@ -384,17 +384,17 @@ export const mama = {
       f('So abends', 'Walheim → Offenburg, alle drei', 109, 'walheim', 'offenburg'),
     ],
     orte: [
-      { wann: 'Start · Sa vormittag', ort: 'Bad Wildbad', ideen: [
+      { wann: 'Start · Sa Vormittag', ort: 'Bad Wildbad', ideen: [
         ['Baumwipfelpfad Schwarzwald: Mai–Okt ca. 9:30–18 Uhr {u}Quellen widersprechen sich{/u} → Sa wahrscheinlich offen', 'https://treetop-walks.com/schwarzwald/en/treetop-walk/visitor-information/'],
         ['Sommerbergbahn ab Uhlandplatz, unter 10 min hinauf; Fahrplan {u}nicht gefunden{/u}', 'https://www.bad-wildbad.de/en/sommerberg-funicular-railway'],
         ['Palais Thermal: Feiertag 10–22 Uhr laut Verzeichnis → Sa wahrscheinlich offen; ab 12 Jahren', 'https://bad-wildbad.de/en/palais-thermal'],
       ] },
-      { wann: 'Mitte · Sa nachmittag, So vormittag', ort: 'Pforzheim, Maulbronn', ideen: [
+      { wann: 'Mitte · Sa Nachmittag, So Vormittag', ort: 'Pforzheim, Maulbronn', ideen: [
         ['Gasometer Pforzheim (360°-Panorama): täglich 10–18 Uhr, auch Feiertage → Sa und So offen', 'https://www.museum.de/museen/gasometer-pforzheim'],
         ['Schmuckmuseum Pforzheim: nur Mi–So {u}Feiertag unsicher{/u}', 'https://www.schmuckmuseum.de/en'],
         ['Kloster Maulbronn (UNESCO): März–Okt täglich 9:30–17:30 Uhr → So offen', 'https://tourispo.de/sehenswuerdigkeit/kloster-maulbronn_preise-und-oeffnungszeiten.html'],
       ] },
-      { wann: 'Ziel · So nachmittag', ort: 'Walheim, Besigheim', ideen: [
+      { wann: 'Ziel · So Nachmittag', ort: 'Walheim, Besigheim', ideen: [
         ['Altstadt Besigheim an der Enzmündung, Weinkanzel am Niedernberg: frei zugänglich', 'https://www.ich-geh-wandern.de/die-enz-muendung-und-die-weinkanzel-am-niedernberg-besigheim'],
         ['Hessigheimer Felsengärten („Schwäbische Dolomiten“), Weinstuben: frei zugänglich', 'https://de.wikivoyage.org/wiki/Hessigheim'],
       ] },
@@ -412,16 +412,16 @@ export const mama = {
       f('So abends', 'Tübingen → Offenburg, alle drei', 107, 'tuebingen', 'offenburg'),
     ],
     orte: [
-      { wann: 'Start · Sa vormittag', ort: 'Villingen-Schwenningen', ideen: [
+      { wann: 'Start · Sa Vormittag', ort: 'Villingen-Schwenningen', ideen: [
         ['Schwenninger Moos mit Neckarursprung: rund um die Uhr frei, Rundweg 3,5 km', 'https://www.villingen-schwenningen.de/en/tourism-experience/experience-vs/places-of-interest/city-district-schwenningen/'],
         ['Franziskanermuseum Villingen: So und Feiertag 11–17 Uhr, Sa 13–17 Uhr → Sa offen, ab wann {u}unsicher{/u}', 'https://www.museum.de/en/museen/franziskanermuseum'],
       ] },
-      { wann: 'Mitte · Sa nachmittag, So vormittag', ort: 'Rottweil, Sulz, Horb', ideen: [
+      { wann: 'Mitte · Sa Nachmittag, So Vormittag', ort: 'Rottweil, Sulz, Horb', ideen: [
         ['Testturm Rottweil, Aussichtsplattform: Fr–So und Feiertag 10–18 Uhr {u}nicht vom Betreiber bestätigt{/u}', 'https://testturm.tkelevator.com/global-en/your-visit/'],
         ['Wasserschloss Glatt: April–Okt Sa, So, Feiertag 11–18 Uhr → Sa und So offen', 'https://whichmuseum.com/museum/wasserschloss-glatt-sulz-am-neckar-28608/opening-hours'],
         ['Horb am Neckar: Fachwerk und Stadtmauer, frei zugänglich', 'https://de.wikivoyage.org/wiki/Neckartal-Radweg'],
       ] },
-      { wann: 'Ziel · So nachmittag', ort: 'Tübingen', ideen: [
+      { wann: 'Ziel · So Nachmittag', ort: 'Tübingen', ideen: [
         ['Museum Alte Kulturen im Schloss Hohentübingen: Mi–So 10–17 Uhr → So offen', 'https://www.unimuseum.uni-tuebingen.de/de/meta/besuchen'],
         ['Stocherkahnfahrt: öffentlich Mai–September; ob schon am 2.5. {u}unsicher{/u}', 'https://www.mvp.de/tuebingen/entdecken/stocherkahnfahrten-in-tuebingen/'],
         ['Kloster Bebenhausen (15 min): Kloster ohne Führung, Führungen So 14 und 15 Uhr → So offen', 'https://kloster-bebenhausen.de/en/visitor-information'],
@@ -439,15 +439,15 @@ export const mama = {
       f('So nachm.', 'Kehl → Offenburg', 19, 'kehl', 'offenburg'),
     ],
     orte: [
-      { wann: 'Start · Sa vormittag', ort: 'Freudenstadt, Alpirsbach', ideen: [
+      { wann: 'Start · Sa Vormittag', ort: 'Freudenstadt, Alpirsbach', ideen: [
         ['Großer Marktplatz Freudenstadt', 'https://www.wildganz.com/radfernweg/kinzigtal-radweg'],
         ['Kloster Alpirsbach: April–Okt, So/Feiertag ab 11 Uhr {u}Quellen widersprechen sich{/u}', 'https://www.kloster-alpirsbach.de/en/visitor-information'],
       ] },
-      { wann: 'Mitte · Sa nachmittag, So vormittag', ort: 'Hausach, Wolfach', ideen: [
+      { wann: 'Mitte · Sa Nachmittag, So Vormittag', ort: 'Hausach, Wolfach', ideen: [
         ['Dorotheenhütte Wolfach (Glashütte, Glasmuseum, Café): Mi–So und Feiertag 10–16 Uhr → Sa und So offen', 'https://www.dorotheenhuette.info/en/praktische-infos/oeffnungszeiten'],
         ['Freilichtmuseum Vogtsbauernhof Gutach: 2026 täglich 9–18 Uhr (22.3.–1.11.) → Sa und So wahrscheinlich offen {u}2027 unsicher{/u}', 'https://microsites.bahn.de/regional-de/regionen/baden-wuerttemberg/ausflugstipps/kultur/freilichtmuseum_vogtsbauernhof'],
       ] },
-      { wann: 'Ziel · So nachmittag', ort: 'Gengenbach, Kehl', ideen: [
+      { wann: 'Ziel · So Nachmittag', ort: 'Gengenbach, Kehl', ideen: [
         ['Altstadt Gengenbach an der Strecke', 'https://de.wikipedia.org/wiki/Gengenbach'],
         ['Kehl: über die Rheinbrücke nach Straßburg {u}Einschätzung, ohne Quelle{/u}', 'https://de.wikipedia.org/wiki/Kehl'],
       ] },
@@ -463,15 +463,15 @@ export const mama = {
       f('So abends', 'Rastatt → Offenburg, alle drei', 42, 'rastatt', 'offenburg'),
     ],
     orte: [
-      { wann: 'Start · Sa vormittag', ort: 'Ruhestein', ideen: [
+      { wann: 'Start · Sa Vormittag', ort: 'Ruhestein', ideen: [
         ['Nationalparkzentrum Ruhestein: Di–So und Feiertag 10–18 Uhr {u}Quellen widersprechen sich{/u}', 'https://www.schwarzwald-tourismus.info/attraktionen/nationalparkzentrum-ruhestein-6df3b9881e'],
         ['Spaziergang zum Wildsee; im Winter teils gesperrt, Ende April {u}unsicher{/u}', 'https://www.ich-geh-wandern.de/vom-nationalparkzentrum-ruhestein-zum-wildsee-nationalpark-schwarzwald'],
       ] },
-      { wann: 'Mitte · Sa nachmittag, So vormittag', ort: 'Forbach, Gernsbach', ideen: [
+      { wann: 'Mitte · Sa Nachmittag, So Vormittag', ort: 'Forbach, Gernsbach', ideen: [
         ['Holzbrücke Forbach, frei zugänglich', 'https://de.wikivoyage.org/wiki/Tour_de_Murg'],
         ['Schloss Eberstein über Gernsbach; Zeiten {u}nicht recherchiert{/u}', 'https://de.wikivoyage.org/wiki/Tour_de_Murg'],
       ] },
-      { wann: 'Ziel · So nachmittag', ort: 'Rastatt', ideen: [
+      { wann: 'Ziel · So Nachmittag', ort: 'Rastatt', ideen: [
         ['Schloss Favorite: Saison ab Mitte März, nur mit Führung, Zeiten {u}unsicher{/u}; Garten frei', 'https://www.schloss-favorite-rastatt.de/en/visitor-information'],
         ['Residenzschloss Rastatt: Führungen April–Okt Do–So und Feiertag 14, 15, 16 Uhr {u}Quellen widersprechen sich{/u}', 'https://tourispo.de/schloss-burg/residenzschloss-rastatt_preise-und-oeffnungszeiten.html'],
       ] },
@@ -487,15 +487,15 @@ export const mama = {
       f('So abends', 'Waldshut → Offenburg, alle drei', 116, 'waldshut', 'offenburg'),
     ],
     orte: [
-      { wann: 'Start · Sa vormittag', ort: 'Hinterzarten, Titisee', ideen: [
+      { wann: 'Start · Sa Vormittag', ort: 'Hinterzarten, Titisee', ideen: [
         ['Schwarzwälder Skimuseum: Feiertag 12–17 Uhr laut Verzeichnis {u}unsicher{/u}', 'https://whichmuseum.com/museum/schwarzwalder-skimuseum-im-hugenhof-hinterzarten-32335/opening-hours'],
         ['Titisee: Rundfahrt (25 min) oder Boot mieten; Saisonbeginn {u}nicht gefunden{/u}', 'https://www.hochschwarzwald.de/attraktionen/bootsvermietung-rundfahrten-titisee-f15475eacc'],
       ] },
-      { wann: 'Mitte · Sa nachmittag, So vormittag', ort: 'Stühlingen, Blumberg', ideen: [
+      { wann: 'Mitte · Sa Nachmittag, So Vormittag', ort: 'Stühlingen, Blumberg', ideen: [
         ['Sauschwänzlebahn: Saison 2026 ab 25.4.; 2027 {u}unsicher{/u}', 'https://www.festivalsindeutschland.de/festival/sauschwaenzlebahn-blumberg'],
         ['Unterlauf der Wutach mit Stühlingen, Eggingen, Wutöschingen; Ideen vor Ort {u}nicht recherchiert{/u}', 'https://wikipedia.com/wiki/Wutach_River'],
       ] },
-      { wann: 'Ziel · So nachmittag', ort: 'Waldshut-Tiengen', ideen: [
+      { wann: 'Ziel · So Nachmittag', ort: 'Waldshut-Tiengen', ideen: [
         ['Altstadt Waldshut mit Kaiserstraße: frei zugänglich', 'https://de.wikivoyage.org/wiki/Waldshut'],
         ['Tiengen: Storchenturm, Schloss, Altstadt jederzeit frei zugänglich', 'https://familienausflug.info/ausflugsziel/historische-altstadt-tiengen'],
       ] },

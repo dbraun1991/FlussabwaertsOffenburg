@@ -1,6 +1,6 @@
 # 0014: Rechtschreibprüfung von Seite und Recherche
 
-Status: Agent Ready · Value: 8 · Stand: 2026-12-19
+Status: Umgesetzt · Value: 8 · Stand: 2026-12-19
 Quelle: Diktat 2026-12-19
 Berührt: index.html, src/routes.js, src/main.js, docs/recherche/*.md, README.md, docs/ideas/README.md
 Konflikte: –
@@ -32,4 +32,50 @@ Einmal alle deutschen Texte, die Menschen lesen, auf Rechtschreibung, Grammatik 
 
 ## Umsetzung
 
-(trägt der Runner ein)
+Runner, 2026-12-19.
+
+**Werkzeug:** `hunspell` ist nicht installiert, `aspell` hat kein deutsches Wörterbuch. Darum wurde
+von Hand geprüft, mit zwei Hilfen:
+
+1. Ein Musterskript über alle geprüften Dateien. Es sucht nach „60km“, „ - “ als Strich, „ca“ ohne
+   Punkt, geraden Anführungszeichen, Leerzeichen vor Satzzeichen, doppelten Wörtern, ae/oe/ue,
+   „z.B.“ und Co., „...“ und Zahlbereichen mit Bindestrich statt „–“. Ergebnis: nur Fehlalarme
+   (URLs, Dateinamen, Code, Eigennamen wie „Donaueschingen“).
+2. Eine Wortliste (2165 verschiedene Wörter): Die 1228 seltenen (höchstens 2×) und danach die häufigen
+   wurden einzeln durchgesehen. Ergebnis: kein falsch geschriebenes Wort.
+
+Dazu wurden `logistik.md`, `mama-road-assistance.md` und `README.md` ganz gelesen.
+`flussradtouren.md`, `index.html` und `src/routes.js` waren in diesem Lauf schon gelesen.
+
+**Korrekturen (Datei, alt → neu):**
+
+- `src/routes.js`, `docs/recherche/logistik.md`: „Feiertagmorgen“ → „Feiertagsmorgen“ (1× + 3×, Fugen-s wie
+  „Feiertagstakt“).
+- `src/routes.js` (25×), `docs/recherche/mama-road-assistance.md` (15×): „Sa vormittag / Sa nachmittag /
+  So vormittag / So nachmittag“ → „Sa Vormittag …“ (Tageszeit nach Wochentag groß, wie „heute
+  Vormittag“; vorher uneinheitlich neben „Sa Mittag“). Adverbien wie „Sa früh“, „So mittags“ bleiben.
+- `docs/recherche/logistik.md`: „der Caddy fährt ohnehin nach Villingen und fährt von dort zurück“ →
+  „… und von dort zurück“ (doppeltes Verb).
+- `docs/recherche/mama-road-assistance.md`:
+  - „Altstadt mit Bach-durchflossener Kaiserstraße“ → „Altstadt mit der von einem Bach durchflossenen Kaiserstraße“
+  - „Ob nur mit Führung, widersprechen sich die Quellen.“ → „Ob man es nur mit Führung besichtigen kann,
+    ist in den Quellen widersprüchlich.“
+  - „… und Heuneburg haben … an beiden Tagen offen“ → „… sind … an beiden Tagen geöffnet“
+  - „Feiertage 10–17 laut Verzeichnis“ → „Feiertage 10–17 Uhr laut Verzeichnis“; Alpirsbach „10–17:30,
+    So/Feiertag 11–17:30“ → mit „Uhr“
+  - „Ob am So 2.5. schon öffentliche Fahrten sind“ → „… stattfinden“
+  - „Kinder unter 12 nicht erlaubt“ → „Kinder unter 12 Jahren haben keinen Zutritt“
+- `src/main.js`: Filtertext „innerhalb 60 min“ → „innerhalb von 60 min“.
+
+**Ohne Befund:** `index.html`, `README.md`, `docs/recherche/flussradtouren.md`. Radweg-Namen sind im
+Fließtext einheitlich (Donauradweg, Enztalradweg, Neckartal-Radweg, Kinzigtal-Radweg); abweichende
+Schreibweisen stehen nur in Quellentiteln und bleiben.
+
+**Nicht geändert (bewusst):** „Rechne mit Höhenmetern …“ in `flussradtouren.md` (Duzform, aber korrekt).
+Inhaltlicher Widerspruch in `mama-road-assistance.md`: „Mama fährt … alle zum Start“ gegenüber der Annahme
+„die langen Fahrten fährt einer von uns“. Das ist keine Rechtschreibung, darum offen gelassen
+(Hauptsitzung: ggf. neue Idee).
+
+**Test:** `npm run build` grün. In `routes.js` sind 117 `{g}`/`{u}`-Marker geöffnet und 117 geschlossen,
+nichts verschachtelt. Die Seite headless gerendert: 6 Mama-Blöcke, 6 Sidebar-Routen, Karte vollständig,
+keine rohen Marker im DOM. Keine Links geändert.

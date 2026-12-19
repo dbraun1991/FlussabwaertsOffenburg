@@ -261,7 +261,7 @@ document.getElementById('legende').innerHTML = routes.map((r) =>
       ebenen[r.id].forEach((l) => l.setStyle({ opacity: weg ? 0.2 : 0.9, fillOpacity: weg ? 0.2 : 1 }));
     });
     info.textContent = max > 0
-      ? `${routes.length - aus.length} von ${routes.length} Routen innerhalb ${max} min; ausgegraut: ${aus.map((id) => routes.find((r) => r.id === id).name).join(', ') || 'keine'}`
+      ? `${routes.length - aus.length} von ${routes.length} Routen innerhalb von ${max} min; ausgegraut: ${aus.map((id) => routes.find((r) => r.id === id).name).join(', ') || 'keine'}`
       : '';
   };
   document.querySelectorAll('#filter-auto input').forEach((i) => i.addEventListener('change', () => anwenden(Number(i.value))));

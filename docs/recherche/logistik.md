@@ -104,7 +104,7 @@ Sigmaringen (volle Züge möglich, Sonntagstakt unsicher). Plan B: (a), dann sit
 1:45 h im Zug und fährt mit dem Caddy zurück nach Offenburg.
 
 **(d) Fr abends zum Start, bewertet:** Nutzen: Sa früh ohne Zugfahrt losradeln, kein volles
-Radabteil am Feiertagmorgen; bei 60 km am ersten Tag wichtiger als bisher bei 45 km. Aufwand: eine
+Radabteil am Feiertagsmorgen; bei 60 km am ersten Tag wichtiger als bisher bei 45 km. Aufwand: eine
 zusätzliche Nacht (Fr → Sa) in Donaueschingen, Fahrt am Fr nach der Ankunft der Eltern, Parken für
 zwei Nächte (Regeln unbekannt). Möglich, wenn ein früher Start wichtig ist (Einschätzung, ohne Quelle).
 
@@ -137,7 +137,7 @@ weniger (Entfernung Pforzheim–Niefern **nicht gefunden**).
 Samstagmorgen. Wer ohne Auto fahren will: (c), mit je ca. 2 h und 2–3 Umstiegen an beiden Tagen.
 
 **(d) Fr abends zum Start, bewertet:** Passt zu (a). Nutzen: Sa früh und ausgeruht an den Anstieg
-zur Quelle, ohne Zugfahrt mit 2 Umstiegen am Feiertagmorgen. Aufwand: eine Nacht in Bad Wildbad
+zur Quelle, ohne Zugfahrt mit 2 Umstiegen am Feiertagsmorgen. Aufwand: eine Nacht in Bad Wildbad
 extra (nicht recherchiert), Parken für zwei Nächte (Regeln unbekannt), und am So die Bahnfahrt
 zurück zum Caddy (ca. 1:45 h, Schätzung).
 
@@ -173,7 +173,7 @@ lange Bahnfahrt mit zwei Umstiegen bis Offenburg angewiesen. Wer ohne Auto fahre
 Rückfahrt ab Tübingen über Horb und Freudenstadt.
 
 **(d) Fr abends zum Start, bewertet:** Passt gut zu (a), denn der Caddy fährt ohnehin nach Villingen
-und fährt von dort zurück nach Offenburg. Nutzen: Sa früh starten, beide Tage (je ca. 55 km) werden entspannter. Aufwand: eine zusätzliche Nacht in Villingen (nicht recherchiert) und ca. 18 €
+und von dort zurück nach Offenburg. Nutzen: Sa früh starten, beide Tage (je ca. 55 km) werden entspannter. Aufwand: eine zusätzliche Nacht in Villingen (nicht recherchiert) und ca. 18 €
 Parken statt 12 €. Sinnvoll, wenn die Eltern Fr nach der Ankunft keine Hilfe mehr brauchen
 (Einschätzung, ohne Quelle).
 
@@ -231,7 +231,7 @@ Radtage Sa 1.5. (Feiertag) und So 2.5.; die Räder fahren an beiden Tagen gratis
 
 | Route | Nutzen | Aufwand | Bewertung (Einschätzung) |
 |---|---|---|---|
-| Donau | Sa früh starten, kein volles Radabteil am Feiertagmorgen | Nacht in Donaueschingen extra; Parken 2 Nächte (Regeln unbekannt) | möglich, wenn früher Start wichtig ist |
+| Donau | Sa früh starten, kein volles Radabteil am Feiertagsmorgen | Nacht in Donaueschingen extra; Parken 2 Nächte (Regeln unbekannt) | möglich, wenn früher Start wichtig ist |
 | Enz | Sa früh und ausgeruht an den Anstieg zur Quelle, keine 2 Umstiege am Sa | Nacht in Bad Wildbad extra; am So ca. 1:45 h Zug zurück zum Caddy | passt zu (a) |
 | Neckar | Sa früh starten, beide Tage entspannter | Nacht in Villingen extra; Parken ca. 18 € statt 12 € | passt gut zu (a) |
 | Kinzig (Ersatz) | Sa ohne Zug starten | Caddy muss am So aus Freudenstadt geholt werden (ca. 1:30 h Zug + 51 min) | lohnt kaum |

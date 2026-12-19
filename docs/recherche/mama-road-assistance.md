@@ -70,7 +70,7 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
 | So abends | Riedlingen → Offenburg (alle drei) | [154 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.1527%2C9.4735%3B48.4761%2C7.9448) |
 
 
-**Am Startort Donaueschingen (Sa vormittag):**
+**Am Startort Donaueschingen (Sa Vormittag):**
 
 - **Donauquelle und Schlosspark:** Die Quelle ist der natürliche Startpunkt eines Stadtrundgangs; vom
   Quelltopf führt ein Weg durch den Schlosspark ([Schwarzwald Tourismus: der perfekte Tag in Donaueschingen](https://www.schwarzwald-tourismus.info/schwarzwald/staedte/der-perfekte-tag/donaueschingen)).
@@ -84,7 +84,7 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
   **nicht gefunden** ([Fürstenberg: Bräustüble](https://www.fuerstenberg-beer.com/brewing-and-beer-culture/braeustueble),
   [Brauereiführung](https://www.fuerstenberg-beer.com/brewing-and-beer-culture/brewery-tour)).
 
-**In der Mitte: Tuttlingen, Beuron, Sigmaringen (Sa nachmittag, So vormittag):**
+**In der Mitte: Tuttlingen, Beuron, Sigmaringen (Sa Nachmittag, So Vormittag):**
 
 - **Knopfmacherfelsen bei Fridingen:** Aussichtspunkt hoch über dem Durchbruchstal, großer Parkplatz
   direkt daneben, Berghaus Knopfmacher (Café/Restaurant) nebenan; gegenüber Burg Wildenstein
@@ -97,11 +97,11 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
 - **Haus der Natur Obere Donau** (Infozentrum im alten Bahnhof Beuron): Öffnungszeiten für 2026/27
   **nicht gefunden**, Feiertagsöffnung nur für Fronleichnam belegt — **unsicher**
   ([Geopark Schwäbische Alb](https://www.geopark-alb.de/en/experience-geopark/info-centres/detail/haus-der-natur)).
-- **Schloss Sigmaringen** (So vormittag, vor dem Mittagstreffen): 2026 ab 10.3. täglich 9:30–17:30 Uhr
+- **Schloss Sigmaringen** (So Vormittag, vor dem Mittagstreffen): 2026 ab 10.3. täglich 9:30–17:30 Uhr
   ([Hohenzollern: Besucherinfo](https://www.hohenzollern-schloss.de/en/information-for-visitors)). → Am **So 2.5.
-  sehr wahrscheinlich offen** (Saisonplan 2027 **unsicher**). Ob nur mit Führung, widersprechen sich die Quellen.
+  sehr wahrscheinlich offen** (Saisonplan 2027 **unsicher**). Ob man es nur mit Führung besichtigen kann, ist in den Quellen widersprüchlich.
 
-**Am Zielort Riedlingen (So nachmittag):**
+**Am Zielort Riedlingen (So Nachmittag):**
 
 - **Altstadt Riedlingen** und Museum „Schöne Stiege“: Fr/Sa 15–17, So 14–17 Uhr; eine Quelle meldet
   „vorübergehend geschlossen“ — **unsicher** ([whichmuseum](https://whichmuseum.com/museum/museum-beautiful-staircase-riedlingen-31584/opening-hours)).
@@ -135,7 +135,7 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
 | So nachmittags | Vaihingen → Walheim | [29 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.9320%2C8.9570%3B49.0147%2C9.1513) (direkt Pforzheim → Walheim [51 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.8920%2C8.7050%3B49.0147%2C9.1513)) |
 | So abends | Walheim → Offenburg (alle drei) | [109 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=49.0147%2C9.1513%3B48.4761%2C7.9448) |
 
-**Am Startort Bad Wildbad (Sa vormittag):**
+**Am Startort Bad Wildbad (Sa Vormittag):**
 
 - **Baumwipfelpfad Schwarzwald** auf dem Sommerberg: ganzjährig bis auf wenige Tage; Mai–Okt
   9:30–18 Uhr laut einem Portal, ältere Quelle sagt Mai–Sep bis 19 Uhr — **unsicher**
@@ -145,18 +145,18 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
   ([Bad Wildbad: Sommerbergbahn](https://www.bad-wildbad.de/en/sommerberg-funicular-railway)) — **unsicher**.
 - **Palais Thermal** (historisches Thermalbad): Feiertag 10–22 Uhr laut Verzeichnissen, nicht von der
   offiziellen Seite ([tourispo](https://www.tourispo.de/therme/palais-thermal_preise-und-oeffnungszeiten.html),
-  [Bad Wildbad](https://bad-wildbad.de/en/palais-thermal)). → **Sa 1.5. wahrscheinlich offen**; Kinder unter 12 nicht erlaubt.
+  [Bad Wildbad](https://bad-wildbad.de/en/palais-thermal)). → **Sa 1.5. wahrscheinlich offen**; Kinder unter 12 Jahren haben keinen Zutritt.
 
-**In der Mitte: Pforzheim und Maulbronn (Sa nachmittag, So vormittag):**
+**In der Mitte: Pforzheim und Maulbronn (Sa Nachmittag, So Vormittag):**
 
 - **Gasometer Pforzheim** (360°-Panorama): täglich 10–18 Uhr, auch an Feiertagen außer 24./31.12.
   ([museum.de](https://www.museum.de/museen/gasometer-pforzheim)). → **Sa 1.5. und So 2.5. offen** (Angabe von 2025).
-- **Schmuckmuseum Pforzheim:** seit Kurzem nur Mi–So (Personalmangel); Feiertage 10–17 laut
+- **Schmuckmuseum Pforzheim:** seit Kurzem nur Mi–So (Personalmangel); Feiertage 10–17 Uhr laut
   Verzeichnis ([Schmuckmuseum](https://www.schmuckmuseum.de/en)). → Sa 1.5. und So 2.5. **wahrscheinlich offen, unsicher**.
 - **Kloster Maulbronn** (UNESCO-Welterbe): März–31. Okt. Mo–So und Feiertag 9:30–17:30 Uhr
   ([tourispo](https://tourispo.de/sehenswuerdigkeit/kloster-maulbronn_preise-und-oeffnungszeiten.html)). → **So 2.5. offen** (Angabe von 2023/2024).
 
-**Am Zielort Walheim / Besigheim (So nachmittag):**
+**Am Zielort Walheim / Besigheim (So Nachmittag):**
 
 - **Altstadt Besigheim** direkt neben der Mündung: eines der am besten erhaltenen mittelalterlichen
   Stadtbilder Süddeutschlands, Weinkanzel am Niedernberg mit Blick über die Weinberge
@@ -186,7 +186,7 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
 | So mittags | Horb → Tübingen | [32 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4450%2C8.6900%3B48.5160%2C9.0560) (direkt Sulz → Tübingen [36 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.3623%2C8.6316%3B48.5160%2C9.0560)) |
 | So abends | Tübingen → Offenburg (alle drei) | [107 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.5160%2C9.0560%3B48.4761%2C7.9448) |
 
-**Am Startort Villingen-Schwenningen (Sa vormittag):**
+**Am Startort Villingen-Schwenningen (Sa Vormittag):**
 
 - **Schwenninger Moos mit Neckarursprung:** rund um die Uhr frei zugänglich, Rundweg 3,5 km mit
   Infotafeln ([Villingen-Schwenningen: Stadtbezirk Schwenningen](https://www.villingen-schwenningen.de/en/tourism-experience/experience-vs/places-of-interest/city-district-schwenningen/)).
@@ -197,7 +197,7 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
 - **Altstadt Villingen** (Münster, Stadtmauer): frei zugänglich
   ([Villingen-Schwenningen: Franziskaner-Kulturzentrum](https://villingen-schwenningen.de/en/tourism-experience/experience-vs/places-of-interest/franciscan-cultural-centre)).
 
-**In der Mitte: Rottweil, Sulz, Horb (Sa nachmittag, So vormittag):**
+**In der Mitte: Rottweil, Sulz, Horb (Sa Nachmittag, So Vormittag):**
 
 - **TK-Elevator-Testturm Rottweil** (Aussichtsplattform): Fr–So 10–18 Uhr und an Feiertagen laut
   Drittanbieter, nicht vom Betreiber bestätigt — **unsicher**
@@ -206,16 +206,16 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
 - **Wasserschloss Glatt** (Sulz-Glatt, Museumszentrum): 1.4.–31.10. Sa, So und Feiertag 11–18 Uhr
   ([whichmuseum](https://whichmuseum.com/museum/wasserschloss-glatt-sulz-am-neckar-28608/opening-hours)). → **Sa 1.5. und So 2.5. offen**
   (Verzeichnis, keine offizielle Quelle).
-- **Horb am Neckar** (So vormittag): Fachwerk und Stadtmauer ([Wikivoyage: Neckartal-Radweg](https://de.wikivoyage.org/wiki/Neckartal-Radweg)). Frei zugänglich.
+- **Horb am Neckar** (So Vormittag): Fachwerk und Stadtmauer ([Wikivoyage: Neckartal-Radweg](https://de.wikivoyage.org/wiki/Neckartal-Radweg)). Frei zugänglich.
 
-**Am Zielort Tübingen (So nachmittag):**
+**Am Zielort Tübingen (So Nachmittag):**
 
 - **Museum Alte Kulturen im Schloss Hohentübingen:** Mi–So 10–17 Uhr; an Feiertagen bisher meist
   offen ([Unimuseum Tübingen](https://www.unimuseum.uni-tuebingen.de/de/meta/besuchen), beim Linktest nicht erreichbar). → **So 2.5. offen** (Regelplan).
 - **Stocherkahnfahrt auf dem Neckar:** öffentliche Fahrten in der warmen Jahreszeit, laut ADAC
   täglich Mai–September ([ADAC](https://maps.adac.de/poi/stocherkahnfahrt-tuebingen),
   [Tübingen: Stocherkähne](https://www.mvp.de/tuebingen/entdecken/stocherkahnfahrten-in-tuebingen/)). Ob am So 2.5. schon
-  öffentliche Fahrten sind, ist **unsicher**.
+  öffentliche Fahrten stattfinden, ist **unsicher**.
 - **Kloster Bebenhausen** ([15 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.5160%2C9.0560%3B48.5610%2C9.0590)): Kloster ganzjährig ohne Führung, April–Oktober
   Führungen Sa, So und Feiertag 14 und 15 Uhr; Schloss nur mit Führung
   ([Kloster Bebenhausen](https://kloster-bebenhausen.de/en/visitor-information)). → **So 2.5. offen** (Angaben von 2024).
@@ -237,7 +237,7 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
   So Hausach → Gengenbach [26 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.2836%2C8.1755%3B48.4040%2C8.0140),
   Kehl → Offenburg [19 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.5735%2C7.8155%3B48.4761%2C7.9448).
 - **Start Freudenstadt:** großer Marktplatz ([wildganz](https://www.wildganz.com/radfernweg/kinzigtal-radweg)); **Kloster Alpirsbach**
-  1.4.–1.11. Di–Sa 10–17:30, So/Feiertag 11–17:30 (Broschüre 2021; ein Reiseführer nennt kürzere Zeiten — **unsicher**)
+  1.4.–1.11. Di–Sa 10–17:30 Uhr, So/Feiertag 11–17:30 Uhr (Broschüre 2021; ein Reiseführer nennt kürzere Zeiten — **unsicher**)
   ([Kloster Alpirsbach](https://www.kloster-alpirsbach.de/en/visitor-information)).
 - **Mitte Hausach/Wolfach:** **Dorotheenhütte Wolfach** (Glashütte, Glasmuseum, Café), Mi–So und Feiertag
   10–16 Uhr ([Dorotheenhütte](https://www.dorotheenhuette.info/en/praktische-infos/oeffnungszeiten)), von Hausach [8 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.2836%2C8.1755%3B48.2934%2C8.2208). → Sa 1.5. und So 2.5. offen.
@@ -277,7 +277,7 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
 - **Mitte Stühlingen:** **Sauschwänzlebahn** (Blumberg–Weizen), Saison 2026 ab 25.4.; 2027 **unsicher**
   ([Festivals in Deutschland: Saison 2026](https://www.festivalsindeutschland.de/festival/sauschwaenzlebahn-blumberg)).
   Stühlingen selbst: Ideen vor Ort **nicht recherchiert**.
-- **Ziel Waldshut-Tiengen:** Altstadt mit Bach-durchflossener Kaiserstraße ([Wikivoyage: Waldshut](https://de.wikivoyage.org/wiki/Waldshut));
+- **Ziel Waldshut-Tiengen:** Altstadt mit der von einem Bach durchflossenen Kaiserstraße ([Wikivoyage: Waldshut](https://de.wikivoyage.org/wiki/Waldshut));
   Tiengen mit Storchenturm und Schloss, Altstadt jederzeit frei zugänglich
   ([familienausflug.info](https://familienausflug.info/ausflugsziel/historische-altstadt-tiengen)).
 - **Fazit:** Gutes Angebot für Mama am Start, aber Tag 2 bleibt zu kurz.
@@ -293,9 +293,9 @@ Entschieden wird hier nichts.
   fahren wir gemeinsam. Mama nimmt der Donau ihren größten Nachteil, die Bahn-Rückfahrt von ca. 3:15 h mit
   Umstieg und unsicherem Sonntagstakt; im Auto sind es ca. 2:35 h ohne Umstieg.
 - **Angebot an den drei Orten:** Das stärkste der Liste. Donauquelle und Schlosspark am Start,
-  Knopfmacherfelsen und Kloster Beuron in der Mitte, Schloss Sigmaringen am So vormittag, Heuneburg
-  am Ziel. Museum Art.Plus, Schloss Sigmaringen und Heuneburg haben nach den Angaben von 2026 an
-  beiden Tagen offen (2027 **unsicher**).
+  Knopfmacherfelsen und Kloster Beuron in der Mitte, Schloss Sigmaringen am So Vormittag, Heuneburg
+  am Ziel. Museum Art.Plus, Schloss Sigmaringen und Heuneburg sind nach den Angaben von 2026 an
+  beiden Tagen geöffnet (2027 **unsicher**).
 - **Parken:** Am Knopfmacherfelsen ist ein großer Parkplatz belegt; für Tuttlingen, Sigmaringen und
   Riedlingen ist ein Parkplatz am Radweg **nicht recherchiert**. Parken über Nacht entfällt.
 

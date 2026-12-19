@@ -67,7 +67,6 @@ flowchart TD
 
 | # | Idee | Value | Hinweis |
 |---|---|---|---|
-| [0014](0014-rechtschreibpruefung.md) | Rechtschreibprüfung von Seite und Recherche | 8 | nach 0013 |
 
 ## In Arbeit
 
@@ -91,6 +90,7 @@ flowchart TD
 
 | # | Idee | Value | Datum · Ergebnis |
 |---|---|---|---|
+| [0014](0014-rechtschreibpruefung.md) | Rechtschreibprüfung von Seite und Recherche | 8 | 2026-12-19 · von Hand (kein deutsches Wörterbuch): 53 Wortänderungen, v. a. „Sa Vormittag“, „Feiertagsmorgen“, einzelne Sätze geglättet |
 | [0013](0013-offenburg-ist-ausgangspunkt-nicht-zuhause.md) | Offenburg ist Ausgangspunkt, nicht „zu Hause“ | 9 | 2026-12-19 · Wortwahl in Seite und Recherche angepasst, grep ohne Treffer |
 | [0012](0012-autofahrt-ab-offenburg-km-und-zeit.md) | Autofahrt ab Offenburg: km/Zeit zu Start, Mitte, Ziel; Filter und Radius | 8 | 2026-12-19 · `scripts/car-times.mjs` → `src/car-times.json`; Autospalten sortierbar, Filter 45/60/90 min, Ringe 50/100 km |
 | [0003](0003-recherche-ausfluege-mutter.md) | Mama als Road Assistance: welche Tour, was tut sie an Start, Mitte, Ziel | 9 | 2026-12-19 · [mama-road-assistance.md](../recherche/mama-road-assistance.md), Block je Route auf der Seite; [Vorschlag]: Donau passt am besten, Top 3 unverändert |
