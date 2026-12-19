@@ -321,3 +321,187 @@ export const radmitnahmeQuellen = [
   ['bahn.de: Fahrrad BW', 'https://bahn.de/angebot/zusatzticket/fahrrad/bw'],
   ['bahn.de: Fahrradkarte Fernverkehr', 'https://www.bahn.de/angebot/zusatzticket/fahrrad/fahrradkarte-fernverkehr'],
 ];
+
+// Idee 0003: Mama als Road Assistance. Inhalte aus docs/recherche/mama-road-assistance.md
+// (Autozeiten per OSRM, verlinkt; Öffnungszeiten aus Suchergebnis-Auszügen, 2027 unsicher).
+// ADR 0004: Der Caddy bleibt das Fahrzeug, mit Mama am Steuer; die Bahnvarianten bleiben die Alternative.
+const osrm = (a, b) => `https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=${a}%3B${b}`;
+const LL = {
+  offenburg: '48.4761%2C7.9448',
+  donaueschingen: '47.9530%2C8.4970', tuttlingen: '47.9850%2C8.8180', beuron: '48.0503%2C8.9706',
+  sigmaringen: '48.0870%2C9.2170', riedlingen: '48.1527%2C9.4735',
+  wildbad: '48.7505%2C8.5507', pforzheim: '48.8920%2C8.7050', maulbronn: '49.0003%2C8.8117',
+  vaihingen: '48.9320%2C8.9570', walheim: '49.0147%2C9.1513',
+  villingen: '48.0587%2C8.4605', rottweil: '48.1680%2C8.6280', sulz: '48.3623%2C8.6316',
+  horb: '48.4450%2C8.6900', tuebingen: '48.5160%2C9.0560',
+  freudenstadt: '48.4635%2C8.4118', alpirsbach: '48.3450%2C8.4030', hausach: '48.2836%2C8.1755',
+  gengenbach: '48.4040%2C8.0140', kehl: '48.5735%2C7.8155',
+  ruhestein: '48.5583%2C8.2294', forbach: '48.6822%2C8.3564', rastatt: '48.8580%2C8.2050',
+  hinterzarten: '47.9036%2C8.1063', stuehlingen: '47.7450%2C8.4450', waldshut: '47.6230%2C8.2140',
+};
+const f = (wann, text, min, a, b) => ({ wann, text, min, url: osrm(LL[a], LL[b]) });
+
+// Pro Route: passt (Kurzurteil), fahrten (Ablauf mit Autozeiten), orte (2–3 Ideen je Ort), treffen.
+// Ideen: [Text mit {g}/{u}-Markierung, Link]. Zeiten gelten nach Angaben von 2024–2026 für Sa 1.5. (Feiertag) / So 2.5.2027.
+export const mama = {
+  donau: {
+    passt: 'Sehr gut. Mama nimmt der Donau die lange Bahn-Rückfahrt (ca. 3:15 h mit Umstieg); im Auto ca. 2:35 h. Ihre eigenen Wege: ca. 1 h pro Tag.',
+    fahrten: [
+      f('Sa früh', 'Offenburg → Donaueschingen, alle drei', 95, 'offenburg', 'donaueschingen'),
+      f('Sa mittags', 'Donaueschingen → Tuttlingen (Treffpunkt, ca. km 36)', 28, 'donaueschingen', 'tuttlingen'),
+      f('Sa nachm.', 'Tuttlingen → Beuron', 28, 'tuttlingen', 'beuron'),
+      f('So mittags', 'Beuron → Sigmaringen (Treffpunkt, ca. km 30 {g}geschätzt{/g})', 25, 'beuron', 'sigmaringen'),
+      f('So nachm.', 'Sigmaringen → Riedlingen', 28, 'sigmaringen', 'riedlingen'),
+      f('So abends', 'Riedlingen → Offenburg, alle drei', 154, 'riedlingen', 'offenburg'),
+    ],
+    orte: [
+      { wann: 'Start · Sa vormittag', ort: 'Donaueschingen', ideen: [
+        ['Donauquelle und Schlosspark: frei zugänglich, Abschied am Start', 'https://www.schwarzwald-tourismus.info/schwarzwald/staedte/der-perfekte-tag/donaueschingen'],
+        ['Museum Art.Plus: Fr–So und Feiertag 11–17 Uhr, Eintritt frei → Sa und So offen', 'https://www.museum-art-plus.com/en/your-visit/'],
+        ['Fürstenberg Bräustüble: täglich 11–23 Uhr; Brauereiführung, Termine {u}nicht gefunden{/u}', 'https://www.fuerstenberg-beer.com/brewing-and-beer-culture/braeustueble'],
+      ] },
+      { wann: 'Mitte · Sa nachmittag, So vormittag', ort: 'Beuron, Fridingen, Sigmaringen', ideen: [
+        ['Knopfmacherfelsen: Aussicht ins Durchbruchstal, großer Parkplatz, Berghaus-Café; 14 min ab Beuron', 'https://lgrbwissen.lgrb-bw.de/printpdf/24702'],
+        ['Erzabtei Beuron: Klosterkirche und Gnadenkapelle; laut ADAC täglich 5–20 Uhr {u}unsicher{/u}', 'https://maps.adac.de/poi/erzabtei-beuron-beuron'],
+        ['Schloss Sigmaringen (So vormittag): 2026 ab 10.3. täglich 9:30–17:30 Uhr → So wahrscheinlich offen {u}2027 unsicher{/u}', 'https://www.hohenzollern-schloss.de/en/information-for-visitors'],
+      ] },
+      { wann: 'Ziel · So nachmittag', ort: 'Riedlingen', ideen: [
+        ['Heuneburg – Keltenstadt Pyrene (15 min): 2026 Di–So und Feiertag 10–17 Uhr ab 1.4. → So wahrscheinlich offen {u}2027 unsicher{/u}', 'https://www.heuneburg-pyrene.de/fileadmin/Broschueren/Veranstaltungen_2026/Heuneburg_SSG_WB_Jahresprogramm_2026_260225_Web_geschuetzt.pdf'],
+        ['Altstadt und Museum „Schöne Stiege“: So 14–17 Uhr, „vorübergehend geschlossen“ gemeldet {u}unsicher{/u}', 'https://whichmuseum.com/museum/museum-beautiful-staircase-riedlingen-31584/opening-hours'],
+        ['Wimsener Höhle bei Zwiefalten: laut ADAC täglich 10–18 Uhr {u}unsicher{/u}', 'https://maps.adac.de/poi/wimsener-hoehle-reutlingen'],
+      ] },
+    ],
+    treffen: 'Sa Mittag in Tuttlingen (an der Donau), So Mittag in Sigmaringen unter dem Schloss. Parkplätze nah am Radweg {u}nicht recherchiert{/u}. Am Knopfmacherfelsen sieht Mama das Tal von oben; wir fahren unten vorbei.',
+  },
+  enz: {
+    passt: 'Gut. Kurze Wege (Mama fährt ca. 30–90 min pro Tag), viel Angebot; Mama spart hin und zurück je 2–3 Umstiege.',
+    fahrten: [
+      f('Sa früh', 'Offenburg → Bad Wildbad, alle drei', 80, 'offenburg', 'wildbad'),
+      f('Sa nachm.', 'Bad Wildbad → Pforzheim (vormittags bleibt Mama in Bad Wildbad)', 31, 'wildbad', 'pforzheim'),
+      f('So vorm.', 'Pforzheim → Kloster Maulbronn', 25, 'pforzheim', 'maulbronn'),
+      f('So mittags', 'Maulbronn → Vaihingen an der Enz (Treffpunkt, ca. km 30 {g}geschätzt{/g})', 16, 'maulbronn', 'vaihingen'),
+      f('So nachm.', 'Vaihingen → Walheim', 29, 'vaihingen', 'walheim'),
+      f('So abends', 'Walheim → Offenburg, alle drei', 109, 'walheim', 'offenburg'),
+    ],
+    orte: [
+      { wann: 'Start · Sa vormittag', ort: 'Bad Wildbad', ideen: [
+        ['Baumwipfelpfad Schwarzwald: Mai–Okt ca. 9:30–18 Uhr {u}Quellen widersprechen sich{/u} → Sa wahrscheinlich offen', 'https://treetop-walks.com/schwarzwald/en/treetop-walk/visitor-information/'],
+        ['Sommerbergbahn ab Uhlandplatz, unter 10 min hinauf; Fahrplan {u}nicht gefunden{/u}', 'https://www.bad-wildbad.de/en/sommerberg-funicular-railway'],
+        ['Palais Thermal: Feiertag 10–22 Uhr laut Verzeichnis → Sa wahrscheinlich offen; ab 12 Jahren', 'https://bad-wildbad.de/en/palais-thermal'],
+      ] },
+      { wann: 'Mitte · Sa nachmittag, So vormittag', ort: 'Pforzheim, Maulbronn', ideen: [
+        ['Gasometer Pforzheim (360°-Panorama): täglich 10–18 Uhr, auch Feiertage → Sa und So offen', 'https://www.museum.de/museen/gasometer-pforzheim'],
+        ['Schmuckmuseum Pforzheim: nur Mi–So {u}Feiertag unsicher{/u}', 'https://www.schmuckmuseum.de/en'],
+        ['Kloster Maulbronn (UNESCO): März–Okt täglich 9:30–17:30 Uhr → So offen', 'https://tourispo.de/sehenswuerdigkeit/kloster-maulbronn_preise-und-oeffnungszeiten.html'],
+      ] },
+      { wann: 'Ziel · So nachmittag', ort: 'Walheim, Besigheim', ideen: [
+        ['Altstadt Besigheim an der Enzmündung, Weinkanzel am Niedernberg: frei zugänglich', 'https://www.ich-geh-wandern.de/die-enz-muendung-und-die-weinkanzel-am-niedernberg-besigheim'],
+        ['Hessigheimer Felsengärten („Schwäbische Dolomiten“), Weinstuben: frei zugänglich', 'https://de.wikivoyage.org/wiki/Hessigheim'],
+      ] },
+    ],
+    treffen: 'Sa in Bad Wildbad zweimal: am Start und wenn wir von der Quelle zurück durchkommen (wann, {u}unsicher{/u}). So Mittag in Vaihingen an der Enz. Parkplätze am Radweg {u}nicht recherchiert{/u}.',
+  },
+  neckar: {
+    passt: 'Gut. Die kürzesten Autowege der Top 3 (Mama fährt ca. 1 h pro Tag), Tübingen als Ziel ist für Mama am attraktivsten.',
+    fahrten: [
+      f('Sa früh', 'Offenburg → Villingen, alle drei', 84, 'offenburg', 'villingen'),
+      f('Sa mittags', 'Villingen → Rottweil (Treffpunkt, ca. km 27–29)', 27, 'villingen', 'rottweil'),
+      f('Sa nachm.', 'Rottweil → Sulz', 25, 'rottweil', 'sulz'),
+      f('So vorm.', 'Sulz → Horb (Kaffee, ca. km 20 {g}geschätzt{/g})', 17, 'sulz', 'horb'),
+      f('So mittags', 'Horb → Tübingen', 32, 'horb', 'tuebingen'),
+      f('So abends', 'Tübingen → Offenburg, alle drei', 107, 'tuebingen', 'offenburg'),
+    ],
+    orte: [
+      { wann: 'Start · Sa vormittag', ort: 'Villingen-Schwenningen', ideen: [
+        ['Schwenninger Moos mit Neckarursprung: rund um die Uhr frei, Rundweg 3,5 km', 'https://www.villingen-schwenningen.de/en/tourism-experience/experience-vs/places-of-interest/city-district-schwenningen/'],
+        ['Franziskanermuseum Villingen: So und Feiertag 11–17 Uhr, Sa 13–17 Uhr → Sa offen, ab wann {u}unsicher{/u}', 'https://www.museum.de/en/museen/franziskanermuseum'],
+      ] },
+      { wann: 'Mitte · Sa nachmittag, So vormittag', ort: 'Rottweil, Sulz, Horb', ideen: [
+        ['Testturm Rottweil, Aussichtsplattform: Fr–So und Feiertag 10–18 Uhr {u}nicht vom Betreiber bestätigt{/u}', 'https://testturm.tkelevator.com/global-en/your-visit/'],
+        ['Wasserschloss Glatt: April–Okt Sa, So, Feiertag 11–18 Uhr → Sa und So offen', 'https://whichmuseum.com/museum/wasserschloss-glatt-sulz-am-neckar-28608/opening-hours'],
+        ['Horb am Neckar: Fachwerk und Stadtmauer, frei zugänglich', 'https://de.wikivoyage.org/wiki/Neckartal-Radweg'],
+      ] },
+      { wann: 'Ziel · So nachmittag', ort: 'Tübingen', ideen: [
+        ['Museum Alte Kulturen im Schloss Hohentübingen: Mi–So 10–17 Uhr → So offen', 'https://www.unimuseum.uni-tuebingen.de/de/meta/besuchen'],
+        ['Stocherkahnfahrt: öffentlich Mai–September; ob schon am 2.5. {u}unsicher{/u}', 'https://www.mvp.de/tuebingen/entdecken/stocherkahnfahrten-in-tuebingen/'],
+        ['Kloster Bebenhausen (15 min): Kloster ohne Führung, Führungen So 14 und 15 Uhr → So offen', 'https://kloster-bebenhausen.de/en/visitor-information'],
+      ] },
+    ],
+    treffen: 'Sa Mittag in Rottweil (Altstadt über dem Tal, Radweg unten), So in Horb (Kaffee) oder Rottenburg (Mittag, ca. km 42 {g}geschätzt{/g}). Parkplätze am Radweg {u}nicht recherchiert{/u}.',
+  },
+  kinzig: {
+    passt: 'Bringt wenig: Die Kinzig braucht ohnehin keinen Caddy, das Ziel ist zu Hause. Mama wäre vor allem Gesellschaft.',
+    fahrten: [
+      f('Sa früh', 'Offenburg → Freudenstadt, alle drei', 51, 'offenburg', 'freudenstadt'),
+      f('Sa mittags', 'Freudenstadt → Alpirsbach', 20, 'freudenstadt', 'alpirsbach'),
+      f('Sa nachm.', 'Alpirsbach → Hausach', 30, 'alpirsbach', 'hausach'),
+      f('So mittags', 'Hausach → Gengenbach', 26, 'hausach', 'gengenbach'),
+      f('So nachm.', 'Kehl → Offenburg', 19, 'kehl', 'offenburg'),
+    ],
+    orte: [
+      { wann: 'Start · Sa vormittag', ort: 'Freudenstadt, Alpirsbach', ideen: [
+        ['Großer Marktplatz Freudenstadt', 'https://www.wildganz.com/radfernweg/kinzigtal-radweg'],
+        ['Kloster Alpirsbach: April–Okt, So/Feiertag ab 11 Uhr {u}Quellen widersprechen sich{/u}', 'https://www.kloster-alpirsbach.de/en/visitor-information'],
+      ] },
+      { wann: 'Mitte · Sa nachmittag, So vormittag', ort: 'Hausach, Wolfach', ideen: [
+        ['Dorotheenhütte Wolfach (Glashütte, Glasmuseum, Café): Mi–So und Feiertag 10–16 Uhr → Sa und So offen', 'https://www.dorotheenhuette.info/en/praktische-infos/oeffnungszeiten'],
+        ['Freilichtmuseum Vogtsbauernhof Gutach: 2026 täglich 9–18 Uhr (22.3.–1.11.) → Sa und So wahrscheinlich offen {u}2027 unsicher{/u}', 'https://microsites.bahn.de/regional-de/regionen/baden-wuerttemberg/ausflugstipps/kultur/freilichtmuseum_vogtsbauernhof'],
+      ] },
+      { wann: 'Ziel · So nachmittag', ort: 'Gengenbach, Kehl', ideen: [
+        ['Altstadt Gengenbach an der Strecke', 'https://de.wikipedia.org/wiki/Gengenbach'],
+        ['Kehl: über die Rheinbrücke nach Straßburg {u}Einschätzung, ohne Quelle{/u}', 'https://de.wikipedia.org/wiki/Kehl'],
+      ] },
+    ],
+    treffen: 'Unterwegs liegen 14 Bahnhöfe und viele Orte an der Strecke; Treffpunkte {u}nicht recherchiert{/u}.',
+  },
+  murg: {
+    passt: 'Geht, mit kurzen Wegen für Mama, aber die Tour bleibt zu kurz für 2 × 60–70 km.',
+    fahrten: [
+      f('Sa früh', 'Offenburg → Ruhestein, alle drei', 48, 'offenburg', 'ruhestein'),
+      f('Sa nachm.', 'Ruhestein → Forbach', 45, 'ruhestein', 'forbach'),
+      f('So nachm.', 'Forbach → Rastatt', 37, 'forbach', 'rastatt'),
+      f('So abends', 'Rastatt → Offenburg, alle drei', 42, 'rastatt', 'offenburg'),
+    ],
+    orte: [
+      { wann: 'Start · Sa vormittag', ort: 'Ruhestein', ideen: [
+        ['Nationalparkzentrum Ruhestein: Di–So und Feiertag 10–18 Uhr {u}Quellen widersprechen sich{/u}', 'https://www.schwarzwald-tourismus.info/attraktionen/nationalparkzentrum-ruhestein-6df3b9881e'],
+        ['Spaziergang zum Wildsee; im Winter teils gesperrt, Ende April {u}unsicher{/u}', 'https://www.ich-geh-wandern.de/vom-nationalparkzentrum-ruhestein-zum-wildsee-nationalpark-schwarzwald'],
+      ] },
+      { wann: 'Mitte · Sa nachmittag, So vormittag', ort: 'Forbach, Gernsbach', ideen: [
+        ['Holzbrücke Forbach, frei zugänglich', 'https://de.wikivoyage.org/wiki/Tour_de_Murg'],
+        ['Schloss Eberstein über Gernsbach; Zeiten {u}nicht recherchiert{/u}', 'https://de.wikivoyage.org/wiki/Tour_de_Murg'],
+      ] },
+      { wann: 'Ziel · So nachmittag', ort: 'Rastatt', ideen: [
+        ['Schloss Favorite: Saison ab Mitte März, nur mit Führung, Zeiten {u}unsicher{/u}; Garten frei', 'https://www.schloss-favorite-rastatt.de/en/visitor-information'],
+        ['Residenzschloss Rastatt: Führungen April–Okt Do–So und Feiertag 14, 15, 16 Uhr {u}Quellen widersprechen sich{/u}', 'https://tourispo.de/schloss-burg/residenzschloss-rastatt_preise-und-oeffnungszeiten.html'],
+      ] },
+    ],
+    treffen: 'Die Murgtalbahn begleitet die ganze Strecke; Treffpunkte {u}nicht recherchiert{/u}.',
+  },
+  wutach: {
+    passt: 'Geht, mit gutem Angebot am Start, aber Tag 2 bleibt zu kurz und die Route folgt nicht dem Fluss.',
+    fahrten: [
+      f('Sa früh', 'Offenburg → Hinterzarten, alle drei', 72, 'offenburg', 'hinterzarten'),
+      f('Sa nachm.', 'Hinterzarten → Stühlingen', 47, 'hinterzarten', 'stuehlingen'),
+      f('So mittags', 'Stühlingen → Waldshut', 27, 'stuehlingen', 'waldshut'),
+      f('So abends', 'Waldshut → Offenburg, alle drei', 116, 'waldshut', 'offenburg'),
+    ],
+    orte: [
+      { wann: 'Start · Sa vormittag', ort: 'Hinterzarten, Titisee', ideen: [
+        ['Schwarzwälder Skimuseum: Feiertag 12–17 Uhr laut Verzeichnis {u}unsicher{/u}', 'https://whichmuseum.com/museum/schwarzwalder-skimuseum-im-hugenhof-hinterzarten-32335/opening-hours'],
+        ['Titisee: Rundfahrt (25 min) oder Boot mieten; Saisonbeginn {u}nicht gefunden{/u}', 'https://www.hochschwarzwald.de/attraktionen/bootsvermietung-rundfahrten-titisee-f15475eacc'],
+      ] },
+      { wann: 'Mitte · Sa nachmittag, So vormittag', ort: 'Stühlingen, Blumberg', ideen: [
+        ['Sauschwänzlebahn: Saison 2026 ab 25.4.; 2027 {u}unsicher{/u}', 'https://www.festivalsindeutschland.de/festival/sauschwaenzlebahn-blumberg'],
+        ['Unterlauf der Wutach mit Stühlingen, Eggingen, Wutöschingen; Ideen vor Ort {u}nicht recherchiert{/u}', 'https://wikipedia.com/wiki/Wutach_River'],
+      ] },
+      { wann: 'Ziel · So nachmittag', ort: 'Waldshut-Tiengen', ideen: [
+        ['Altstadt Waldshut mit Kaiserstraße: frei zugänglich', 'https://de.wikivoyage.org/wiki/Waldshut'],
+        ['Tiengen: Storchenturm, Schloss, Altstadt jederzeit frei zugänglich', 'https://familienausflug.info/ausflugsziel/historische-altstadt-tiengen'],
+      ] },
+    ],
+    treffen: 'Treffpunkte {u}nicht recherchiert{/u}.',
+  },
+};
+
+export const mamaVorschlag = 'Mit Mama als Road Assistance passt die Donau am besten: Ihre Wege sind kurz, das Angebot an Start, Mitte und Ziel ist das stärkste, und die lange Bahn-Rückfahrt entfällt. Knapp dahinter Neckar (kürzeste Autowege, Tübingen) und Enz (Maulbronn, Gasometer, Therme). Die Top 3 ändern sich nicht.';

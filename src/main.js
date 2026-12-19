@@ -3,7 +3,7 @@
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import './style.css';
-import { routes, radmitnahme, radmitnahmeQuellen, OFFENBURG } from './routes.js';
+import { routes, radmitnahme, radmitnahmeQuellen, OFFENBURG, mama, mamaVorschlag } from './routes.js';
 
 const esc = (s) => String(s)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -33,6 +33,22 @@ tbody.innerHTML = routes.map((r) => `
 
 // --- Routenabschnitte ---
 const liste = (items) => `<ul>${items.map((i) => `<li>${fmt(i)}</li>`).join('')}</ul>`;
+
+// Idee 0003: Block „Mama als Road Assistance“ je Route (ADR 0004: Caddy mit Mama am Steuer, Bahn bleibt Alternative)
+const mamaBlock = (m) => !m ? '' : `
+      <div class="mama">
+        <h3>Mama als Road Assistance</h3>
+        <p><strong>Passt?</strong> ${fmt(m.passt)}</p>
+        <table class="einfach mama-ablauf">
+          <caption class="klein">Ablauf mit Autozeiten (Routenplaner OSRM, ohne Anhänger und Verkehr)</caption>
+          <tbody>${m.fahrten.map((x) => `<tr><th scope="row">${esc(x.wann)}</th><td>${fmt(x.text)}</td><td class="zeit">${link(`${x.min} min`, x.url)}</td></tr>`).join('')}</tbody>
+        </table>
+        <div class="mama-orte">
+          ${m.orte.map((o) => `<div><h4>${esc(o.wann)}: ${esc(o.ort)}</h4><ul>${o.ideen.map(([t, u]) => `<li>${fmt(t)} (${link('Quelle', u)})</li>`).join('')}</ul></div>`).join('')}
+        </div>
+        <p class="klein"><strong>Treffpunkte:</strong> ${fmt(m.treffen)}</p>
+        <p class="klein">Öffnungszeiten nach Angaben von 2024–2026; für Sa 1.5. (Feiertag) und So 2.5.2027 abgeleitet. Viele Häuser öffnen erst im April oder Mai: vorher prüfen.</p>
+      </div>`;
 
 document.getElementById('routen').innerHTML = routes.map((r) => `
   <section class="route ${r.rang}" id="${r.id}" style="--farbe:${r.color}">
@@ -67,6 +83,7 @@ document.getElementById('routen').innerHTML = routes.map((r) => `
             <dl>${r.logistik.varianten.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${fmt(v)}</dd>`).join('')}</dl>
           </details>
         </div>` : ''}
+      ${mamaBlock(mama[r.id])}
       <p class="klein"><strong>Räder im Zug:</strong> an beiden Radtagen (Sa = Feiertag, So) in den Regionalzügen in BW gratis; nur im Fernverkehr 7,99–14,99 € pro Rad (<a href="#bahn">Details</a>).</p>
 
       ${r.unterkunft ? `
@@ -85,6 +102,8 @@ document.getElementById('routen').innerHTML = routes.map((r) => `
       <p class="nach-oben"><a href="#ueberblick">↑ zum Überblick</a> · <a href="#karte-abschnitt">zur Karte</a></p>
     </div>
   </section>`).join('');
+
+document.getElementById('mama-vorschlag').innerHTML = fmt(mamaVorschlag);
 
 // --- Radmitnahme ---
 document.querySelector('#radmitnahme tbody').innerHTML =

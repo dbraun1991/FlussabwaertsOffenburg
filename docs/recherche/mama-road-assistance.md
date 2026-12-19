@@ -154,7 +154,7 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
 - **Schmuckmuseum Pforzheim:** seit Kurzem nur Mi–So (Personalmangel); Feiertage 10–17 laut
   Verzeichnis ([Schmuckmuseum](https://www.schmuckmuseum.de/en)). → Sa 1.5. und So 2.5. **wahrscheinlich offen, unsicher**.
 - **Kloster Maulbronn** (UNESCO-Welterbe): März–31. Okt. Mo–So und Feiertag 9:30–17:30 Uhr
-  ([Pressemitteilung SSG](https://kloster-maulbronn.de/fileadmin/Presse/pressemeldungen/27_maulbronn/ssg_kloster-maulbronn_pm_oeffnungszeiten_231201.pdf)). → **So 2.5. offen** (Angabe von 2023/2024).
+  ([tourispo](https://tourispo.de/sehenswuerdigkeit/kloster-maulbronn_preise-und-oeffnungszeiten.html)). → **So 2.5. offen** (Angabe von 2023/2024).
 
 **Am Zielort Walheim / Besigheim (So nachmittag):**
 
@@ -211,14 +211,14 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
 **Am Zielort Tübingen (So nachmittag):**
 
 - **Museum Alte Kulturen im Schloss Hohentübingen:** Mi–So 10–17 Uhr; an Feiertagen bisher meist
-  offen ([Unimuseum Tübingen](https://www.unimuseum.uni-tuebingen.de/de/meta/besuchen)). → **So 2.5. offen** (Regelplan).
+  offen ([Unimuseum Tübingen](https://www.unimuseum.uni-tuebingen.de/de/meta/besuchen), beim Linktest nicht erreichbar). → **So 2.5. offen** (Regelplan).
 - **Stocherkahnfahrt auf dem Neckar:** öffentliche Fahrten in der warmen Jahreszeit, laut ADAC
   täglich Mai–September ([ADAC](https://maps.adac.de/poi/stocherkahnfahrt-tuebingen),
   [Tübingen: Stocherkähne](https://www.mvp.de/tuebingen/entdecken/stocherkahnfahrten-in-tuebingen/)). Ob am So 2.5. schon
   öffentliche Fahrten sind, ist **unsicher**.
 - **Kloster Bebenhausen** ([15 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.5160%2C9.0560%3B48.5610%2C9.0590)): Kloster ganzjährig ohne Führung, April–Oktober
   Führungen Sa, So und Feiertag 14 und 15 Uhr; Schloss nur mit Führung
-  ([Stadt Tübingen](https://www.tuebingen.de/en/3521/3567.html)). → **So 2.5. offen** (Angaben von 2024).
+  ([Kloster Bebenhausen](https://kloster-bebenhausen.de/en/visitor-information)). → **So 2.5. offen** (Angaben von 2024).
 
 **Treffpunkte:**
 
@@ -241,6 +241,8 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
   ([Kloster Alpirsbach](https://www.kloster-alpirsbach.de/en/visitor-information)).
 - **Mitte Hausach/Wolfach:** **Dorotheenhütte Wolfach** (Glashütte, Glasmuseum, Café), Mi–So und Feiertag
   10–16 Uhr ([Dorotheenhütte](https://www.dorotheenhuette.info/en/praktische-infos/oeffnungszeiten)), von Hausach [8 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.2836%2C8.1755%3B48.2934%2C8.2208). → Sa 1.5. und So 2.5. offen.
+  **Freilichtmuseum Vogtsbauernhof** in Gutach: Saison 2026 22.3.–1.11., täglich 9–18 Uhr
+  ([bahn.de Ausflugstipp](https://microsites.bahn.de/regional-de/regionen/baden-wuerttemberg/ausflugstipps/kultur/freilichtmuseum_vogtsbauernhof)). → Sa und So **wahrscheinlich offen** (2027 **unsicher**).
 - **Ziel Offenburg/Kehl:** Altstadt **Gengenbach** an der Strecke (Öffnungszeiten entfallen; keine Quelle
   geöffnet, [Wikipedia](https://de.wikipedia.org/wiki/Gengenbach)); in Kehl über die Rheinbrücke nach Straßburg
   ([Wikipedia: Kehl](https://de.wikipedia.org/wiki/Kehl)) — Einschätzung, ohne Quelle zu Zeiten.
@@ -254,9 +256,13 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
   Rastatt → Offenburg [42 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.8580%2C8.2050%3B48.4761%2C7.9448).
 - **Start Ruhestein:** **Nationalparkzentrum Ruhestein**, Di–So, Feiertag 10–18 Uhr; Nov–Apr kürzer;
   Quellen widersprechen sich — **unsicher** ([Schwarzwald Tourismus](https://www.schwarzwald-tourismus.info/attraktionen/nationalparkzentrum-ruhestein-6df3b9881e)).
+  Spaziergang zum **Wildsee**; im Winter teils gesperrt, Ende April **unsicher**
+  ([ich-geh-wandern](https://www.ich-geh-wandern.de/vom-nationalparkzentrum-ruhestein-zum-wildsee-nationalpark-schwarzwald)).
 - **Mitte Forbach/Gernsbach:** Holzbrücke Forbach, Schloss Eberstein ([Wikivoyage: Tour de Murg](https://de.wikivoyage.org/wiki/Tour_de_Murg)); Zeiten **nicht recherchiert**.
 - **Ziel Rastatt:** **Schloss Favorite** (Saison ab Mitte März, nur mit Führung; Zeiten widersprüchlich — **unsicher**)
   ([Schloss Favorite](https://www.schloss-favorite-rastatt.de/en/visitor-information)); Garten ganzjährig frei.
+  **Residenzschloss Rastatt:** nur mit Führung, April–Okt Do–So und Feiertag 14, 15, 16 Uhr; Quellen widersprechen sich — **unsicher**
+  ([tourispo](https://tourispo.de/schloss-burg/residenzschloss-rastatt_preise-und-oeffnungszeiten.html)).
 - **Fazit:** Kurze Wege für Mama, aber die Tour bleibt zu kurz.
 
 ### Wutach (schwächer): Hinterzarten → Stühlingen → Waldshut-Tiengen
@@ -266,11 +272,14 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
   So Stühlingen → Waldshut [27 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=47.7450%2C8.4450%3B47.6230%2C8.2140),
   Waldshut → Offenburg [116 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=47.6230%2C8.2140%3B48.4761%2C7.9448).
 - **Start Hinterzarten/Titisee:** **Schwarzwälder Skimuseum** (Feiertag 12–17 Uhr laut Verzeichnis, Samstag
-  widersprüchlich — **unsicher**) ([whichmuseum](https://whichmuseum.com/museum/schwarzwalder-skimuseum-im-hugenhof-hinterzarten-32335/opening-hours)); Titisee.
+  widersprüchlich — **unsicher**) ([whichmuseum](https://whichmuseum.com/museum/schwarzwalder-skimuseum-im-hugenhof-hinterzarten-32335/opening-hours)); **Titisee** mit Rundfahrt
+  (25 min) oder Mietboot, Saisonbeginn **nicht gefunden** ([Hochschwarzwald](https://www.hochschwarzwald.de/attraktionen/bootsvermietung-rundfahrten-titisee-f15475eacc)).
 - **Mitte Stühlingen:** **Sauschwänzlebahn** (Blumberg–Weizen), Saison 2026 ab 25.4.; 2027 **unsicher**
-  ([Fahrplan 2026](https://sauschwaenzlebahn.de/wp-content/uploads/2025/11/2026_Fahrplan_DE_A3_EN_digital.pdf)).
-- **Ziel Waldshut-Tiengen:** Altstadt mit Bach-durchflossener Kaiserstraße, Tiengen mit Storchenturm, frei zugänglich
-  ([Wikivoyage: Waldshut](https://de.wikivoyage.org/wiki/Waldshut)).
+  ([Festivals in Deutschland: Saison 2026](https://www.festivalsindeutschland.de/festival/sauschwaenzlebahn-blumberg)).
+  Stühlingen selbst: Ideen vor Ort **nicht recherchiert**.
+- **Ziel Waldshut-Tiengen:** Altstadt mit Bach-durchflossener Kaiserstraße ([Wikivoyage: Waldshut](https://de.wikivoyage.org/wiki/Waldshut));
+  Tiengen mit Storchenturm und Schloss, Altstadt jederzeit frei zugänglich
+  ([familienausflug.info](https://familienausflug.info/ausflugsziel/historische-altstadt-tiengen)).
 - **Fazit:** Gutes Angebot für Mama am Start, aber Tag 2 bleibt zu kurz.
 
 ## Vorschlag **[Vorschlag]**: Welche Tour passt mit Mama als Road Assistance am besten?
