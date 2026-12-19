@@ -16,6 +16,7 @@ damit mein Vater die Tour aussuchen kann, ohne die Recherche zu lesen.
 - `package.json`, `vite.config.js`: Vite-Projekt ([ADR 0006](docs/adrs/0006-vite-dev-server-static-build-for-pages.md)).
   `node_modules/` und `dist/` sind gitignored.
 - `.github/workflows/deploy-pages.yml`: baut die Seite und veröffentlicht sie auf GitHub Pages.
+- `scripts/car-times.mjs`: holt die Autozeiten ab Offenburg (OSRM) nach `src/car-times.json`, nur von Hand.
 - `docs/recherche/`: die Recherchen hinter der Seite; die Seite verlinkt sie auf GitHub.
 - `docs/ideas/`: Ideen-Backlog, `docs/adrs/`: Entscheidungen (englisch, nach „Accepted“ unveränderlich).
 - `AGENTS.md`: Regeln für KI-Agenten (englisch), `CLAUDE.md` importiert sie.
@@ -54,6 +55,18 @@ Strecken, Höhenmeter, Bahnverbindungen und Unterkünfte stammen aus den Quellen
 (Stand Dezember 2026). Caddy-Fahrzeiten sind Routenplaner-Werte (OSRM), **alle Bahnzeiten sind
 Schätzungen**. Werte mit „geschätzt“ oder „unsicher“ sind auf der Seite markiert. Vor der Tour auf
 bahn.de mit dem echten Datum prüfen.
+
+### Autozeiten neu berechnen
+
+Die Auto-km und -Minuten ab Offenburg (Tabelle, Filter, Gesamt-Autostrecke) stehen in
+`src/car-times.json`. Das Skript `scripts/car-times.mjs` erzeugt die Datei. Es fragt für jede Route
+Offenburg → Start, Etappenort und Ziel sowie die Rundfahrt Start → Etappenort → Ziel → Offenburg beim
+öffentlichen OSRM-Server ab (höchstens eine Anfrage pro Sekunde, nur Koordinaten). Es läuft **nur von
+Hand**, nicht im Build. Nötig ist das nur, wenn sich Orte oder Koordinaten in `src/routes.js` ändern:
+
+```sh
+node scripts/car-times.mjs   # schreibt src/car-times.json, danach committen
+```
 
 ## Lizenz
 

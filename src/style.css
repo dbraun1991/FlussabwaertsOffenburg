@@ -124,6 +124,21 @@ details { margin: .6rem 0; }
 summary { cursor: pointer; font-weight: 700; }
 dl dt { font-weight: 700; margin-top: .5rem; font-family: var(--sans); }
 dl dd { margin: 0 0 0 1rem; font-size: .93rem; }
+/* Idee 0012: Filter, Sortierknöpfe, ausgegraute Routen, Ringe */
+.filter { border: 1px solid var(--papier-2); border-radius: 6px; background: #fff; margin: 0 0 .8rem; padding: .5rem .9rem .6rem; display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; align-items: center; }
+.filter legend { font-family: var(--sans); font-weight: 700; padding: 0 .3rem; }
+.filter label { white-space: nowrap; cursor: pointer; }
+#filter-info { flex-basis: 100%; }
+button.sortier { all: unset; cursor: pointer; font: inherit; text-decoration: underline dotted; }
+button.sortier:focus-visible { outline: 2px solid var(--wasser-hell); outline-offset: 2px; }
+th[aria-sort="ascending"] button.sortier::after { content: " ▲"; }
+th[aria-sort="descending"] button.sortier::after { content: " ▼"; }
+#vergleich td.auto { white-space: nowrap; min-width: 7rem; }
+#vergleich tr.aus td, #vergleich tr.aus th { opacity: .35; }
+nav.seitennav a.aus, .legende a.aus { opacity: .4; text-decoration: line-through; }
+.ring-label { background: rgba(255,255,255,.85); border: 0; box-shadow: none; font: .75rem var(--sans); color: var(--tinte); padding: 0 .3rem; }
+.ring-label::before { display: none; }
+
 /* Idee 0003: Block „Mama als Road Assistance“ je Route */
 .varianten { max-width: 46rem; }
 .mama { background: #fbf4ea; border-left: 4px solid var(--warn); padding: .7rem .9rem .4rem; margin: 1.2rem 0 .6rem; }

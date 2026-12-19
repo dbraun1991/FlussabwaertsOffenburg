@@ -59,7 +59,17 @@
   <section class="wrap" id="karte-abschnitt">
     <h2>Karte</h2>
     <p class="sub">Start, Etappenort (Übernachtung) und Ziel jeder Route. Die Linien sind Luftlinien,
-      nicht der Radweg. Ein Klick auf eine Route führt zu ihrem Abschnitt.</p>
+      nicht der Radweg. Ein Klick auf eine Route führt zu ihrem Abschnitt. Die Ringe um Offenburg zeigen
+      50 und 100 km <strong>Luftlinie</strong>, nicht die Fahrstrecke.</p>
+    <!-- Idee 0012: Filter nach Autofahrt zum Start (wie Triathlonium); ausgefilterte Routen bleiben sichtbar, nur ausgegraut -->
+    <fieldset class="filter" id="filter-auto">
+      <legend>Autofahrt ab Offenburg zum Start höchstens</legend>
+      <label><input type="radio" name="auto-max" value="45"> 45 min</label>
+      <label><input type="radio" name="auto-max" value="60"> 60 min</label>
+      <label><input type="radio" name="auto-max" value="90"> 90 min</label>
+      <label><input type="radio" name="auto-max" value="0" checked> alle</label>
+      <span class="klein" id="filter-info" aria-live="polite"></span>
+    </fieldset>
     <div id="karte" role="region" aria-label="Karte der sechs Routen"></div>
     <ul class="legende" id="legende"></ul>
   </section>
@@ -68,11 +78,14 @@
     <h2>Überblick</h2>
     <p class="sub"><strong>Vorschlag</strong> (keine Entscheidung): Donau, Enz und Neckar vorne,
       Kinzig als Ersatz, Murg und Wutach schwächer. Geplant mit 60–70 km pro Tag; Kinzig und Murg sind dafür zu kurz. Tabelle seitlich wischen, wenn sie nicht passt.</p>
+    <p class="sub">Autospalten (Idee 0012): ab Offenburg Bahnhof, Routenplaner OSRM, ohne Anhänger und Verkehr; mit
+      Radanhänger eher 10–20 % länger. „Auto gesamt mit Mama“ = Offenburg → Start → Etappenort → Ziel → Offenburg.
+      Ein Klick auf eine Spaltenüberschrift sortiert, „Fluss“ stellt die Vorschlags-Reihenfolge wieder her.</p>
     <div class="tabelle-scroll">
       <table id="vergleich">
         <thead>
           <tr>
-            <th scope="col">Fluss</th>
+            <th scope="col" aria-sort="none"><button type="button" class="sortier" data-sort="rang">Fluss</button></th>
             <th scope="col">Strecke</th>
             <th scope="col">Gesamt</th>
             <th scope="col">2 Etappen</th>
@@ -80,6 +93,9 @@
             <th scope="col">Belag</th>
             <th scope="col">Hinweg</th>
             <th scope="col">Rückweg</th>
+            <th scope="col" aria-sort="none"><button type="button" class="sortier" data-sort="start">Auto bis Start</button></th>
+            <th scope="col" aria-sort="none"><button type="button" class="sortier" data-sort="ziel">Auto ab Ziel</button></th>
+            <th scope="col" aria-sort="none"><button type="button" class="sortier" data-sort="mama">Auto gesamt mit Mama</button></th>
             <th scope="col">Quelle → Mündung?</th>
           </tr>
         </thead>

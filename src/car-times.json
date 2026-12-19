@@ -1,0 +1,162 @@
+{
+  "quelle": "OSRM router.project-osrm.org, Profil driving, ohne Anhänger und Verkehr",
+  "ab": "Offenburg Bahnhof",
+  "routen": {
+    "donau": {
+      "start": {
+        "km": 95,
+        "min": 95
+      },
+      "etappenort": {
+        "km": 126,
+        "min": 128
+      },
+      "ziel": {
+        "km": 157,
+        "min": 154
+      },
+      "startEtappenort": {
+        "km": 59,
+        "min": 53
+      },
+      "etappenortZiel": {
+        "km": 50,
+        "min": 52
+      },
+      "zielOffenburg": {
+        "km": 157,
+        "min": 154
+      }
+    },
+    "enz": {
+      "start": {
+        "km": 102,
+        "min": 80
+      },
+      "etappenort": {
+        "km": 99,
+        "min": 65
+      },
+      "ziel": {
+        "km": 140,
+        "min": 107
+      },
+      "startEtappenort": {
+        "km": 25,
+        "min": 31
+      },
+      "etappenortZiel": {
+        "km": 42,
+        "min": 51
+      },
+      "zielOffenburg": {
+        "km": 160,
+        "min": 109
+      }
+    },
+    "neckar": {
+      "start": {
+        "km": 80,
+        "min": 84
+      },
+      "etappenort": {
+        "km": 79,
+        "min": 83
+      },
+      "ziel": {
+        "km": 109,
+        "min": 106
+      },
+      "startEtappenort": {
+        "km": 53,
+        "min": 38
+      },
+      "etappenortZiel": {
+        "km": 47,
+        "min": 36
+      },
+      "zielOffenburg": {
+        "km": 109,
+        "min": 107
+      }
+    },
+    "kinzig": {
+      "start": {
+        "km": 50,
+        "min": 51
+      },
+      "etappenort": {
+        "km": 36,
+        "min": 37
+      },
+      "ziel": {
+        "km": 17,
+        "min": 19
+      },
+      "startEtappenort": {
+        "km": 42,
+        "min": 48
+      },
+      "etappenortZiel": {
+        "km": 55,
+        "min": 49
+      },
+      "zielOffenburg": {
+        "km": 17,
+        "min": 19
+      }
+    },
+    "murg": {
+      "start": {
+        "km": 50,
+        "min": 48
+      },
+      "etappenort": {
+        "km": 71,
+        "min": 61
+      },
+      "ziel": {
+        "km": 55,
+        "min": 40
+      },
+      "startEtappenort": {
+        "km": 35,
+        "min": 45
+      },
+      "etappenortZiel": {
+        "km": 31,
+        "min": 37
+      },
+      "zielOffenburg": {
+        "km": 55,
+        "min": 42
+      }
+    },
+    "wutach": {
+      "start": {
+        "km": 92,
+        "min": 72
+      },
+      "etappenort": {
+        "km": 136,
+        "min": 112
+      },
+      "ziel": {
+        "km": 145,
+        "min": 118
+      },
+      "startEtappenort": {
+        "km": 46,
+        "min": 47
+      },
+      "etappenortZiel": {
+        "km": 28,
+        "min": 27
+      },
+      "zielOffenburg": {
+        "km": 144,
+        "min": 116
+      }
+    }
+  }
+}

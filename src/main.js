@@ -3,7 +3,9 @@
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import './style.css';
-import { routes, radmitnahme, radmitnahmeQuellen, OFFENBURG, mama, mamaVorschlag } from './routes.js';
+import { routes, radmitnahme, radmitnahmeQuellen, OFFENBURG, mama, mamaVorschlag, caddyVariante } from './routes.js';
+// Idee 0012: Auto-km und -Minuten ab Offenburg, von Hand erzeugt mit scripts/car-times.mjs (OSRM)
+import carTimes from './car-times.json';
 
 const esc = (s) => String(s)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -15,6 +17,20 @@ const fmt = (s) => esc(s)
 
 const link = (text, url) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
 const rangBadge = (r) => `<span class="rang ${r.rang}">${esc(r.rangText)}</span>`;
+
+// --- Autofahrt ab Offenburg (Idee 0012) ---
+const dauer = (min) => (min < 60 ? `${min} min` : `${Math.floor(min / 60)}:${String(min % 60).padStart(2, '0')} h`);
+const kmMin = (w) => `${w.km} km · ${dauer(w.min)}`;
+const summe = (...ws) => ws.reduce((a, w) => ({ km: a.km + w.km, min: a.min + w.min }), { km: 0, min: 0 });
+const auto = Object.fromEntries(routes.map((r) => {
+  const c = carTimes.routen[r.id];
+  // (1) Mama als Road Assistance (Idee 0003): Offenburg → Start → Etappenort → Ziel → Offenburg
+  const mamaGesamt = summe(c.start, c.startEtappenort, c.etappenortZiel, c.zielOffenburg);
+  // (2) Caddy-Variante aus logistik.md: Caddy hin und zurück zu Start bzw. Ziel
+  const cv = caddyVariante[r.id];
+  const caddyGesamt = summe(c[cv.bei], c[cv.bei]);
+  return [r.id, { ...c, mamaGesamt, caddyGesamt, caddyText: cv.text }];
+}));
 
 // --- Vergleichstabelle ---
 const tbody = document.querySelector('#vergleich tbody');
@@ -28,6 +44,9 @@ tbody.innerHTML = routes.map((r) => `
     <td>${fmt(r.belag)}</td>
     <td>${fmt(r.anreise)}</td>
     <td>${fmt(r.rueck)}</td>
+    <td class="auto">${kmMin(auto[r.id].start)}</td>
+    <td class="auto">${kmMin(auto[r.id].ziel)}</td>
+    <td class="auto">${kmMin(auto[r.id].mamaGesamt)}</td>
     <td>${fmt(r.fortsetzung)}</td>
   </tr>`).join('');
 
@@ -75,6 +94,9 @@ document.getElementById('routen').innerHTML = routes.map((r) => `
 
       <h3>Hin und zurück</h3>
       <p class="klein"><strong>Hinweg:</strong> ${fmt(r.anreise)}<br><strong>Rückweg:</strong> ${fmt(r.rueck)}</p>
+      <p class="klein autostrecke"><strong>Autostrecke fürs Wochenende</strong> (OSRM, ohne Anhänger und Verkehr; mit Radanhänger eher 10–20 % länger):<br>
+        mit Mama als Road Assistance (Offenburg → Start → Etappenort → Ziel → Offenburg): <strong>${kmMin(auto[r.id].mamaGesamt)}</strong><br>
+        Caddy-Variante ${fmt(auto[r.id].caddyText)}: <strong>${kmMin(auto[r.id].caddyGesamt)}</strong></p>
       ${r.logistik ? `
         <div class="empfehlung">
           <p><strong>Vorschlag: ${esc(r.logistik.empfehlung)}.</strong> ${fmt(r.logistik.text)}</p>
@@ -120,6 +142,18 @@ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
 
 const zuRoute = (id) => document.getElementById(id).scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
 const bounds = L.latLngBounds([OFFENBURG]);
+const ebenen = {};   // Idee 0012: Linie und Marker je Route, für den Filter
+
+// Idee 0012: Ringe um Offenburg, Luftlinie (nicht Fahrstrecke)
+[50, 100].forEach((km) => {
+  L.circle(OFFENBURG, { radius: km * 1000, color: '#1f2a2e', weight: 2, opacity: 0.55, dashArray: '6 6', fill: false, interactive: false })
+    .addTo(map);
+  // Beschriftung am Ostrand des Rings, dort liegt er im Kartenausschnitt (1° Länge ≈ 111,2 km · cos Breite)
+  L.tooltip({ permanent: true, direction: 'center', className: 'ring-label', interactive: false })
+    .setLatLng([OFFENBURG[0], OFFENBURG[1] + km / (111.2 * Math.cos(OFFENBURG[0] * Math.PI / 180))])
+    .setContent(`${km} km Luftlinie`)
+    .addTo(map);
+});
 
 L.circleMarker(OFFENBURG, { radius: 7, color: '#1f2a2e', weight: 2, fillColor: '#fff', fillOpacity: 1 })
   .addTo(map).bindTooltip('Offenburg (zu Hause)');
@@ -130,12 +164,14 @@ routes.forEach((r) => {
   const line = L.polyline(pts, { color: r.color, weight: r.rang === 'top' ? 5 : 3, dashArray: dashed, opacity: 0.9 })
     .addTo(map).bindTooltip(`${r.name} (${r.rangText})`, { sticky: true });
   line.on('click', () => zuRoute(r.id));
+  ebenen[r.id] = [line];
   r.punkte.forEach((p) => {
     const m = L.circleMarker(p.ll, {
       radius: p.rolle === 'Etappenort' ? 5 : 7, color: r.color, weight: 3,
       fillColor: p.rolle === 'Start' ? r.color : '#fff', fillOpacity: 1,
     }).addTo(map).bindTooltip(`${r.name} · ${p.rolle}: ${p.name}`);
     m.on('click', () => zuRoute(r.id));
+    ebenen[r.id].push(m);
     bounds.extend(p.ll);
   });
 });
@@ -185,4 +221,49 @@ document.getElementById('legende').innerHTML = routes.map((r) =>
     eintraege.forEach((e) => { if (e.isIntersecting && links[e.target.id]) markiere(e.target.id); });
   }, { rootMargin: '-30% 0px -65% 0px' });
   Object.keys(links).forEach((id) => { const s = document.getElementById(id); if (s) io.observe(s); });
+})();
+
+// --- Sortieren nach Autofahrt (Idee 0012) ---
+(() => {
+  const tbody = document.querySelector('#vergleich tbody');
+  const urOrdnung = routes.map((r) => r.id);
+  const schluessel = {
+    rang: (id) => urOrdnung.indexOf(id),
+    start: (id) => auto[id].start.min,
+    ziel: (id) => auto[id].ziel.min,
+    mama: (id) => auto[id].mamaGesamt.min,
+  };
+  document.querySelectorAll('#vergleich .sortier').forEach((knopf) => {
+    knopf.addEventListener('click', () => {
+      const key = knopf.dataset.sort;
+      const th = knopf.closest('th');
+      // erster Klick aufsteigend, zweiter absteigend; „Fluss“ immer Vorschlags-Reihenfolge
+      const ab = key !== 'rang' && th.getAttribute('aria-sort') === 'ascending';
+      const zeilen = [...tbody.rows].sort((a, b) => (schluessel[key](a.dataset.id) - schluessel[key](b.dataset.id)) * (ab ? -1 : 1));
+      zeilen.forEach((z) => tbody.appendChild(z));
+      document.querySelectorAll('#vergleich thead th[aria-sort]').forEach((t) => t.setAttribute('aria-sort', 'none'));
+      if (key !== 'rang') th.setAttribute('aria-sort', ab ? 'descending' : 'ascending');
+    });
+  });
+})();
+
+// --- Filter „Autofahrt zum Start höchstens …“ (Idee 0012, wie Triathlonium) ---
+// Ausgefilterte Routen werden in Tabelle, Karte und Sidebar ausgegraut, nicht entfernt.
+(() => {
+  const info = document.getElementById('filter-info');
+  const anwenden = (max) => {
+    const aus = routes.filter((r) => max > 0 && auto[r.id].start.min > max).map((r) => r.id);
+    routes.forEach((r) => {
+      const weg = aus.includes(r.id);
+      document.querySelector(`#vergleich tr[data-id="${r.id}"]`)?.classList.toggle('aus', weg);
+      document.querySelector(`#seitennav a[href="#${r.id}"]`)?.classList.toggle('aus', weg);
+      document.querySelector(`#legende a[href="#${r.id}"]`)?.classList.toggle('aus', weg);
+      ebenen[r.id].forEach((l) => l.setStyle({ opacity: weg ? 0.2 : 0.9, fillOpacity: weg ? 0.2 : 1 }));
+    });
+    info.textContent = max > 0
+      ? `${routes.length - aus.length} von ${routes.length} Routen innerhalb ${max} min; ausgegraut: ${aus.map((id) => routes.find((r) => r.id === id).name).join(', ') || 'keine'}`
+      : '';
+  };
+  document.querySelectorAll('#filter-auto input').forEach((i) => i.addEventListener('change', () => anwenden(Number(i.value))));
+  anwenden(Number(document.querySelector('#filter-auto input:checked').value));
 })();

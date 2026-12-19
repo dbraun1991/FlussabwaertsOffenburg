@@ -67,7 +67,6 @@ flowchart TD
 
 | # | Idee | Value | Hinweis |
 |---|---|---|---|
-| [0012](0012-autofahrt-ab-offenburg-km-und-zeit.md) | Autofahrt ab Offenburg: km/Zeit zu Start, Mitte, Ziel; Filter und Radius | 8 | nach 0003 |
 
 ## In Arbeit
 
@@ -91,6 +90,7 @@ flowchart TD
 
 | # | Idee | Value | Datum · Ergebnis |
 |---|---|---|---|
+| [0012](0012-autofahrt-ab-offenburg-km-und-zeit.md) | Autofahrt ab Offenburg: km/Zeit zu Start, Mitte, Ziel; Filter und Radius | 8 | 2026-12-19 · `scripts/car-times.mjs` → `src/car-times.json`; Autospalten sortierbar, Filter 45/60/90 min, Ringe 50/100 km |
 | [0003](0003-recherche-ausfluege-mutter.md) | Mama als Road Assistance: welche Tour, was tut sie an Start, Mitte, Ziel | 9 | 2026-12-19 · [mama-road-assistance.md](../recherche/mama-road-assistance.md), Block je Route auf der Seite; [Vorschlag]: Donau passt am besten, Top 3 unverändert |
 | [0011](0011-umzug-ins-github-repo.md) | Umzug ins GitHub-Repo FlussabwaertsOffenburg | 10 | 2026-12-19 · Projekt in `FlussabwaertsOffenburg` (6 Commits, nicht gepusht), Pages-Workflow mit Vite-Build; alter Ordner ist Archiv |
 | [0010](0010-etappen-60-bis-70-km.md) | Etappen auf 60–70 km pro Tag auslegen | 10 | 2026-12-19 · Top 3 [Vorschlag] neu: Donau bis Riedlingen, Enz (neu), Neckar; Kinzig Ersatz |

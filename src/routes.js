@@ -261,7 +261,7 @@ export const routes = [
     etappenHinweis: '60–70 km gehen nicht: Quelle bis Mündung sind höchstens ca. 90 km, eine lange Tagestour statt zwei Tage. Darum nur noch „schwächer“.',
     hm: 'Baiersbronn–Rastatt ↑379 / ↓794 m; Freudenstadt–Rastatt ca. 500 m Gefälle; pro Etappe {u}unbekannt{/u}',
     belag: '„zu 90 % asphaltiert“, ca. 3 km Schotter mit Hügel zwischen Forbach und Gernsbach',
-    anreise: 'Bahn: RS 1 bis Freudenstadt, ca. 1:30 h {g}geschätzt{/g}; Ruhestein nur per Bus/Rad {u}unsicher{/u} · Caddy 51–60 min',
+    anreise: 'Bahn: RS 1 bis Freudenstadt, ca. 1:30 h {g}geschätzt{/g}; Ruhestein nur per Bus/Rad {u}unsicher{/u} · Caddy bis Freudenstadt/Baiersbronn 51–60 min, bis Ruhestein 48 min',
     rueck: 'Bahn: Rastatt → Offenburg direkt, ca. 0:30 h {g}geschätzt{/g} · Caddy 40 min',
     fortsetzung: 'Passt, aber nur knapp zwei kurze Tage. Die Mündung ist „unspektakulär“ (Sackgasse an einer Kiesgrube). Danach Anschluss an den Rhein-Radweg ab Rastatt.',
     text: 'Durch das Murgtal im Nordschwarzwald: das enge Schönmünzachtal mit Felswänden, die Holzbrücke in Forbach, Schloss Eberstein, ein Felstunnel bei Kirschbaumwasen, Magnolien und Kastanien im unteren Tal. Weitgehend eben bis bergab, außerorts meist ohne Autoverkehr; Familienroute, Schwierigkeit „leicht“. Die Murgtalbahn fährt die ganze Strecke mit, ein Abbruch ist überall möglich.',
@@ -294,7 +294,7 @@ export const routes = [
     etappenHinweis: 'Tag 2 ist für 60–70 km zu kurz; verlängern ginge nur am Hochrhein flussabwärts Richtung Bad Säckingen, Länge {u}nicht gefunden{/u}.',
     hm: 'keine belastbaren Werte {u}unbekannt{/u}; die Wutachschlucht ist nicht befahrbar, die Route weicht über die Höhe aus {u}Einschätzung{/u}',
     belag: 'keine Angabe gefunden',
-    anreise: 'Bahn: Offenburg–Freiburg, dann Höllentalbahn, ca. 1:20 h, 1 Umstieg {g}geschätzt{/g} · Caddy bis Titisee 74 min',
+    anreise: 'Bahn: Offenburg–Freiburg, dann Höllentalbahn, ca. 1:20 h, 1 Umstieg {g}geschätzt{/g} · Caddy bis Titisee 74 min, bis Hinterzarten 72 min',
     rueck: 'Bahn: Hochrheinbahn bis Basel Bad Bf, dann Rheintal, ca. 2:30 h, 1 Umstieg {g}geschätzt{/g} · Caddy 118 min',
     fortsetzung: 'Nur eingeschränkt, weil die Route nicht dem Fluss folgt. Später ist der Hochrhein-Radweg möglich.',
     text: 'Vom Feldberggebiet über Titisee zum Hochrhein bei Waldshut-Tiengen; am Unterlauf Stühlingen, Eggingen und Wutöschingen. Die Wutachschlucht ist ein Wanderweg, kein Radweg; einen durchgehenden „Wutach-Radweg“ gibt es nicht, die Tour wird aus Etappen anderer Radwege zusammengesetzt.',
@@ -505,3 +505,15 @@ export const mama = {
 };
 
 export const mamaVorschlag = 'Mit Mama als Road Assistance passt die Donau am besten: Ihre Wege sind kurz, das Angebot an Start, Mitte und Ziel ist das stärkste, und die lange Bahn-Rückfahrt entfällt. Knapp dahinter Neckar (kürzeste Autowege, Tübingen) und Enz (Maulbronn, Gasometer, Therme). Die Top 3 ändern sich nicht.';
+
+// Idee 0012: Caddy-Variante je Route für die Gesamt-Autostrecke (aus docs/recherche/logistik.md).
+// bei: 'start' = Caddy hin und zurück zum Start (2 × Offenburg → Start), 'ziel' = 2 × Offenburg → Ziel.
+// Murg und Wutach haben keine Logistik-Recherche: dort wie im Beispiel der Idee 2 × Start.
+export const caddyVariante = {
+  donau: { bei: 'start', text: '(a) Caddy zum Start, Bahn zurück (Plan B; Vorschlag ist ohne Caddy)' },
+  enz: { bei: 'ziel', text: '(b) Caddy zum Ziel, Bahn zum Start' },
+  neckar: { bei: 'start', text: '(a) Caddy zum Start, Bahn zurück' },
+  kinzig: { bei: 'start', text: 'Caddy als Plan B zum Start (Vorschlag ist ohne Caddy)' },
+  murg: { bei: 'start', text: 'Caddy zum Start, Bahn zurück {u}nicht in logistik.md{/u}' },
+  wutach: { bei: 'start', text: 'Caddy zum Start, Bahn zurück {u}nicht in logistik.md{/u}' },
+};
