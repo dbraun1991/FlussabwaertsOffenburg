@@ -3,7 +3,7 @@
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import './style.css';
-import { routes, radmitnahme, radmitnahmeQuellen, OFFENBURG, mama, mamaVorschlag, caddyVariante } from './routes.js';
+import { routes, radmitnahme, radmitnahmeQuellen, OFFENBURG, begleit, begleitVorschlag, caddyVariante } from './routes.js';
 // Idee 0012: Auto-km und -Minuten ab Offenburg, von Hand erzeugt mit scripts/car-times.mjs (OSRM)
 import carTimes from './car-times.json';
 
@@ -24,12 +24,12 @@ const kmMin = (w) => `${w.km} km · ${dauer(w.min)}`;
 const summe = (...ws) => ws.reduce((a, w) => ({ km: a.km + w.km, min: a.min + w.min }), { km: 0, min: 0 });
 const auto = Object.fromEntries(routes.map((r) => {
   const c = carTimes.routen[r.id];
-  // (1) Mama als Road Assistance (Idee 0003): Offenburg → Start → Etappenort → Ziel → Offenburg
-  const mamaGesamt = summe(c.start, c.startEtappenort, c.etappenortZiel, c.zielOffenburg);
+  // (1) Begleitfahrzeug / Road Assistance (Idee 0003): Offenburg → Start → Etappenort → Ziel → Offenburg
+  const begleitGesamt = summe(c.start, c.startEtappenort, c.etappenortZiel, c.zielOffenburg);
   // (2) Caddy-Variante aus logistik.md: Caddy hin und zurück zu Start bzw. Ziel
   const cv = caddyVariante[r.id];
   const caddyGesamt = summe(c[cv.bei], c[cv.bei]);
-  return [r.id, { ...c, mamaGesamt, caddyGesamt, caddyText: cv.text }];
+  return [r.id, { ...c, begleitGesamt, caddyGesamt, caddyText: cv.text }];
 }));
 
 // --- Vergleichstabelle ---
@@ -46,23 +46,23 @@ tbody.innerHTML = routes.map((r) => `
     <td>${fmt(r.rueck)}</td>
     <td class="auto">${kmMin(auto[r.id].start)}</td>
     <td class="auto">${kmMin(auto[r.id].ziel)}</td>
-    <td class="auto">${kmMin(auto[r.id].mamaGesamt)}</td>
+    <td class="auto">${kmMin(auto[r.id].begleitGesamt)}</td>
     <td>${fmt(r.fortsetzung)}</td>
   </tr>`).join('');
 
 // --- Routenabschnitte ---
 const liste = (items) => `<ul>${items.map((i) => `<li>${fmt(i)}</li>`).join('')}</ul>`;
 
-// Idee 0003: Block „Mama als Road Assistance“ je Route (ADR 0004: Caddy mit Mama am Steuer, Bahn bleibt Alternative)
-const mamaBlock = (m) => !m ? '' : `
-      <div class="mama">
-        <h3>Mama als Road Assistance</h3>
+// Idee 0003: Block „Begleitfahrzeug (Road Assistance)“ je Route (ADR 0004: Caddy als Begleitfahrzeug, Bahn bleibt Alternative)
+const begleitBlock = (m) => !m ? '' : `
+      <div class="begleit">
+        <h3>Begleitfahrzeug (Road Assistance)</h3>
         <p><strong>Passt?</strong> ${fmt(m.passt)}</p>
-        <table class="einfach mama-ablauf">
+        <table class="einfach begleit-ablauf">
           <caption class="klein">Ablauf mit Autozeiten (Routenplaner OSRM, ohne Anhänger und Verkehr)</caption>
           <tbody>${m.fahrten.map((x) => `<tr><th scope="row">${esc(x.wann)}</th><td>${fmt(x.text)}</td><td class="zeit">${link(`${x.min} min`, x.url)}</td></tr>`).join('')}</tbody>
         </table>
-        <div class="mama-orte">
+        <div class="begleit-orte">
           ${m.orte.map((o) => `<div><h4>${esc(o.wann)}: ${esc(o.ort)}</h4><ul>${o.ideen.map(([t, u]) => `<li>${fmt(t)} (${link('Quelle', u)})</li>`).join('')}</ul></div>`).join('')}
         </div>
         <p class="klein"><strong>Treffpunkte:</strong> ${fmt(m.treffen)}</p>
@@ -95,7 +95,7 @@ document.getElementById('routen').innerHTML = routes.map((r) => `
       <h3>Hin und zurück</h3>
       <p class="klein"><strong>Hinweg:</strong> ${fmt(r.anreise)}<br><strong>Rückweg:</strong> ${fmt(r.rueck)}</p>
       <p class="klein autostrecke"><strong>Autostrecke fürs Wochenende</strong> (OSRM, ohne Anhänger und Verkehr; mit Radanhänger eher 10–20 % länger):<br>
-        mit Mama als Road Assistance (Offenburg → Start → Etappenort → Ziel → Offenburg): <strong>${kmMin(auto[r.id].mamaGesamt)}</strong><br>
+        mit Begleitfahrzeug (Offenburg → Start → Etappenort → Ziel → Offenburg): <strong>${kmMin(auto[r.id].begleitGesamt)}</strong><br>
         Caddy-Variante ${fmt(auto[r.id].caddyText)}: <strong>${kmMin(auto[r.id].caddyGesamt)}</strong></p>
       ${r.logistik ? `
         <div class="empfehlung">
@@ -105,7 +105,7 @@ document.getElementById('routen').innerHTML = routes.map((r) => `
             <dl>${r.logistik.varianten.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${fmt(v)}</dd>`).join('')}</dl>
           </details>
         </div>` : ''}
-      ${mamaBlock(mama[r.id])}
+      ${begleitBlock(begleit[r.id])}
       <p class="klein"><strong>Räder im Zug:</strong> an beiden Radtagen (Sa = Feiertag, So) in den Regionalzügen in BW gratis; nur im Fernverkehr 7,99–14,99 € pro Rad (<a href="#bahn">Details</a>).</p>
 
       ${r.unterkunft ? `
@@ -125,7 +125,7 @@ document.getElementById('routen').innerHTML = routes.map((r) => `
     </div>
   </section>`).join('');
 
-document.getElementById('mama-vorschlag').innerHTML = fmt(mamaVorschlag);
+document.getElementById('begleit-vorschlag').innerHTML = fmt(begleitVorschlag);
 
 // --- Radmitnahme ---
 document.querySelector('#radmitnahme tbody').innerHTML =
@@ -231,7 +231,7 @@ document.getElementById('legende').innerHTML = routes.map((r) =>
     rang: (id) => urOrdnung.indexOf(id),
     start: (id) => auto[id].start.min,
     ziel: (id) => auto[id].ziel.min,
-    mama: (id) => auto[id].mamaGesamt.min,
+    begleit: (id) => auto[id].begleitGesamt.min,
   };
   document.querySelectorAll('#vergleich .sortier').forEach((knopf) => {
     knopf.addEventListener('click', () => {

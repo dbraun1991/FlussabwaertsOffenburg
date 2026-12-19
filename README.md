@@ -4,10 +4,10 @@ Zwei Tage Flussradtour ab Offenburg, 60–70 km am Tag von der Quelle Richtung M
 
 **Live**: https://dbraun1991.github.io/FlussabwaertsOffenburg/
 
-Planung für das letzte Aprilwochenende 2027: Mein Vater und ich fahren an zwei Tagen (Sa 1.5. und
+Planung für das letzte Aprilwochenende 2027: Wir zwei fahren an zwei Tagen (Sa 1.5. und
 So 2.5.2027) an einem Fluss entlang, wie gewohnt von der Quelle in Richtung Mündung (Weser, Hase und
 Ems sind wir so schon etappenweise gefahren). Die Auswahlseite stellt sechs Flüsse nebeneinander,
-damit mein Vater die Tour aussuchen kann, ohne die Recherche zu lesen.
+damit wir die Tour aussuchen können, ohne die Recherche zu lesen.
 
 ## Aufbau
 

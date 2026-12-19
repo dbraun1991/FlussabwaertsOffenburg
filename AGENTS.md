@@ -6,10 +6,10 @@ Guidance for AI coding agents (and humans) working in this folder. For humans th
 ## What this is
 
 Planning for the last weekend of April 2027 (around April 30): the user spends April 2027 in
-Offenburg instead of Duisburg; their parents visit. The user and their father do a **two-day bike
+Offenburg instead of Duisburg; visitors arrive by train. Two people (the user and a companion) do a **two-day bike
 tour along a river**, 60–70 km per day planned (about 80 km on the odometer in practice), usually riding from source towards the mouth (they
-have done the Weser, Hase and Ems in stages). The mother does day trips meanwhile. Output: German
-research and ideas in `docs/`, a small Vite page (local `npm run dev`, static build deployed to GitHub Pages by a workflow, [ADR 0006](docs/adrs/0006-vite-dev-server-static-build-for-pages.md), [ADR 0007](docs/adrs/0007-project-home-github-repo-flussabwaertsoffenburg.md)) that lets the father choose a route. Repo: `dbraun1991/FlussabwaertsOffenburg` (public), live at https://dbraun1991.github.io/FlussabwaertsOffenburg/. Focus for now: the bike tour.
+have done the Weser, Hase and Ems in stages). A third person may follow in the Caddy as support vehicle ("Begleitfahrzeug"). Public repo: page, research, README and this file name roles (rider, Begleitfahrzeug, visitors), never family members ([idea 0015](docs/ideas/0015-familie-neutral-benennen.md)). Output: German
+research and ideas in `docs/`, a small Vite page (local `npm run dev`, static build deployed to GitHub Pages by a workflow, [ADR 0006](docs/adrs/0006-vite-dev-server-static-build-for-pages.md), [ADR 0007](docs/adrs/0007-project-home-github-repo-flussabwaertsoffenburg.md)) that lets the two riders choose a route. Repo: `dbraun1991/FlussabwaertsOffenburg` (public), live at https://dbraun1991.github.io/FlussabwaertsOffenburg/. Focus for now: the bike tour.
 
 ## Structure
 

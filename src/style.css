@@ -139,18 +139,18 @@ nav.seitennav a.aus, .legende a.aus { opacity: .4; text-decoration: line-through
 .ring-label { background: rgba(255,255,255,.85); border: 0; box-shadow: none; font: .75rem var(--sans); color: var(--tinte); padding: 0 .3rem; }
 .ring-label::before { display: none; }
 
-/* Idee 0003: Block „Mama als Road Assistance“ je Route */
+/* Idee 0003: Block „Begleitfahrzeug (Road Assistance)“ je Route */
 .varianten { max-width: 46rem; }
-.mama { background: #fbf4ea; border-left: 4px solid var(--warn); padding: .7rem .9rem .4rem; margin: 1.2rem 0 .6rem; }
-.mama h3 { margin-top: .2rem; }
-.mama h4 { font-family: var(--sans); font-size: 1rem; margin: .8rem 0 .2rem; }
-.mama ul { padding-left: 1.2rem; margin: .2rem 0; font-size: .95rem; }
-.mama-ablauf { margin: .4rem 0; }
-.mama-ablauf caption { text-align: left; padding-bottom: .2rem; }
-.mama-ablauf th { white-space: nowrap; font-weight: 700; width: 6.5rem; }
-.mama-ablauf td.zeit { white-space: nowrap; text-align: right; }
-.mama-orte { display: grid; grid-template-columns: 1fr; gap: 0 1.4rem; }
-@media (min-width: 900px) { .mama-orte { grid-template-columns: repeat(3, 1fr); } }
+.begleit { background: #fbf4ea; border-left: 4px solid var(--warn); padding: .7rem .9rem .4rem; margin: 1.2rem 0 .6rem; }
+.begleit h3 { margin-top: .2rem; }
+.begleit h4 { font-family: var(--sans); font-size: 1rem; margin: .8rem 0 .2rem; }
+.begleit ul { padding-left: 1.2rem; margin: .2rem 0; font-size: .95rem; }
+.begleit-ablauf { margin: .4rem 0; }
+.begleit-ablauf caption { text-align: left; padding-bottom: .2rem; }
+.begleit-ablauf th { white-space: nowrap; font-weight: 700; width: 6.5rem; }
+.begleit-ablauf td.zeit { white-space: nowrap; text-align: right; }
+.begleit-orte { display: grid; grid-template-columns: 1fr; gap: 0 1.4rem; }
+@media (min-width: 900px) { .begleit-orte { grid-template-columns: repeat(3, 1fr); } }
 .unterkunft { padding-left: 1.2rem; }
 .quellen ul { font-size: .9rem; }
 .nach-oben { font-size: .9rem; margin-top: 1rem; }

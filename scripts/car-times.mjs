@@ -41,7 +41,7 @@ for (const r of routes) {
     start: await fahrt(OFFENBURG, s, `${r.id} Offenburg → Start`),
     etappenort: await fahrt(OFFENBURG, e, `${r.id} Offenburg → Etappenort`),
     ziel: await fahrt(OFFENBURG, z, `${r.id} Offenburg → Ziel`),
-    // für die Rundfahrt mit Mama (Idee 0003): Start → Etappenort → Ziel → Offenburg
+    // für die Rundfahrt mit Begleitfahrzeug (Idee 0003): Start → Etappenort → Ziel → Offenburg
     startEtappenort: await fahrt(s, e, `${r.id} Start → Etappenort`),
     etappenortZiel: await fahrt(e, z, `${r.id} Etappenort → Ziel`),
     zielOffenburg: await fahrt(z, OFFENBURG, `${r.id} Ziel → Offenburg`),

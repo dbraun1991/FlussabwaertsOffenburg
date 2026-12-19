@@ -19,7 +19,7 @@ wo es nicht geht, steht es dabei.
 - **Bahnzeiten sind Schätzungen (unsicher).** Ein Fahrplanabruf war bei der Recherche nicht möglich.
   Die Linien stammen aus den verlinkten Quellen, die Minuten nicht. Vor der Planung mit
   [bahn.de](https://www.bahn.de) für die Radtage Sa 1.5. (Feiertag) und So 2.5.2027 prüfen (der Fahrplan 2027
-  gilt seit 13.12.2026). Fr 30.4. ist nur der Anreisetag der Eltern (Ankunft Offenburg ca. 15 Uhr oder
+  gilt seit 13.12.2026). Fr 30.4. ist nur der Anreisetag (Ankunft Offenburg ca. 15 Uhr oder
   später, [Idee 0008](../ideas/0008-radtage-sa-so-recherche-anpassen.md)).
 - Eigene Einschätzungen ohne Quelle sind als **(Einschätzung, ohne Quelle)** markiert.
 
@@ -203,10 +203,10 @@ bleibt, aber Tag 1 ist zu kurz, und mehr als ca. 109 km hat die Kinzig nicht.
 Schwächer: **Murg** (höchstens ca. 90 km, keine zwei Tage) und **Wutach** (Tag 2 zu kurz, Route folgt
 nicht dem Fluss).
 
-**Mit Mama als Road Assistance ([Idee 0003](../ideas/0003-recherche-ausfluege-mutter.md),
-[mama-road-assistance.md](mama-road-assistance.md)):** Fährt Mama den Caddy als Begleitfahrzeug, ändern sich
+**Mit Begleitfahrzeug ([Idee 0003](../ideas/0003-recherche-ausfluege-mutter.md),
+[begleitfahrzeug.md](begleitfahrzeug.md)):** Begleitet der Caddy die Tour als Begleitfahrzeug, ändern sich
 die Top 3 **nicht**. Die Donau gewinnt am meisten, weil die lange Bahn-Rückfahrt (ca. 3:15 h, Umstieg)
-entfällt; sie hat auch das beste Angebot für Mama an Start, Mitte und Ziel. Die Kinzig verliert ihren
+entfällt; sie hat auch das beste Angebot für die Begleitung an Start, Mitte und Ziel. Die Kinzig verliert ihren
 Vorteil „ganz ohne Auto“ und bleibt Ersatz. Die Bahnvarianten bleiben die Alternative.
 
 **Was sich gegenüber vorher ändert:**

@@ -1,26 +1,26 @@
-# Mama als Road Assistance: welche Tour passt, was tut sie an Start, Mitte und Ziel?
+# Begleitfahrzeug (Road Assistance): welche Tour passt, was tut die Begleitung an Start, Mitte und Ziel?
 
 Stand: 2026-12-19 · Recherche zu [Idee 0003](../ideas/0003-recherche-ausfluege-mutter.md) ·
 Grundlage: die sechs Routen und die Top 3 **[Vorschlag]** aus [flussradtouren.md](flussradtouren.md)
 (Donau, Enz, Neckar; Kinzig Ersatz; Murg und Wutach schwächer) und [logistik.md](logistik.md) ·
 Transport nach [ADR 0004](../adrs/0004-transport-caddy-trailer-father-bike-by-train.md): Der Caddy
-bleibt das Fahrzeug, jetzt mit Mama am Steuer als Begleitfahrzeug; die Bahnvarianten bleiben die
+bleibt das Fahrzeug, jetzt als Begleitfahrzeug; die Bahnvarianten bleiben die
 Alternative.
 
 **Radtage: Tag 1 = Sa 1.5.2027 (Feiertag), Tag 2 = So 2.5.2027.**
 
 ## Die Idee in einem Satz
 
-Mama fährt mit dem Caddy (Räder auf dem Anhänger) alle zum Start, verbringt die zwei Tage in der
+Das Begleitfahrzeug, der Caddy (Räder auf dem Anhänger), bringt alle zum Start; die Begleitung verbringt die zwei Tage in der
 Gegend, trifft uns mittags an der Strecke und abends am Etappenort und holt uns am Ziel ab. Hin- und
 Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt.
 
 **Annahmen [Vorschlag]:**
 
-- Sie fährt den Caddy mit Radanhänger. Ohne Anhänger wäre zu prüfen, ob zwei Räder in den Caddy passen.
-- Die langen Fahrten Offenburg → Start (Sa früh) und Ziel → Offenburg (So) fährt einer von uns; Mama
+- Die Begleitung fährt den Caddy mit Radanhänger. Ohne Anhänger wäre zu prüfen, ob zwei Räder in den Caddy passen.
+- Die langen Fahrten Offenburg → Start (Sa früh) und Ziel → Offenburg (So) fährt einer von uns; die Begleitung
   fährt nur die kurzen Wege zwischen Start, Treffpunkten, Etappenort und Ziel
-  (Einschätzung, ohne Quelle). Ob sie den Caddy fahren darf (Versicherung, Fahrerkreis), ist
+  (Einschätzung, ohne Quelle). Ob die Begleitung den Caddy fahren darf (Versicherung, Fahrerkreis), ist
   **nicht geprüft**.
 - Am Etappenort braucht es ein Zimmer mehr (für drei statt zwei Personen). Das ist in
   [logistik.md](logistik.md) noch nicht berücksichtigt.
@@ -44,12 +44,12 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
 
 ## Kurzbewertung aller 6 Routen
 
-| Route | Autowege für Mama (OSRM) | Angebot an Start, Mitte, Ziel | Passt mit Mama? |
+| Route | Autowege des Begleitfahrzeugs (OSRM) | Angebot an Start, Mitte, Ziel | Passt mit Begleitfahrzeug? |
 |---|---|---|---|
-| **Donau** (Donaueschingen → Beuron → Riedlingen) | Sa: Offenburg → Donaueschingen [95 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B47.9530%2C8.4970), Donaueschingen → Beuron [53 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=47.9530%2C8.4970%3B48.0503%2C8.9706) · So: Beuron → Riedlingen [52 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.0503%2C8.9706%3B48.1527%2C9.4735), Riedlingen → Offenburg [154 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.1527%2C9.4735%3B48.4761%2C7.9448) | sehr gut: Donauquelle und Schlosspark, Kloster Beuron, Knopfmacherfelsen, Schloss Sigmaringen, Keltenstadt Heuneburg | **sehr gut** — Mama löst die größte Schwäche (3:15 h Bahn zurück mit Umstieg) |
-| **Enz** (Bad Wildbad → Enzquelle → Pforzheim → Walheim) | Sa: Offenburg → Bad Wildbad [80 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B48.7505%2C8.5507), Bad Wildbad → Pforzheim [31 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.7505%2C8.5507%3B48.8920%2C8.7050) · So: Pforzheim → Walheim [51 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.8920%2C8.7050%3B49.0147%2C9.1513), Walheim → Offenburg [109 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=49.0147%2C9.1513%3B48.4761%2C7.9448) | gut: Baumwipfelpfad und Therme in Bad Wildbad, Gasometer Pforzheim, Kloster Maulbronn (UNESCO), Besigheim | **gut** — kurze Wege; Mama spart je 2–3 Umstiege hin und zurück |
-| **Neckar** (Villingen-Schwenningen → Sulz → Tübingen) | Sa: Offenburg → Villingen [84 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B48.0587%2C8.4605), Villingen → Sulz [38 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.0587%2C8.4605%3B48.3623%2C8.6316) · So: Sulz → Tübingen [36 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.3623%2C8.6316%3B48.5160%2C9.0560), Tübingen → Offenburg [107 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.5160%2C9.0560%3B48.4761%2C7.9448) | gut: Schwenninger Moos, Rottweil mit Testturm, Wasserschloss Glatt, Tübingen | **gut** — kürzeste Autowege der Top 3, Tübingen als Ziel ist für Mama am attraktivsten |
-| **Kinzig** (Freudenstadt → Hausach → Kehl) | Sa: Offenburg → Freudenstadt [51 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B48.4635%2C8.4118), Freudenstadt → Hausach [48 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4635%2C8.4118%3B48.2836%2C8.1755) · So: Kehl → Offenburg [19 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.5735%2C7.8155%3B48.4761%2C7.9448) | mittel: Kloster Alpirsbach, Glashütte Wolfach, Gengenbach; am Ziel Kehl mit Straßburg gegenüber | **bringt wenig** — die Kinzig braucht ohnehin keinen Caddy; Mama wäre vor allem Gesellschaft |
+| **Donau** (Donaueschingen → Beuron → Riedlingen) | Sa: Offenburg → Donaueschingen [95 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B47.9530%2C8.4970), Donaueschingen → Beuron [53 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=47.9530%2C8.4970%3B48.0503%2C8.9706) · So: Beuron → Riedlingen [52 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.0503%2C8.9706%3B48.1527%2C9.4735), Riedlingen → Offenburg [154 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.1527%2C9.4735%3B48.4761%2C7.9448) | sehr gut: Donauquelle und Schlosspark, Kloster Beuron, Knopfmacherfelsen, Schloss Sigmaringen, Keltenstadt Heuneburg | **sehr gut** — das Begleitfahrzeug löst die größte Schwäche (3:15 h Bahn zurück mit Umstieg) |
+| **Enz** (Bad Wildbad → Enzquelle → Pforzheim → Walheim) | Sa: Offenburg → Bad Wildbad [80 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B48.7505%2C8.5507), Bad Wildbad → Pforzheim [31 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.7505%2C8.5507%3B48.8920%2C8.7050) · So: Pforzheim → Walheim [51 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.8920%2C8.7050%3B49.0147%2C9.1513), Walheim → Offenburg [109 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=49.0147%2C9.1513%3B48.4761%2C7.9448) | gut: Baumwipfelpfad und Therme in Bad Wildbad, Gasometer Pforzheim, Kloster Maulbronn (UNESCO), Besigheim | **gut** — kurze Wege; das Begleitfahrzeug spart je 2–3 Umstiege hin und zurück |
+| **Neckar** (Villingen-Schwenningen → Sulz → Tübingen) | Sa: Offenburg → Villingen [84 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B48.0587%2C8.4605), Villingen → Sulz [38 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.0587%2C8.4605%3B48.3623%2C8.6316) · So: Sulz → Tübingen [36 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.3623%2C8.6316%3B48.5160%2C9.0560), Tübingen → Offenburg [107 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.5160%2C9.0560%3B48.4761%2C7.9448) | gut: Schwenninger Moos, Rottweil mit Testturm, Wasserschloss Glatt, Tübingen | **gut** — kürzeste Autowege der Top 3, Tübingen als Ziel ist für die Begleitung am attraktivsten |
+| **Kinzig** (Freudenstadt → Hausach → Kehl) | Sa: Offenburg → Freudenstadt [51 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B48.4635%2C8.4118), Freudenstadt → Hausach [48 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4635%2C8.4118%3B48.2836%2C8.1755) · So: Kehl → Offenburg [19 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.5735%2C7.8155%3B48.4761%2C7.9448) | mittel: Kloster Alpirsbach, Glashütte Wolfach, Gengenbach; am Ziel Kehl mit Straßburg gegenüber | **bringt wenig** — die Kinzig braucht ohnehin keinen Caddy; das Begleitfahrzeug wäre vor allem Gesellschaft |
 | **Murg** (Ruhestein → Forbach → Rastatt) | Sa: Offenburg → Ruhestein [48 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B48.5583%2C8.2294), Ruhestein → Forbach [45 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.5583%2C8.2294%3B48.6822%2C8.3564) · So: Forbach → Rastatt [37 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.6822%2C8.3564%3B48.8580%2C8.2050), Rastatt → Offenburg [42 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.8580%2C8.2050%3B48.4761%2C7.9448) | mittel: Nationalparkzentrum Ruhestein, Holzbrücke Forbach, Schlösser in Rastatt | **geht**, aber die Tour bleibt zu kurz für 2 × 60–70 km |
 | **Wutach** (Hinterzarten → Stühlingen → Waldshut-Tiengen) | Sa: Offenburg → Hinterzarten [72 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B47.9036%2C8.1063), Hinterzarten → Stühlingen [47 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=47.9036%2C8.1063%3B47.7450%2C8.4450) · So: Stühlingen → Waldshut [27 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=47.7450%2C8.4450%3B47.6230%2C8.2140), Waldshut → Offenburg [116 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=47.6230%2C8.2140%3B48.4761%2C7.9448) | mittel: Titisee, Skimuseum Hinterzarten, Sauschwänzlebahn bei Blumberg, Altstadt Waldshut | **geht**, aber Tag 2 bleibt zu kurz und die Route folgt nicht dem Fluss |
 
@@ -74,7 +74,7 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
 
 - **Donauquelle und Schlosspark:** Die Quelle ist der natürliche Startpunkt eines Stadtrundgangs; vom
   Quelltopf führt ein Weg durch den Schlosspark ([Schwarzwald Tourismus: der perfekte Tag in Donaueschingen](https://www.schwarzwald-tourismus.info/schwarzwald/staedte/der-perfekte-tag/donaueschingen)).
-  Frei zugänglich; dort verabschiedet sie uns am Start.
+  Frei zugänglich; dort verabschiedet uns die Begleitung am Start.
 - **Museum Art.Plus** (Gegenwartskunst): Fr–So und Feiertag 11–17 Uhr, Eintritt frei
   ([Museum Art.Plus](https://www.museum-art-plus.com/en/your-visit/)). → **Sa 1.5. und So 2.5. offen** (aus
   dem Regelplan abgeleitet).
@@ -115,7 +115,7 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
 
 - **Sa Mittag in Tuttlingen** (ca. km 36): Stadt direkt an der Donau, Mittagspause in der Stadt.
   Parkplatz am Radweg **nicht recherchiert**.
-- **Sa Nachmittag Knopfmacherfelsen:** Mama sieht das Tal von oben; wir fahren unten vorbei
+- **Sa Nachmittag Knopfmacherfelsen:** Die Begleitung sieht das Tal von oben; wir fahren unten vorbei
   (der Radweg liegt im Tal, der Felsen oben — ein Treffen dort kostet einen Anstieg, **Einschätzung, ohne Quelle**).
 - **So Mittag in Sigmaringen** unter dem Schloss (ca. km 30, **geschätzt**). Parkplatz nah am Radweg
   **nicht recherchiert**.
@@ -127,7 +127,7 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
 | Wann | Fahrt | Zeit |
 |---|---|---|
 | Sa früh | Offenburg → Bad Wildbad (alle drei) | [80 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B48.7505%2C8.5507) |
-| Sa vormittags | Mama bleibt in Bad Wildbad (wir fahren hinauf zur Quelle und kommen wieder durch) | – |
+| Sa vormittags | Die Begleitung bleibt in Bad Wildbad (wir fahren hinauf zur Quelle und kommen wieder durch) | – |
 | Sa nachmittags | Bad Wildbad → Pforzheim | [31 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.7505%2C8.5507%3B48.8920%2C8.7050) |
 | So | Start von Tag 2 ist der Etappenort — keine Fahrt nötig | – |
 | So vormittags | Pforzheim → Kloster Maulbronn | [25 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.8920%2C8.7050%3B49.0003%2C8.8117) |
@@ -167,7 +167,7 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
 **Treffpunkte:**
 
 - **Sa Mittag in Bad Wildbad:** Der Weg zur Quelle führt hinauf und dann durch Bad Wildbad zurück
-  ins Tal. Mama kann uns dort zweimal sehen, am Start und auf dem Rückweg. Wann wir wieder durchkommen
+  ins Tal. Die Begleitung kann uns dort zweimal sehen, am Start und auf dem Rückweg. Wann wir wieder durchkommen
   (ca. km 35?), ist **unsicher**: Der Verlauf der komoot-Tour ist nur aus einem Suchergebnis bekannt.
 - **So Mittag in Vaihingen an der Enz** (Altstadt an der Enz), ca. km 30 **geschätzt**. Parkplatz am
   Radweg **nicht recherchiert**.
@@ -190,7 +190,7 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
 
 - **Schwenninger Moos mit Neckarursprung:** rund um die Uhr frei zugänglich, Rundweg 3,5 km mit
   Infotafeln ([Villingen-Schwenningen: Stadtbezirk Schwenningen](https://www.villingen-schwenningen.de/en/tourism-experience/experience-vs/places-of-interest/city-district-schwenningen/)).
-  Hier verabschiedet sie uns am Start.
+  Hier verabschiedet uns die Begleitung am Start.
 - **Franziskanermuseum Villingen:** Di–Sa 13–17, So und Feiertag 11–17 Uhr
   ([museum.de](https://www.museum.de/en/museen/franziskanermuseum)). → **Sa 1.5. vermutlich 11–17 Uhr**
   (Feiertag), ob Samstags- oder Feiertagszeit gilt, ist **unsicher**.
@@ -246,7 +246,7 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
 - **Ziel Offenburg/Kehl:** Altstadt **Gengenbach** an der Strecke (Öffnungszeiten entfallen; keine Quelle
   geöffnet, [Wikipedia](https://de.wikipedia.org/wiki/Gengenbach)); in Kehl über die Rheinbrücke nach Straßburg
   ([Wikipedia: Kehl](https://de.wikipedia.org/wiki/Kehl)) — Einschätzung, ohne Quelle zu Zeiten.
-- **Fazit:** Mama bringt hier wenig. Die Kinzig braucht keinen Caddy, das Ziel ist der Ausgangspunkt Offenburg.
+- **Fazit:** Das Begleitfahrzeug bringt hier wenig. Die Kinzig braucht keinen Caddy, das Ziel ist der Ausgangspunkt Offenburg.
 
 ### Murg (schwächer): Ruhestein → Forbach → Rastatt
 
@@ -263,7 +263,7 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
   ([Schloss Favorite](https://www.schloss-favorite-rastatt.de/en/visitor-information)); Garten ganzjährig frei.
   **Residenzschloss Rastatt:** nur mit Führung, April–Okt Do–So und Feiertag 14, 15, 16 Uhr; Quellen widersprechen sich — **unsicher**
   ([tourispo](https://tourispo.de/schloss-burg/residenzschloss-rastatt_preise-und-oeffnungszeiten.html)).
-- **Fazit:** Kurze Wege für Mama, aber die Tour bleibt zu kurz.
+- **Fazit:** Kurze Wege für das Begleitfahrzeug, aber die Tour bleibt zu kurz.
 
 ### Wutach (schwächer): Hinterzarten → Stühlingen → Waldshut-Tiengen
 
@@ -280,17 +280,17 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
 - **Ziel Waldshut-Tiengen:** Altstadt mit der von einem Bach durchflossenen Kaiserstraße ([Wikivoyage: Waldshut](https://de.wikivoyage.org/wiki/Waldshut));
   Tiengen mit Storchenturm und Schloss, Altstadt jederzeit frei zugänglich
   ([familienausflug.info](https://familienausflug.info/ausflugsziel/historische-altstadt-tiengen)).
-- **Fazit:** Gutes Angebot für Mama am Start, aber Tag 2 bleibt zu kurz.
+- **Fazit:** Gutes Angebot für die Begleitung am Start, aber Tag 2 bleibt zu kurz.
 
-## Vorschlag **[Vorschlag]**: Welche Tour passt mit Mama als Road Assistance am besten?
+## Vorschlag **[Vorschlag]**: Welche Tour passt mit Begleitfahrzeug am besten?
 
 Entschieden wird hier nichts.
 
 **Am besten passt die Donau (Donaueschingen → Beuron → Riedlingen).** Begründung:
 
-- **Fahrzeiten für Mama:** Ihre eigenen Wege sind kurz: am Sa ca. 1 h (Donaueschingen → Tuttlingen →
+- **Fahrzeiten des Begleitfahrzeugs:** Die eigenen Wege sind kurz: am Sa ca. 1 h (Donaueschingen → Tuttlingen →
   Beuron), am So ca. 1 h (Beuron → Sigmaringen → Riedlingen). Die langen Fahrten (95 und 154 min)
-  fahren wir gemeinsam. Mama nimmt der Donau ihren größten Nachteil, die Bahn-Rückfahrt von ca. 3:15 h mit
+  fahren wir gemeinsam. Das Begleitfahrzeug nimmt der Donau ihren größten Nachteil, die Bahn-Rückfahrt von ca. 3:15 h mit
   Umstieg und unsicherem Sonntagstakt; im Auto sind es ca. 2:35 h ohne Umstieg.
 - **Angebot an den drei Orten:** Das stärkste der Liste. Donauquelle und Schlosspark am Start,
   Knopfmacherfelsen und Kloster Beuron in der Mitte, Schloss Sigmaringen am So Vormittag, Heuneburg
@@ -299,18 +299,18 @@ Entschieden wird hier nichts.
 - **Parken:** Am Knopfmacherfelsen ist ein großer Parkplatz belegt; für Tuttlingen, Sigmaringen und
   Riedlingen ist ein Parkplatz am Radweg **nicht recherchiert**. Parken über Nacht entfällt.
 
-**Knapp dahinter Neckar und Enz.** Der Neckar hat die kürzesten Autowege (Mama fährt ca. 1 h pro Tag)
+**Knapp dahinter Neckar und Enz.** Der Neckar hat die kürzesten Autowege (ca. 1 h Fahrt pro Tag)
 und mit Tübingen das attraktivste Ziel. Die Enz hat mit Kloster Maulbronn, dem Gasometer und der Therme
-viel für Mama; in Bad Wildbad kann sie uns zweimal sehen.
+viel für die Begleitung; in Bad Wildbad sieht sie uns zweimal.
 
 **Ändern sich dadurch die Top 3?** **Nein.** Donau, Enz und Neckar bleiben vorne, in derselben
-Reihenfolge. Mit Mama gewinnt die Donau am meisten (lange Bahn-Rückfahrt entfällt). Die Kinzig verliert
+Reihenfolge. Mit Begleitfahrzeug gewinnt die Donau am meisten (lange Bahn-Rückfahrt entfällt). Die Kinzig verliert
 ihren einzigen Logistik-Vorteil (sie war die einzige Route ganz ohne Auto) und bleibt Ersatz. Murg und
 Wutach bleiben zu kurz.
 
 ## Offene Punkte
 
-- Darf Mama den Caddy mit Anhänger fahren (Versicherung, Fahrerkreis)? **Nicht geprüft.**
+- Darf die Begleitung den Caddy mit Anhänger fahren (Versicherung, Fahrerkreis)? **Nicht geprüft.**
 - Zimmer für drei Personen am Etappenort; in [logistik.md](logistik.md) sind nur zwei gerechnet.
 - Alle Öffnungszeiten für 2027 nach Erscheinen der Saisonpläne prüfen (meist im März).
 - Parkplätze nah am Radweg in Tuttlingen, Sigmaringen, Vaihingen, Rottweil, Rottenburg und an den Zielen.

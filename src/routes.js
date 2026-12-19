@@ -50,7 +50,7 @@ export const routes = [
         ['(a) Caddy zum Start, Bahn zurück', 'Sa Caddy hin, So zurück. Caddy 2 × 95 min; So Riedlingen → Donaueschingen ca. 1:45 h, 0 Umstiege {g}geschätzt{/g}, Sonntagstakt {u}unsicher{/u}; Räder 0 €; Parken in Donaueschingen: Betreiber, Preis, Nachtregel {u}nicht gefunden{/u}'],
         ['(b) Caddy zum Ziel, Bahn zum Start', 'Sa Caddy nach Riedlingen, Zug zum Start. Caddy 2 × 154 min; Bahn ca. 1:45 h {g}geschätzt{/g}; Räder 0 € (Sa); Parken in Riedlingen {u}nicht gefunden{/u}'],
         ['(c) ohne Caddy', 'Sa hin ca. 1:20 h, 0 Umstiege; So zurück ca. 3:15 h, 1 Umstieg {g}geschätzt{/g}, Sonntagstakt {u}unsicher{/u}; Räder 0 € (Sa, So)'],
-        ['(d) Vorschlag: Fr abends mit dem Caddy zum Start', 'Fr nach Ankunft der Eltern Caddy nach Donaueschingen, dort übernachten, Sa früh losradeln; So wie (a) zurück. Nutzen: früher Start, kein volles Radabteil am Feiertagsmorgen. Aufwand: Nacht in Donaueschingen extra ({u}nicht recherchiert{/u}), Parken 2 Nächte ({u}Regeln unbekannt{/u}). Möglich, wenn früher Start wichtig ist {u}Einschätzung{/u}'],
+        ['(d) Vorschlag: Fr abends mit dem Caddy zum Start', 'Fr nach der Anreise Caddy nach Donaueschingen, dort übernachten, Sa früh losradeln; So wie (a) zurück. Nutzen: früher Start, kein volles Radabteil am Feiertagsmorgen. Aufwand: Nacht in Donaueschingen extra ({u}nicht recherchiert{/u}), Parken 2 Nächte ({u}Regeln unbekannt{/u}). Möglich, wenn früher Start wichtig ist {u}Einschätzung{/u}'],
       ],
     },
     unterkunft: [
@@ -104,7 +104,7 @@ export const routes = [
         ['(a) Caddy zum Start, Bahn zurück', 'Sa Caddy nach Bad Wildbad (80 min), So ab Walheim über Bietigheim und Pforzheim mit der S 6 zurück, ca. 1:45 h, 2 Umstiege {g}geschätzt{/g}, Sonntagstakt {u}unsicher{/u}; Räder 0 €; Parken Bad Wildbad {u}nicht gefunden{/u}'],
         ['(b) Caddy zum Ziel, Bahn zum Start', 'Sa Caddy nach Walheim (107 min), Zug nach Bad Wildbad ca. 1:45 h, 2 Umstiege {g}geschätzt{/g}; Räder 0 € (Sa); Bahnhof Walheim hat Pkw-Stellplätze, Preis und Nachtregel {u}nicht gefunden{/u}'],
         ['(c) ohne Caddy', 'Sa hin ca. 2 h, 2 Umstiege; So zurück ca. 2:15 h, 2–3 Umstiege {g}geschätzt{/g}, Sonntagstakt {u}unsicher{/u}; Räder 0 € über Regionalzüge'],
-        ['(d) Vorschlag: Fr abends mit dem Caddy zum Start', 'Passt zu (a): Fr nach Ankunft der Eltern Caddy nach Bad Wildbad, dort übernachten, Sa früh und ausgeruht zur Quelle hinauf. Aufwand: Nacht in Bad Wildbad extra ({u}nicht recherchiert{/u}), Parken 2 Nächte ({u}Regeln unbekannt{/u}), am So ca. 1:45 h Zug zurück zum Caddy {g}geschätzt{/g}'],
+        ['(d) Vorschlag: Fr abends mit dem Caddy zum Start', 'Passt zu (a): Fr nach der Anreise Caddy nach Bad Wildbad, dort übernachten, Sa früh und ausgeruht zur Quelle hinauf. Aufwand: Nacht in Bad Wildbad extra ({u}nicht recherchiert{/u}), Parken 2 Nächte ({u}Regeln unbekannt{/u}), am So ca. 1:45 h Zug zurück zum Caddy {g}geschätzt{/g}'],
       ],
     },
     unterkunft: [
@@ -165,7 +165,7 @@ export const routes = [
         ['(a) Caddy zum Start, Bahn zurück', 'Sa Caddy hin, So zurück. Caddy 2 × 84 min; So Tübingen → Villingen ca. 1:45 h, 1–2 Umstiege {g}geschätzt{/g}, Sonntagstakt {u}unsicher{/u}; nur RE nehmen (Gäubahn-IC braucht Rad-Reservierung); Parken Villingen Bf: Contipark, 48 Plätze, 6 €/Tag, max. 2 Wochen (Nacht aus dem Tagestarif geschlossen {u}nicht ausdrücklich belegt{/u})'],
         ['(b) Caddy zum Ziel, Bahn zum Start', 'Sa Caddy nach Tübingen, Zug zum Start. Caddy 2 × 106 min; Bahn ca. 1:45 h {g}geschätzt{/g}; Räder 0 € (Sa); Parken Tübingen Hbf: Contipark, 16 €/Tag, max. 1 Woche'],
         ['(c) ohne Caddy', 'Sa hin ca. 1:05 h, 0 Umstiege; So zurück ca. 2:30 h, 2 Umstiege {g}geschätzt{/g}, Sonntagstakt {u}unsicher{/u}; Räder über Regionalzüge 0 €, über Stuttgart/Karlsruhe im IC/ICE 7,99–14,99 € pro Rad'],
-        ['(d) Vorschlag: Fr abends mit dem Caddy zum Start', 'Passt gut zu (a): Fr nach Ankunft der Eltern Caddy nach Villingen, dort übernachten, Sa früh losradeln, So wie (a) zurück. Beide Tage (je ca. 55 km) werden entspannter. Aufwand: Nacht in Villingen extra ({u}nicht recherchiert{/u}), Parken ca. 3 × 6 € = 18 € statt 12 € {u}aus dem Tagestarif gerechnet{/u}'],
+        ['(d) Vorschlag: Fr abends mit dem Caddy zum Start', 'Passt gut zu (a): Fr nach der Anreise Caddy nach Villingen, dort übernachten, Sa früh losradeln, So wie (a) zurück. Beide Tage (je ca. 55 km) werden entspannter. Aufwand: Nacht in Villingen extra ({u}nicht recherchiert{/u}), Parken ca. 3 × 6 € = 18 € statt 12 € {u}aus dem Tagestarif gerechnet{/u}'],
       ],
     },
     unterkunft: [
@@ -322,9 +322,9 @@ export const radmitnahmeQuellen = [
   ['bahn.de: Fahrradkarte Fernverkehr', 'https://www.bahn.de/angebot/zusatzticket/fahrrad/fahrradkarte-fernverkehr'],
 ];
 
-// Idee 0003: Mama als Road Assistance. Inhalte aus docs/recherche/mama-road-assistance.md
+// Idee 0003: Begleitfahrzeug (Road Assistance). Inhalte aus docs/recherche/begleitfahrzeug.md
 // (Autozeiten per OSRM, verlinkt; Öffnungszeiten aus Suchergebnis-Auszügen, 2027 unsicher).
-// ADR 0004: Der Caddy bleibt das Fahrzeug, mit Mama am Steuer; die Bahnvarianten bleiben die Alternative.
+// ADR 0004: Der Caddy bleibt das Fahrzeug, jetzt als Begleitfahrzeug; die Bahnvarianten bleiben die Alternative.
 const osrm = (a, b) => `https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=${a}%3B${b}`;
 const LL = {
   offenburg: '48.4761%2C7.9448',
@@ -343,9 +343,9 @@ const f = (wann, text, min, a, b) => ({ wann, text, min, url: osrm(LL[a], LL[b])
 
 // Pro Route: passt (Kurzurteil), fahrten (Ablauf mit Autozeiten), orte (2–3 Ideen je Ort), treffen.
 // Ideen: [Text mit {g}/{u}-Markierung, Link]. Zeiten gelten nach Angaben von 2024–2026 für Sa 1.5. (Feiertag) / So 2.5.2027.
-export const mama = {
+export const begleit = {
   donau: {
-    passt: 'Sehr gut. Mama nimmt der Donau die lange Bahn-Rückfahrt (ca. 3:15 h mit Umstieg); im Auto ca. 2:35 h. Ihre eigenen Wege: ca. 1 h pro Tag.',
+    passt: 'Sehr gut. Das Begleitfahrzeug nimmt der Donau die lange Bahn-Rückfahrt (ca. 3:15 h mit Umstieg); im Auto ca. 2:35 h. Eigene Wege des Begleitfahrzeugs: ca. 1 h pro Tag.',
     fahrten: [
       f('Sa früh', 'Offenburg → Donaueschingen, alle drei', 95, 'offenburg', 'donaueschingen'),
       f('Sa mittags', 'Donaueschingen → Tuttlingen (Treffpunkt, ca. km 36)', 28, 'donaueschingen', 'tuttlingen'),
@@ -371,13 +371,13 @@ export const mama = {
         ['Wimsener Höhle bei Zwiefalten: laut ADAC täglich 10–18 Uhr {u}unsicher{/u}', 'https://maps.adac.de/poi/wimsener-hoehle-reutlingen'],
       ] },
     ],
-    treffen: 'Sa Mittag in Tuttlingen (an der Donau), So Mittag in Sigmaringen unter dem Schloss. Parkplätze nah am Radweg {u}nicht recherchiert{/u}. Am Knopfmacherfelsen sieht Mama das Tal von oben; wir fahren unten vorbei.',
+    treffen: 'Sa Mittag in Tuttlingen (an der Donau), So Mittag in Sigmaringen unter dem Schloss. Parkplätze nah am Radweg {u}nicht recherchiert{/u}. Vom Knopfmacherfelsen sieht die Begleitung das Tal von oben; wir fahren unten vorbei.',
   },
   enz: {
-    passt: 'Gut. Kurze Wege (Mama fährt ca. 30–90 min pro Tag), viel Angebot; Mama spart hin und zurück je 2–3 Umstiege.',
+    passt: 'Gut. Kurze Wege (ca. 30–90 min Fahrt pro Tag), viel Angebot; das Begleitfahrzeug spart hin und zurück je 2–3 Umstiege.',
     fahrten: [
       f('Sa früh', 'Offenburg → Bad Wildbad, alle drei', 80, 'offenburg', 'wildbad'),
-      f('Sa nachm.', 'Bad Wildbad → Pforzheim (vormittags bleibt Mama in Bad Wildbad)', 31, 'wildbad', 'pforzheim'),
+      f('Sa nachm.', 'Bad Wildbad → Pforzheim (vormittags bleibt das Begleitfahrzeug in Bad Wildbad)', 31, 'wildbad', 'pforzheim'),
       f('So vorm.', 'Pforzheim → Kloster Maulbronn', 25, 'pforzheim', 'maulbronn'),
       f('So mittags', 'Maulbronn → Vaihingen an der Enz (Treffpunkt, ca. km 30 {g}geschätzt{/g})', 16, 'maulbronn', 'vaihingen'),
       f('So nachm.', 'Vaihingen → Walheim', 29, 'vaihingen', 'walheim'),
@@ -402,7 +402,7 @@ export const mama = {
     treffen: 'Sa in Bad Wildbad zweimal: am Start und wenn wir von der Quelle zurück durchkommen (wann, {u}unsicher{/u}). So Mittag in Vaihingen an der Enz. Parkplätze am Radweg {u}nicht recherchiert{/u}.',
   },
   neckar: {
-    passt: 'Gut. Die kürzesten Autowege der Top 3 (Mama fährt ca. 1 h pro Tag), Tübingen als Ziel ist für Mama am attraktivsten.',
+    passt: 'Gut. Die kürzesten Autowege der Top 3 (ca. 1 h Fahrt pro Tag), Tübingen ist als Ziel für die Begleitung am attraktivsten.',
     fahrten: [
       f('Sa früh', 'Offenburg → Villingen, alle drei', 84, 'offenburg', 'villingen'),
       f('Sa mittags', 'Villingen → Rottweil (Treffpunkt, ca. km 27–29)', 27, 'villingen', 'rottweil'),
@@ -430,7 +430,7 @@ export const mama = {
     treffen: 'Sa Mittag in Rottweil (Altstadt über dem Tal, Radweg unten), So in Horb (Kaffee) oder Rottenburg (Mittag, ca. km 42 {g}geschätzt{/g}). Parkplätze am Radweg {u}nicht recherchiert{/u}.',
   },
   kinzig: {
-    passt: 'Bringt wenig: Die Kinzig braucht ohnehin keinen Caddy, das Ziel ist der Ausgangspunkt Offenburg. Mama wäre vor allem Gesellschaft.',
+    passt: 'Bringt wenig: Die Kinzig braucht ohnehin keinen Caddy, das Ziel ist der Ausgangspunkt Offenburg. Das Begleitfahrzeug wäre vor allem Gesellschaft.',
     fahrten: [
       f('Sa früh', 'Offenburg → Freudenstadt, alle drei', 51, 'offenburg', 'freudenstadt'),
       f('Sa mittags', 'Freudenstadt → Alpirsbach', 20, 'freudenstadt', 'alpirsbach'),
@@ -455,7 +455,7 @@ export const mama = {
     treffen: 'Unterwegs liegen 14 Bahnhöfe und viele Orte an der Strecke; Treffpunkte {u}nicht recherchiert{/u}.',
   },
   murg: {
-    passt: 'Geht, mit kurzen Wegen für Mama, aber die Tour bleibt zu kurz für 2 × 60–70 km.',
+    passt: 'Geht, mit kurzen Wegen für das Begleitfahrzeug, aber die Tour bleibt zu kurz für 2 × 60–70 km.',
     fahrten: [
       f('Sa früh', 'Offenburg → Ruhestein, alle drei', 48, 'offenburg', 'ruhestein'),
       f('Sa nachm.', 'Ruhestein → Forbach', 45, 'ruhestein', 'forbach'),
@@ -504,7 +504,7 @@ export const mama = {
   },
 };
 
-export const mamaVorschlag = 'Mit Mama als Road Assistance passt die Donau am besten: Ihre Wege sind kurz, das Angebot an Start, Mitte und Ziel ist das stärkste, und die lange Bahn-Rückfahrt entfällt. Knapp dahinter Neckar (kürzeste Autowege, Tübingen) und Enz (Maulbronn, Gasometer, Therme). Die Top 3 ändern sich nicht.';
+export const begleitVorschlag = 'Mit Begleitfahrzeug passt die Donau am besten: Die Autowege sind kurz, das Angebot an Start, Mitte und Ziel ist das stärkste, und die lange Bahn-Rückfahrt entfällt. Knapp dahinter Neckar (kürzeste Autowege, Tübingen) und Enz (Maulbronn, Gasometer, Therme). Die Top 3 ändern sich nicht.';
 
 // Idee 0012: Caddy-Variante je Route für die Gesamt-Autostrecke (aus docs/recherche/logistik.md).
 // bei: 'start' = Caddy hin und zurück zum Start (2 × Offenburg → Start), 'ziel' = 2 × Offenburg → Ziel.
