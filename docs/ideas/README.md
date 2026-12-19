@@ -90,6 +90,7 @@ flowchart TD
 
 | # | Idee | Value | Datum · Ergebnis |
 |---|---|---|---|
+| [0016](0016-favicon.md) | Favicon für die Auswahlseite (Rad über Welle) | 5 | 2026-12-19 · von der Hauptsitzung; public/favicon.svg, in index.html verlinkt |
 | [0015](0015-familie-neutral-benennen.md) | Familie raus: neutrale Rollen (Begleitfahrzeug, wir zwei) | 9 | 2026-12-19 · von der Hauptsitzung; Seite, Recherche, README, AGENTS neutral |
 | [0014](0014-rechtschreibpruefung.md) | Rechtschreibprüfung von Seite und Recherche | 8 | 2026-12-19 · von Hand (kein deutsches Wörterbuch): 53 Wortänderungen, v. a. „Sa Vormittag“, „Feiertagsmorgen“, einzelne Sätze geglättet |
 | [0013](0013-offenburg-ist-ausgangspunkt-nicht-zuhause.md) | Offenburg ist Ausgangspunkt, nicht „zu Hause“ | 9 | 2026-12-19 · Wortwahl in Seite und Recherche angepasst, grep ohne Treffer |

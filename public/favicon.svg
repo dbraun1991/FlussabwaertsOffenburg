@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Idee 0016: Favicon, Rad über Welle, Farben aus src/style.css (--wasser, --wasser-hell) -->
+  <rect width="64" height="64" rx="14" fill="#17607a"/>
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="17" cy="33" r="10"/>
+    <circle cx="47" cy="33" r="10"/>
+    <path d="M17 33 L26 19 H40 L47 33 M26 19 L32 33 L40 19 M23 14 H29"/>
+  </g>
+  <path d="M5 54 q6.75 -6 13.5 0 t13.5 0 t13.5 0 t13.5 0" fill="none" stroke="#d7ecf2" stroke-width="4" stroke-linecap="round"/>
+</svg>
