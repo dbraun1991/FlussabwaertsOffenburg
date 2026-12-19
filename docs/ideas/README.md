@@ -67,6 +67,7 @@ flowchart TD
 
 | # | Idee | Value | Hinweis |
 |---|---|---|---|
+| [0014](0014-rechtschreibpruefung.md) | Rechtschreibprüfung von Seite und Recherche | 8 | nach 0013 |
 | [0013](0013-offenburg-ist-ausgangspunkt-nicht-zuhause.md) | Offenburg ist Ausgangspunkt, nicht „zu Hause“ | 9 | nur Wortwahl |
 
 ## In Arbeit
