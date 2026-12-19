@@ -71,7 +71,7 @@ Schloss Ortenberg [1]. Auf den ersten rund 25 km ordentliches Gefälle, danach e
   ca. 60 km (40,9 + 19 km [1][3]), Tag 1 bleibt bei 48,9 km. Ein späterer Etappenort (z. B.
   Haslach) würde Tag 2 entsprechend kürzen; zusammen sind es nur ca. 109 km. Darum rutscht die Kinzig
   vom Vorschlag zum Ersatz.
-- **Besonderheit:** Die Kinzig fließt durch Offenburg. Ohne Kehl endet die Tour vor der Haustür; der Caddy
+- **Besonderheit:** Die Kinzig fließt durch Offenburg. Ohne Kehl endet die Tour am Ausgangspunkt Offenburg; der Caddy
   wird nicht gebraucht (Hinweg mit RS 1). Loßburg-Rodt nahe der Quelle wird seit 15.12.2024 von
   den meisten Zügen nicht mehr bedient [4], darum Start in Freudenstadt.
 - **Ende April:** Zu Wetter, Sperrungen oder Hochwasser fanden sich in den Quellen keine Angaben.

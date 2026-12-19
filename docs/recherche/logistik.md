@@ -77,10 +77,10 @@ Bisher: Etappenort Fridingen, Ziel Sigmaringen (2 × ca. 45 km).
 
 | Variante | Ablauf | Fahrzeit Caddy | Bahn (Schätzung, unsicher) | Radkosten | Caddy über Nacht |
 |---|---|---|---|---|---|
-| (a) Caddy zum Start, Bahn zurück | Sa: Caddy nach Donaueschingen, radeln. So: ab Riedlingen RE 55 nach Donaueschingen, Caddy heim | hin [95 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B47.9530%2C8.4970), zurück 95 min | Riedlingen → Donaueschingen ca. 1:45 h, 0 Umstiege (RE 55 fährt Ulm–Riedlingen–Sigmaringen–Donaueschingen, [Bahndampf](https://www.bahndampf.de/erlebnisbahnen/deutschland/donautalbahn), [Wikipedia](https://de.wikipedia.org/wiki/Bahnstrecke_Tuttlingen%E2%80%93Inzigkofen)); Sonntagstakt **unsicher** | 0 € (So) | Bahnhof Donaueschingen hat Parkplätze; Betreiber, Preis und Regeln für die Nacht **nicht gefunden** ([db.info](https://db.info/donaueschingen)). Gespann (Caddy + Anhänger) braucht Platz (Einschätzung) |
-| (b) Caddy zum Ziel, Bahn zum Start | Sa: Caddy nach Riedlingen, Bahn nach Donaueschingen, radeln. So: ab Riedlingen Caddy heim | hin [154 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B48.1527%2C9.4735), zurück 154 min | Riedlingen → Donaueschingen ca. 1:45 h, 0 Umstiege; Feiertagstakt **unsicher** | 0 € (Sa) | Riedlingen: **nicht gefunden** |
+| (a) Caddy zum Start, Bahn zurück | Sa: Caddy nach Donaueschingen, radeln. So: ab Riedlingen RE 55 nach Donaueschingen, Caddy zurück nach Offenburg | hin [95 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B47.9530%2C8.4970), zurück 95 min | Riedlingen → Donaueschingen ca. 1:45 h, 0 Umstiege (RE 55 fährt Ulm–Riedlingen–Sigmaringen–Donaueschingen, [Bahndampf](https://www.bahndampf.de/erlebnisbahnen/deutschland/donautalbahn), [Wikipedia](https://de.wikipedia.org/wiki/Bahnstrecke_Tuttlingen%E2%80%93Inzigkofen)); Sonntagstakt **unsicher** | 0 € (So) | Bahnhof Donaueschingen hat Parkplätze; Betreiber, Preis und Regeln für die Nacht **nicht gefunden** ([db.info](https://db.info/donaueschingen)). Gespann (Caddy + Anhänger) braucht Platz (Einschätzung) |
+| (b) Caddy zum Ziel, Bahn zum Start | Sa: Caddy nach Riedlingen, Bahn nach Donaueschingen, radeln. So: ab Riedlingen Caddy zurück nach Offenburg | hin [154 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B48.1527%2C9.4735), zurück 154 min | Riedlingen → Donaueschingen ca. 1:45 h, 0 Umstiege; Feiertagstakt **unsicher** | 0 € (Sa) | Riedlingen: **nicht gefunden** |
 | (c) ohne Caddy | Sa: RE 2 Offenburg → Donaueschingen. So: Riedlingen → Donaueschingen → Offenburg | – | hin ca. 1:20 h, 0 Umstiege; zurück ca. 3:15 h, 1 Umstieg (Donaueschingen); Sonntagstakt **unsicher** | 0 € (Sa, So) | entfällt |
-| (d) **[Vorschlag]** Fr abends mit dem Caddy zum Start | Fr nach Ankunft der Eltern (ca. 15 Uhr+): Caddy nach Donaueschingen, dort übernachten. Sa früh losradeln. So: wie (a) mit RE 55 zurück zum Caddy, heim | 2 × 95 min | wie (a) | 0 € (So) | Donaueschingen 2 Nächte; Preis und Regeln **nicht gefunden**. Unterkunft in Donaueschingen **nicht recherchiert** |
+| (d) **[Vorschlag]** Fr abends mit dem Caddy zum Start | Fr nach Ankunft der Eltern (ca. 15 Uhr+): Caddy nach Donaueschingen, dort übernachten. Sa früh losradeln. So: wie (a) mit RE 55 zurück zum Caddy, dann nach Offenburg | 2 × 95 min | wie (a) | 0 € (So) | Donaueschingen 2 Nächte; Preis und Regeln **nicht gefunden**. Unterkunft in Donaueschingen **nicht recherchiert** |
 
 Übernachtung in Beuron (keine Buchung):
 
@@ -101,7 +101,7 @@ dann wird Tag 1 ca. 50 km und Tag 2 ca. 74 km lang (Einschätzung).
 die Räder fahren gratis, und kein Auto muss geparkt oder abgeholt werden. Der Preis dafür ist die
 lange Rückfahrt mit einem Umstieg am Sonntag, jetzt ca. 3:15 h ab Riedlingen statt 2:45 h ab
 Sigmaringen (volle Züge möglich, Sonntagstakt unsicher). Plan B: (a), dann sitzt man am So nur ca.
-1:45 h im Zug und fährt mit dem Caddy heim.
+1:45 h im Zug und fährt mit dem Caddy zurück nach Offenburg.
 
 **(d) Fr abends zum Start, bewertet:** Nutzen: Sa früh ohne Zugfahrt losradeln, kein volles
 Radabteil am Feiertagmorgen; bei 60 km am ersten Tag wichtiger als bisher bei 45 km. Aufwand: eine
@@ -116,10 +116,10 @@ Neckar (Pforzheim–Walheim 59,4 km). Kilometer: [flussradtouren.md](flussradtou
 
 | Variante | Ablauf | Fahrzeit Caddy | Bahn (Schätzung, unsicher) | Radkosten | Caddy über Nacht |
 |---|---|---|---|---|---|
-| (a) Caddy zum Start, Bahn zurück | Sa: Caddy nach Bad Wildbad, radeln. So: ab Walheim über Bietigheim und Pforzheim mit der S 6 zurück nach Bad Wildbad, Caddy heim | hin [80 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B48.7505%2C8.5507), zurück 80 min | Walheim → Bad Wildbad ca. 1:45 h, 2 Umstiege; S 6 Pforzheim–Bad Wildbad ca. 35 min ([Wikipedia](https://en.wikipedia.org/wiki/Enz_Valley_Railway); Fahrzeit aus einer undatierten Abfahrtsanzeige, **unsicher**); Sonntagstakt **unsicher** | 0 € (So) | Bad Wildbad: **nicht gefunden** |
-| (b) Caddy zum Ziel, Bahn zum Start | Sa: Caddy nach Walheim, Bahn nach Bad Wildbad, radeln. So: ab Walheim Caddy heim | hin [107 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B49.0147%2C9.1513), zurück 107 min | Walheim → Bad Wildbad ca. 1:45 h, 2 Umstiege; Feiertagstakt **unsicher** | 0 € (Sa) | Bahnhof Walheim (Württ) hat Pkw-Stellplätze, Preis und Regeln für die Nacht **nicht gefunden** ([bahnhof.de](https://www.bahnhof.de/walheim-wuertt)) |
+| (a) Caddy zum Start, Bahn zurück | Sa: Caddy nach Bad Wildbad, radeln. So: ab Walheim über Bietigheim und Pforzheim mit der S 6 zurück nach Bad Wildbad, Caddy zurück nach Offenburg | hin [80 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B48.7505%2C8.5507), zurück 80 min | Walheim → Bad Wildbad ca. 1:45 h, 2 Umstiege; S 6 Pforzheim–Bad Wildbad ca. 35 min ([Wikipedia](https://en.wikipedia.org/wiki/Enz_Valley_Railway); Fahrzeit aus einer undatierten Abfahrtsanzeige, **unsicher**); Sonntagstakt **unsicher** | 0 € (So) | Bad Wildbad: **nicht gefunden** |
+| (b) Caddy zum Ziel, Bahn zum Start | Sa: Caddy nach Walheim, Bahn nach Bad Wildbad, radeln. So: ab Walheim Caddy zurück nach Offenburg | hin [107 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B49.0147%2C9.1513), zurück 107 min | Walheim → Bad Wildbad ca. 1:45 h, 2 Umstiege; Feiertagstakt **unsicher** | 0 € (Sa) | Bahnhof Walheim (Württ) hat Pkw-Stellplätze, Preis und Regeln für die Nacht **nicht gefunden** ([bahnhof.de](https://www.bahnhof.de/walheim-wuertt)) |
 | (c) ohne Caddy | Sa: Offenburg → Karlsruhe → Pforzheim → Bad Wildbad. So: Walheim → Bietigheim → Mühlacker → Karlsruhe → Offenburg | – | hin ca. 2 h, 2 Umstiege; zurück ca. 2:15 h, 2–3 Umstiege; Sonntagstakt **unsicher** | 0 € über Regionalzüge | entfällt |
-| (d) **[Vorschlag]** Fr abends mit dem Caddy zum Start | Fr nach Ankunft der Eltern: Caddy nach Bad Wildbad, dort übernachten, Sa früh zur Quelle hinauf. So: wie (a) zurück zum Caddy, heim | 2 × 80 min | wie (a) | 0 € (So) | Bad Wildbad 2 Nächte: **nicht gefunden**. Unterkunft in Bad Wildbad **nicht recherchiert** |
+| (d) **[Vorschlag]** Fr abends mit dem Caddy zum Start | Fr nach Ankunft der Eltern: Caddy nach Bad Wildbad, dort übernachten, Sa früh zur Quelle hinauf. So: wie (a) zurück zum Caddy, dann nach Offenburg | 2 × 80 min | wie (a) | 0 € (So) | Bad Wildbad 2 Nächte: **nicht gefunden**. Unterkunft in Bad Wildbad **nicht recherchiert** |
 
 Übernachtung in Pforzheim (keine Buchung):
 
@@ -149,10 +149,10 @@ bis Horb“ (2 × ca. 39 km) entfällt, sie ist zu kurz.
 
 | Variante | Ablauf | Fahrzeit Caddy | Bahn (Schätzung, unsicher) | Radkosten | Caddy über Nacht |
 |---|---|---|---|---|---|
-| (a) Caddy zum Start, Bahn zurück | Sa: Caddy nach Villingen, radeln. So: Tübingen → Horb → Rottweil → Villingen mit Regionalzügen, Caddy heim | hin [84 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B48.0587%2C8.4605), zurück 84 min | Tübingen → Villingen ca. 1:45 h, 1–2 Umstiege; Sonntagstakt **unsicher** | 0 € (So, nur RE; Gäubahn-IC bräuchte eine Reservierung) | Villingen Bf: Contipark, 48 Plätze, rund um die Uhr, **6 €/Tag**, max. 2 Wochen ([db.info](https://db.info/villingen-schwarzw/parkplaetze)). Dass man über Nacht stehen darf, ist aus dem Tagestarif geschlossen, nicht ausdrücklich belegt |
-| (b) Caddy zum Ziel, Bahn zum Start | Sa: Caddy nach Tübingen, Bahn nach Villingen, radeln. So: Caddy heim | hin [106 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B48.5160%2C9.0560), zurück 106 min | Tübingen → Villingen ca. 1:45 h, 1–2 Umstiege; Feiertagstakt **unsicher** | 0 € (Sa) | Tübingen Hbf: Contipark, **16 €/Tag**, max. 1 Woche ([db.info](https://db.info/tuebingen-hbf/parkplaetze)) |
+| (a) Caddy zum Start, Bahn zurück | Sa: Caddy nach Villingen, radeln. So: Tübingen → Horb → Rottweil → Villingen mit Regionalzügen, Caddy zurück nach Offenburg | hin [84 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B48.0587%2C8.4605), zurück 84 min | Tübingen → Villingen ca. 1:45 h, 1–2 Umstiege; Sonntagstakt **unsicher** | 0 € (So, nur RE; Gäubahn-IC bräuchte eine Reservierung) | Villingen Bf: Contipark, 48 Plätze, rund um die Uhr, **6 €/Tag**, max. 2 Wochen ([db.info](https://db.info/villingen-schwarzw/parkplaetze)). Dass man über Nacht stehen darf, ist aus dem Tagestarif geschlossen, nicht ausdrücklich belegt |
+| (b) Caddy zum Ziel, Bahn zum Start | Sa: Caddy nach Tübingen, Bahn nach Villingen, radeln. So: Caddy zurück nach Offenburg | hin [106 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B48.5160%2C9.0560), zurück 106 min | Tübingen → Villingen ca. 1:45 h, 1–2 Umstiege; Feiertagstakt **unsicher** | 0 € (Sa) | Tübingen Hbf: Contipark, **16 €/Tag**, max. 1 Woche ([db.info](https://db.info/tuebingen-hbf/parkplaetze)) |
 | (c) ohne Caddy | Sa: RE 2 Offenburg → Villingen. So: ab Tübingen über Horb und Freudenstadt (nur Regionalzüge) oder über Stuttgart/Karlsruhe | – | hin ca. 1:05 h, 0 Umstiege; zurück ca. 2:30 h, 2 Umstiege; Sonntagstakt **unsicher** | 0 € über Regionalzüge; über Stuttgart/Karlsruhe im IC/ICE 7,99–14,99 € pro Rad | entfällt |
-| (d) **[Vorschlag]** Fr abends mit dem Caddy zum Start | Fr nach Ankunft der Eltern: Caddy nach Villingen, übernachten, Sa früh losradeln. So: wie (a) mit Regionalzügen zurück zum Caddy, heim | 2 × 84 min | wie (a) | 0 € (So) | Villingen Bf: 6 €/Tag, für Fr–So also ca. 3 × 6 € = 18 € (aus dem Tagestarif gerechnet, **unsicher**). Unterkunft in Villingen **nicht recherchiert** |
+| (d) **[Vorschlag]** Fr abends mit dem Caddy zum Start | Fr nach Ankunft der Eltern: Caddy nach Villingen, übernachten, Sa früh losradeln. So: wie (a) mit Regionalzügen zurück zum Caddy, dann nach Offenburg | 2 × 84 min | wie (a) | 0 € (So) | Villingen Bf: 6 €/Tag, für Fr–So also ca. 3 × 6 € = 18 € (aus dem Tagestarif gerechnet, **unsicher**). Unterkunft in Villingen **nicht recherchiert** |
 
 Übernachtung in Sulz (keine Buchung):
 
@@ -173,7 +173,7 @@ lange Bahnfahrt mit zwei Umstiegen bis Offenburg angewiesen. Wer ohne Auto fahre
 Rückfahrt ab Tübingen über Horb und Freudenstadt.
 
 **(d) Fr abends zum Start, bewertet:** Passt gut zu (a), denn der Caddy fährt ohnehin nach Villingen
-und kommt von dort heim. Nutzen: Sa früh starten, beide Tage (je ca. 55 km) werden entspannter. Aufwand: eine zusätzliche Nacht in Villingen (nicht recherchiert) und ca. 18 €
+und fährt von dort zurück nach Offenburg. Nutzen: Sa früh starten, beide Tage (je ca. 55 km) werden entspannter. Aufwand: eine zusätzliche Nacht in Villingen (nicht recherchiert) und ca. 18 €
 Parken statt 12 €. Sinnvoll, wenn die Eltern Fr nach der Ankunft keine Hilfe mehr brauchen
 (Einschätzung, ohne Quelle).
 
@@ -186,15 +186,15 @@ Kehl, kommen die 19 km zurück nach Offenburg dazu (oder ein Zug, **nicht recher
 
 Etappenort: **Hausach** (km 48,9; alternativ Wolfach, ca. 5 km früher, Einschätzung).
 
-Besonderheit: Das Ziel ist Offenburg, also zu Hause. Variante (b) („Caddy zum Ziel“) ist damit
+Besonderheit: Das Ziel ist Offenburg, also der Ausgangspunkt. Variante (b) („Caddy zum Ziel“) ist damit
 dasselbe wie (c).
 
 | Variante | Ablauf | Fahrzeit Caddy | Bahn (Schätzung, unsicher) | Radkosten | Caddy über Nacht |
 |---|---|---|---|---|---|
-| (a) Caddy zum Start, Bahn zurück | Sa: Caddy nach Freudenstadt, radeln. So: in Offenburg ankommen, dann RS 1 nach Freudenstadt und Caddy heim | hin [51 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B48.4635%2C8.4118), zurück 51 min | Offenburg → Freudenstadt ca. 1:30 h, 0 Umstiege | 0 € | Freudenstadt Hbf: **nicht gefunden**. Ergibt keinen Sinn: zusätzliche Fahrt nach der Tour |
-| (b) Caddy zum Ziel = (c) | Caddy bleibt zu Hause in Offenburg | – | wie (c) | 0 € | zu Hause |
-| (c) ohne Caddy | Sa: RS 1 Offenburg → Freudenstadt, direkt, stündlich ([Wikipedia](https://de.wikipedia.org/wiki/Bahnstrecke_Hausach%E2%80%93Schiltach); Feiertagstakt **unsicher**). So: nach Hause radeln | – | hin ca. 1:30 h, 0 Umstiege; zurück entfällt | 0 € (Sa) | entfällt |
-| (d) **[Vorschlag]** Fr abends mit dem Caddy zum Start | Fr nach Ankunft der Eltern: Caddy nach Freudenstadt, übernachten, Sa früh losradeln. So: in Offenburg ankommen, RS 1 nach Freudenstadt, Caddy heim | 2 × 51 min | So zurück zum Caddy ca. 1:30 h (Schätzung) | 0 € (So) | Freudenstadt 2 Nächte: **nicht gefunden** |
+| (a) Caddy zum Start, Bahn zurück | Sa: Caddy nach Freudenstadt, radeln. So: in Offenburg ankommen, dann RS 1 nach Freudenstadt und Caddy zurück nach Offenburg | hin [51 min](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=48.4761%2C7.9448%3B48.4635%2C8.4118), zurück 51 min | Offenburg → Freudenstadt ca. 1:30 h, 0 Umstiege | 0 € | Freudenstadt Hbf: **nicht gefunden**. Ergibt keinen Sinn: zusätzliche Fahrt nach der Tour |
+| (b) Caddy zum Ziel = (c) | Caddy bleibt in Offenburg | – | wie (c) | 0 € | in Offenburg |
+| (c) ohne Caddy | Sa: RS 1 Offenburg → Freudenstadt, direkt, stündlich ([Wikipedia](https://de.wikipedia.org/wiki/Bahnstrecke_Hausach%E2%80%93Schiltach); Feiertagstakt **unsicher**). So: zurück nach Offenburg radeln | – | hin ca. 1:30 h, 0 Umstiege; zurück entfällt | 0 € (Sa) | entfällt |
+| (d) **[Vorschlag]** Fr abends mit dem Caddy zum Start | Fr nach Ankunft der Eltern: Caddy nach Freudenstadt, übernachten, Sa früh losradeln. So: in Offenburg ankommen, RS 1 nach Freudenstadt, Caddy zurück nach Offenburg | 2 × 51 min | So zurück zum Caddy ca. 1:30 h (Schätzung) | 0 € (So) | Freudenstadt 2 Nächte: **nicht gefunden** |
 
 Übernachtung in Hausach / Wolfach (keine Buchung):
 
@@ -208,7 +208,7 @@ In und um Wolfach: 42 Hotels ab 41 € pro Bett und Nacht, im Schnitt ca. 69 €
 ([preiswert-uebernachten.de](https://www.preiswert-uebernachten.de/hotels/wolfach/4640), undatiert).
 
 **[Vorschlag] Am wenigsten Aufwand: (c) ohne Caddy.** Ein Direktzug ohne Umstieg, keine Rückfahrt,
-keine Parkfrage, und am Sonntag radelt man einfach nach Hause. Von allen Routen und Varianten ist
+keine Parkfrage, und am Sonntag radelt man einfach zurück nach Offenburg. Von allen Routen und Varianten ist
 das die mit dem wenigsten Aufwand. Bei Zugausfall ist der Caddy Plan B (51 min nach Freudenstadt).
 
 **(d) Fr abends zum Start, bewertet:** Lohnt sich hier kaum. Der Caddy stünde in Freudenstadt und

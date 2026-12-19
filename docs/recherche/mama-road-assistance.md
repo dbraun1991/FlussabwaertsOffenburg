@@ -246,7 +246,7 @@ Rückweg mit der Bahn fallen weg, ebenso Parken über Nacht und der Sonntagstakt
 - **Ziel Offenburg/Kehl:** Altstadt **Gengenbach** an der Strecke (Öffnungszeiten entfallen; keine Quelle
   geöffnet, [Wikipedia](https://de.wikipedia.org/wiki/Gengenbach)); in Kehl über die Rheinbrücke nach Straßburg
   ([Wikipedia: Kehl](https://de.wikipedia.org/wiki/Kehl)) — Einschätzung, ohne Quelle zu Zeiten.
-- **Fazit:** Mama bringt hier wenig. Die Kinzig braucht keinen Caddy, das Ziel ist zu Hause.
+- **Fazit:** Mama bringt hier wenig. Die Kinzig braucht keinen Caddy, das Ziel ist der Ausgangspunkt Offenburg.
 
 ### Murg (schwächer): Ruhestein → Forbach → Rastatt
 

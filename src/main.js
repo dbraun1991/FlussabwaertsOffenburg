@@ -156,7 +156,7 @@ const ebenen = {};   // Idee 0012: Linie und Marker je Route, für den Filter
 });
 
 L.circleMarker(OFFENBURG, { radius: 7, color: '#1f2a2e', weight: 2, fillColor: '#fff', fillOpacity: 1 })
-  .addTo(map).bindTooltip('Offenburg (zu Hause)');
+  .addTo(map).bindTooltip('Offenburg (Ausgangspunkt)');
 
 routes.forEach((r) => {
   const pts = r.punkte.map((p) => p.ll);

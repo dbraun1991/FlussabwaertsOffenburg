@@ -68,7 +68,6 @@ flowchart TD
 | # | Idee | Value | Hinweis |
 |---|---|---|---|
 | [0014](0014-rechtschreibpruefung.md) | Rechtschreibprüfung von Seite und Recherche | 8 | nach 0013 |
-| [0013](0013-offenburg-ist-ausgangspunkt-nicht-zuhause.md) | Offenburg ist Ausgangspunkt, nicht „zu Hause“ | 9 | nur Wortwahl |
 
 ## In Arbeit
 
@@ -92,6 +91,7 @@ flowchart TD
 
 | # | Idee | Value | Datum · Ergebnis |
 |---|---|---|---|
+| [0013](0013-offenburg-ist-ausgangspunkt-nicht-zuhause.md) | Offenburg ist Ausgangspunkt, nicht „zu Hause“ | 9 | 2026-12-19 · Wortwahl in Seite und Recherche angepasst, grep ohne Treffer |
 | [0012](0012-autofahrt-ab-offenburg-km-und-zeit.md) | Autofahrt ab Offenburg: km/Zeit zu Start, Mitte, Ziel; Filter und Radius | 8 | 2026-12-19 · `scripts/car-times.mjs` → `src/car-times.json`; Autospalten sortierbar, Filter 45/60/90 min, Ringe 50/100 km |
 | [0003](0003-recherche-ausfluege-mutter.md) | Mama als Road Assistance: welche Tour, was tut sie an Start, Mitte, Ziel | 9 | 2026-12-19 · [mama-road-assistance.md](../recherche/mama-road-assistance.md), Block je Route auf der Seite; [Vorschlag]: Donau passt am besten, Top 3 unverändert |
 | [0011](0011-umzug-ins-github-repo.md) | Umzug ins GitHub-Repo FlussabwaertsOffenburg | 10 | 2026-12-19 · Projekt in `FlussabwaertsOffenburg` (6 Commits, nicht gepusht), Pages-Workflow mit Vite-Build; alter Ordner ist Archiv |

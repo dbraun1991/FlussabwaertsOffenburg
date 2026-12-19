@@ -209,7 +209,7 @@ export const routes = [
     fortsetzung: 'Quelle bis Mündung komplett fahrbar (Quelle bei Loßburg, Mündung bei Kehl-Auenheim). Danach ist die Kinzig „fertig“; höchstens der Rhein-Radweg ab Kehl.',
     text: 'Durch das Kinzigtal im mittleren Schwarzwald: Freudenstadts großer Marktplatz, das Kloster in Alpirsbach, Glashütte und Flößermuseum in Wolfach, die Burgruine Hohengeroldseck, Schloss Ortenberg. Auf den ersten rund 25 km ordentliches Gefälle, danach ein ruhigeres Tal; 14 Bahnhöfe entlang der Strecke, Schwierigkeit „mittel“. Loßburg-Rodt nahe der Quelle wird seit Dezember 2024 kaum noch bedient, darum Start in Freudenstadt.',
     pro: [
-      'Einfachste Logistik: hin mit dem Direktzug, das Ziel ist zu Hause',
+      'Einfachste Logistik: hin mit dem Direktzug, das Ziel ist der Ausgangspunkt Offenburg',
       'Kein Caddy, kein Parken, kaum Rückfahrt',
       'Quelle bis Mündung lässt sich komplett fahren (bis Kehl)',
     ],
@@ -221,10 +221,10 @@ export const routes = [
     april: 'Zu Wetter, Sperrungen oder Hochwasser keine Angaben gefunden. Am Start (höchster Punkt 829 m) kann es Ende April noch kühl sein {u}Einschätzung, ohne Quelle{/u}.',
     logistik: {
       empfehlung: '(c) ohne Caddy',
-      text: 'Sa mit dem RS 1 direkt nach Freudenstadt, So nach Hause radeln (bis zur Mündung in Kehl und zurück kommen 2 × 19 km dazu). Von allen Routen und Varianten die mit dem wenigsten Aufwand. Bei Zugausfall ist der Caddy Plan B (51 min nach Freudenstadt).',
+      text: 'Sa mit dem RS 1 direkt nach Freudenstadt, So zurück nach Offenburg radeln (bis zur Mündung in Kehl und zurück kommen 2 × 19 km dazu). Von allen Routen und Varianten die mit dem wenigsten Aufwand. Bei Zugausfall ist der Caddy Plan B (51 min nach Freudenstadt).',
       varianten: [
         ['(a) Caddy zum Start, Bahn zurück', 'Ergibt keinen Sinn: Der Caddy stünde in Freudenstadt und müsste am So nach der Tour geholt werden (Bahn ca. 1:30 h {g}geschätzt{/g} + 51 min Auto)'],
-        ['(b) Caddy zum Ziel', 'Gleich wie (c): Das Ziel ist Offenburg, der Caddy bleibt zu Hause'],
+        ['(b) Caddy zum Ziel', 'Gleich wie (c): Das Ziel ist Offenburg, der Caddy bleibt in Offenburg'],
         ['(c) ohne Caddy', 'Sa hin ca. 1:30 h, 0 Umstiege {g}geschätzt{/g}, Feiertagstakt {u}unsicher{/u}; zurück entfällt; Räder 0 € (Sa)'],
         ['(d) Vorschlag: Fr abends mit dem Caddy zum Start', 'Lohnt kaum: Der Caddy müsste am So aus Freudenstadt geholt werden (ca. 1:30 h Zug {g}geschätzt{/g} + 51 min). Einziger Nutzen: Start am Sa ohne volles Radabteil {u}Einschätzung{/u}'],
       ],
@@ -265,7 +265,7 @@ export const routes = [
     rueck: 'Bahn: Rastatt → Offenburg direkt, ca. 0:30 h {g}geschätzt{/g} · Caddy 40 min',
     fortsetzung: 'Passt, aber nur knapp zwei kurze Tage. Die Mündung ist „unspektakulär“ (Sackgasse an einer Kiesgrube). Danach Anschluss an den Rhein-Radweg ab Rastatt.',
     text: 'Durch das Murgtal im Nordschwarzwald: das enge Schönmünzachtal mit Felswänden, die Holzbrücke in Forbach, Schloss Eberstein, ein Felstunnel bei Kirschbaumwasen, Magnolien und Kastanien im unteren Tal. Weitgehend eben bis bergab, außerorts meist ohne Autoverkehr; Familienroute, Schwierigkeit „leicht“. Die Murgtalbahn fährt die ganze Strecke mit, ein Abbruch ist überall möglich.',
-    pro: ['Sehr leicht', 'Kurze Wege nach Hause', 'Bahn immer in der Nähe'],
+    pro: ['Sehr leicht', 'Kurze Wege zurück nach Offenburg', 'Bahn immer in der Nähe'],
     contra: ['Zu kurz für 2 × 60–70 km (höchstens ca. 90 km)', 'Am Ruhestein (über 900 m) kann Ende April noch Schnee liegen {u}Einschätzung, ohne Quelle{/u}'],
     april: 'Aktuelle Wegsperrungen stehen auf murgtal.org.',
     quellen: [
@@ -430,7 +430,7 @@ export const mama = {
     treffen: 'Sa Mittag in Rottweil (Altstadt über dem Tal, Radweg unten), So in Horb (Kaffee) oder Rottenburg (Mittag, ca. km 42 {g}geschätzt{/g}). Parkplätze am Radweg {u}nicht recherchiert{/u}.',
   },
   kinzig: {
-    passt: 'Bringt wenig: Die Kinzig braucht ohnehin keinen Caddy, das Ziel ist zu Hause. Mama wäre vor allem Gesellschaft.',
+    passt: 'Bringt wenig: Die Kinzig braucht ohnehin keinen Caddy, das Ziel ist der Ausgangspunkt Offenburg. Mama wäre vor allem Gesellschaft.',
     fahrten: [
       f('Sa früh', 'Offenburg → Freudenstadt, alle drei', 51, 'offenburg', 'freudenstadt'),
       f('Sa mittags', 'Freudenstadt → Alpirsbach', 20, 'freudenstadt', 'alpirsbach'),
