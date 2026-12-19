@@ -32,6 +32,8 @@ Ausflüge, [0004](0004-recherche-logistik-raeder-bahn-unterkunft.md) Logistik,
   **Radtage: Sa 1.5. (Feiertag) und So 2.5.2027** ([Idee 0008](0008-radtage-sa-so-recherche-anpassen.md)). Kernfrage: **welche Tour?**
 - Etappen **60–70 km** pro Tag, real meist ca. 80 km auf dem Tacho; 50 km sind zu wenig
   (Diktat 2026-12-19, [Idee 0010](0010-etappen-60-bis-70-km.md)).
+- Mama könnte Road Assistance sein: mit dem Caddy zum Start bringen, abends am Etappenort, am
+  Ziel abholen ([Idee 0003](0003-recherche-ausfluege-mutter.md), Diktat 2026-12-19).
 - Erst einmal geht es um die Radtour; die Ausflüge der Mutter kommen später.
 - Ergebnis per GitHub Pages erreichbar, aber zuerst die Recherche:
   [ADR 0005](../adrs/0005-publish-with-github-pages.md).

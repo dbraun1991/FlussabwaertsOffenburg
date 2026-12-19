@@ -67,6 +67,7 @@ flowchart TD
 
 | # | Idee | Value | Hinweis |
 |---|---|---|---|
+| [0003](0003-recherche-ausfluege-mutter.md) | Mama als Road Assistance: welche Tour, was tut sie an Start, Mitte, Ziel | 9 | |
 
 ## In Arbeit
 
@@ -83,7 +84,6 @@ flowchart TD
 | # | Idee | Value | Hinweis |
 |---|---|---|---|
 | [0001](0001-elternbesuch-radtour-grundidee.md) | Elternbesuch mit zweitägiger Flussradtour (Sammelidee) | – | aufgeteilt in 0002–0005 |
-| [0003](0003-recherche-ausfluege-mutter.md) | Recherche: Ausflüge für meine Mutter | 3 | zurückgestellt, erst die Radtour |
 | [0005](0005-planungsseite.md) | Planungsseite für die gewählte Route | 6 | nach 0007 und der Wahl |
 | [0006](0006-bahnzeiten-mit-fahrplan-pruefen.md) | Bahnzeiten der Top-3-Routen mit echtem Fahrplan prüfen | – | Runner, bei 0004: Bahnzeiten sind bisher geschätzt |
 
