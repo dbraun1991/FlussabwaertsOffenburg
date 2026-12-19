@@ -67,12 +67,13 @@ flowchart TD
 
 | # | Idee | Value | Hinweis |
 |---|---|---|---|
-| [0003](0003-recherche-ausfluege-mutter.md) | Mama als Road Assistance: welche Tour, was tut sie an Start, Mitte, Ziel | 9 | |
+| [0012](0012-autofahrt-ab-offenburg-km-und-zeit.md) | Autofahrt ab Offenburg: km/Zeit zu Start, Mitte, Ziel; Filter und Radius | 8 | nach 0003 |
 
 ## In Arbeit
 
 | # | Idee | Value | Seit |
 |---|---|---|---|
+| [0003](0003-recherche-ausfluege-mutter.md) | Mama als Road Assistance: welche Tour, was tut sie an Start, Mitte, Ziel | 9 | 2026-12-19 13:00 |
 
 ## Klärung nötig
 

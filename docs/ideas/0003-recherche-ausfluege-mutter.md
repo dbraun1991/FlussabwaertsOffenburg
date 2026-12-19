@@ -1,6 +1,6 @@
 # 0003: Mama als Road Assistance — welche Tour passt, was macht sie unterwegs?
 
-Status: Agent Ready · Value: 9 · Stand: 2026-12-19
+Status: In Arbeit (Runner, 2026-12-19 13:00) · Value: 9 · Stand: 2026-12-19
 Quelle: Diktat 2026-12-19, aus [Idee 0001](0001-elternbesuch-radtour-grundidee.md)
 Berührt: docs/recherche/mama-road-assistance.md (neu), docs/recherche/flussradtouren.md (nur Top-3-Abschnitt), src/routes.js, src/main.js, src/style.css, index.html, docs/ideas/README.md
 Konflikte: ADR 0004 (Transport) — gelöst: Caddy bleibt das Fahrzeug, jetzt mit Mama am Steuer als Begleitfahrzeug; Bahnvarianten bleiben als Alternative

@@ -203,6 +203,12 @@ bleibt, aber Tag 1 ist zu kurz, und mehr als ca. 109 km hat die Kinzig nicht.
 Schwächer: **Murg** (höchstens ca. 90 km, keine zwei Tage) und **Wutach** (Tag 2 zu kurz, Route folgt
 nicht dem Fluss).
 
+**Mit Mama als Road Assistance ([Idee 0003](../ideas/0003-recherche-ausfluege-mutter.md),
+[mama-road-assistance.md](mama-road-assistance.md)):** Fährt Mama den Caddy als Begleitfahrzeug, ändern sich
+die Top 3 **nicht**. Die Donau gewinnt am meisten, weil die lange Bahn-Rückfahrt (ca. 3:15 h, Umstieg)
+entfällt; sie hat auch das beste Angebot für Mama an Start, Mitte und Ziel. Die Kinzig verliert ihren
+Vorteil „ganz ohne Auto“ und bleibt Ersatz. Die Bahnvarianten bleiben die Alternative.
+
 **Was sich gegenüber vorher ändert:**
 
 - Donau: Ziel jetzt Riedlingen statt Sigmaringen, Etappenort Beuron statt Fridingen
