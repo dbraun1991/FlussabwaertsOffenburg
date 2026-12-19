@@ -9,14 +9,18 @@ Planning for the last weekend of April 2027 (around April 30): the user spends A
 Offenburg instead of Duisburg; their parents visit. The user and their father do a **two-day bike
 tour along a river**, 60–70 km per day planned (about 80 km on the odometer in practice), usually riding from source towards the mouth (they
 have done the Weser, Hase and Ems in stages). The mother does day trips meanwhile. Output: German
-research and ideas in `docs/`, a small Vite page (local `npm run dev`, later static build on GitHub Pages, [ADR 0006](docs/adrs/0006-vite-dev-server-static-build-for-pages.md)) that lets the father choose a route. Focus for now: the bike tour.
+research and ideas in `docs/`, a small Vite page (local `npm run dev`, static build deployed to GitHub Pages by a workflow, [ADR 0006](docs/adrs/0006-vite-dev-server-static-build-for-pages.md), [ADR 0007](docs/adrs/0007-project-home-github-repo-flussabwaertsoffenburg.md)) that lets the father choose a route. Repo: `dbraun1991/FlussabwaertsOffenburg` (public), live at https://dbraun1991.github.io/FlussabwaertsOffenburg/. Focus for now: the bike tour.
 
 ## Structure
 
 ```
 README.md            — German overview: what it is, how to start, how to use
+LICENSE              — MIT (code)
 AGENTS.md            — this file
 CLAUDE.md            — imports this file, so every Claude Code session here reads it
+index.html, src/     — the page (Vite entry; src/routes.js = content, main.js, style.css)
+package.json, vite.config.js — Vite project; node_modules/ and dist/ are gitignored
+.github/workflows/deploy-pages.yml — builds with Vite and deploys dist/ to GitHub Pages on push to main
 docs/ideas/          — German idea backlog: NNNN-kebab.md, README.md = backlog + template,
                        RUNNER.md = runner protocol (same in every project)
 docs/recherche/      — German research results
@@ -63,10 +67,10 @@ Read by `docs/ideas/RUNNER.md`. Keep them current.
 | Setting | Value |
 |---|---|
 | ADR folder | `docs/adrs/` |
-| Project ADRs | transport: [ADR 0004](docs/adrs/0004-transport-caddy-trailer-father-bike-by-train.md), Vite + later GitHub Pages: [ADR 0006](docs/adrs/0006-vite-dev-server-static-build-for-pages.md) (supersedes 0005) |
+| Project ADRs | transport: [ADR 0004](docs/adrs/0004-transport-caddy-trailer-father-bike-by-train.md), Vite + GitHub Pages: [ADR 0006](docs/adrs/0006-vite-dev-server-static-build-for-pages.md) (supersedes 0005), project home in this repo: [ADR 0007](docs/adrs/0007-project-home-github-repo-flussabwaertsoffenburg.md) |
 | Backlog ADRs | runner: [ADR 0001](docs/adrs/0001-idea-backlog-with-runner-agent.md), director: [ADR 0002](docs/adrs/0002-main-session-directs-the-backlog.md), parallel waves + lock: [ADR 0003](docs/adrs/0003-runner-parallel-waves-and-lock.md) |
-| Safety net | git, branch `main` (local, no remote yet): the runner commits each finished idea (`Idee NNNN: …`), never pushes |
-| Self-test | `npm run build` — must be green (once `package.json` exists; before that: none). Check links in changed files. |
+| Safety net | git, branch `main`, remote `origin` (GitHub, public): the runner commits each finished idea (`Idee NNNN: …`), early and in small steps, **never pushes** (pushing is the user's action) and never changes branches. No private data in the repo (ADR 0007). |
+| Self-test | `npm run build` — must be green (run `npm ci` first if `node_modules/` is missing). Check links in changed files. |
 
 Files: `.claude/commands/runner.md` (`/runner`), `.claude/statusline.py` + `.claude/settings.json`
 (status line, writes `.runner/limits.json`), `.runner/` (usage + per-idea backup),
