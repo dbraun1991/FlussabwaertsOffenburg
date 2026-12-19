@@ -67,7 +67,6 @@ flowchart TD
 
 | # | Idee | Value | Hinweis |
 |---|---|---|---|
-| [0011](0011-umzug-ins-github-repo.md) | Umzug ins GitHub-Repo FlussabwaertsOffenburg | 10 | ADR 0007, nie pushen |
 
 ## In Arbeit
 
@@ -92,6 +91,7 @@ flowchart TD
 
 | # | Idee | Value | Datum · Ergebnis |
 |---|---|---|---|
+| [0011](0011-umzug-ins-github-repo.md) | Umzug ins GitHub-Repo FlussabwaertsOffenburg | 10 | 2026-12-19 · Projekt in `FlussabwaertsOffenburg` (6 Commits, nicht gepusht), Pages-Workflow mit Vite-Build; alter Ordner ist Archiv |
 | [0010](0010-etappen-60-bis-70-km.md) | Etappen auf 60–70 km pro Tag auslegen | 10 | 2026-12-19 · Top 3 [Vorschlag] neu: Donau bis Riedlingen, Enz (neu), Neckar; Kinzig Ersatz |
 | [0009](0009-navigation-als-sidebar.md) | Navigation als Sidebar wie bei Ges-use | 8 | 2026-12-19 · breit Sidebar mit allen 6 Routen, schmal Menü-Knopf, aktueller Abschnitt hervorgehoben |
 | [0007](0007-auswahlseite-alle-routen.md) | Auswahlseite: alle Routen auf einer Seite (Vite) | 9 | 2026-12-19 · `npm run dev`: Karte, Vergleich der 6 Routen, Abschnitt pro Route |
