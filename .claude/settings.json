@@ -1,6 +1,6 @@
 {
   "statusLine": {
     "type": "command",
-    "command": "python3 /home/parrot/code/devland/radtour-offenburg/.claude/statusline.py"
+    "command": "python3 /home/parrot/code/devland/FlussabwaertsOffenburg/.claude/statusline.py"
   }
 }
