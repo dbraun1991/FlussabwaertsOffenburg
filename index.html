@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radtour April 2027 · Welche Tour nehmen wir?</title>
+<meta name="description" content="Zwei Tage an einem Fluss ab Offenburg, 60–70 km am Tag: sechs Routen im Vergleich.">
+<!-- Idee 0007: Auswahlseite. ADR 0006: Vite, kein Framework, Leaflet als einzige Bibliothek -->
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Radtour · Ende April 2027 · ab Offenburg</p>
+    <h1>Zwei Tage am Fluss: Welche Tour nehmen wir?</h1>
+    <p class="lead">
+      Papa und ich fahren zwei Tage Rad an einem Fluss, 60–70 km am Tag (auf dem Tacho werden es meist ca. 80), wie gewohnt
+      von der Quelle in Richtung Mündung. Weser, Hase und Ems haben wir so schon etappenweise
+      geschafft. Hier stehen sechs Flüsse, die von Offenburg aus gut erreichbar sind, nebeneinander.
+    </p>
+    <p class="termin">
+      <strong>Termin:</strong> Ihr kommt am <strong>Fr 30.4.2027</strong> nachmittags an.
+      Geradelt wird am <strong>Sa 1.5. (Feiertag) und So 2.5.2027</strong>, übernachtet am Etappenort.
+    </p>
+  </div>
+</header>
+
+<div class="seite"><!-- Idee 0009: breit zweispaltig (Sidebar | Inhalt), wie Ges-use Idee 0025 -->
+<nav class="seitennav" id="seitennav" aria-label="Abschnitte">
+  <button type="button" class="nav-knopf" aria-expanded="false" aria-controls="nav-liste" hidden><span class="striche" aria-hidden="true"></span>Abschnitte</button>
+  <ul id="nav-liste">
+    <li><a href="#hinweis">Hinweis zu den Zahlen</a></li>
+    <li><a href="#karte-abschnitt">Karte</a></li>
+    <li><a href="#ueberblick">Überblick</a></li>
+    <!-- Idee 0009: die sechs Routen fügt src/main.js hier aus routes.js ein -->
+    <li><a href="#bahn">Räder im Zug</a></li>
+    <li><a href="#frage">Welche Tour nehmen wir?</a></li>
+  </ul>
+</nav>
+
+<main id="main" tabindex="-1">
+  <section class="wrap hinweis" id="hinweis" aria-label="Hinweis zu den Zahlen">
+    <p>
+      <span class="badge g">geschätzt</span> und <span class="badge u">unsicher</span> markieren Werte,
+      die nicht sicher belegt sind. Das gilt vor allem für <strong>alle Bahnzeiten</strong>: Die Züge
+      sind belegt, die Minuten nicht. Sie werden noch mit dem echten Fahrplan geprüft (Idee 0006).
+      Caddy-Zeiten sind mit einem Routenplaner berechnet, ohne Anhänger und Verkehr.
+    </p>
+  </section>
+
+  <section class="wrap" id="karte-abschnitt">
+    <h2>Karte</h2>
+    <p class="sub">Start, Etappenort (Übernachtung) und Ziel jeder Route. Die Linien sind Luftlinien,
+      nicht der Radweg. Ein Klick auf eine Route führt zu ihrem Abschnitt.</p>
+    <div id="karte" role="region" aria-label="Karte der sechs Routen"></div>
+    <ul class="legende" id="legende"></ul>
+  </section>
+
+  <section class="wrap" id="ueberblick">
+    <h2>Überblick</h2>
+    <p class="sub"><strong>Vorschlag</strong> (keine Entscheidung): Donau, Enz und Neckar vorne,
+      Kinzig als Ersatz, Murg und Wutach schwächer. Geplant mit 60–70 km pro Tag; Kinzig und Murg sind dafür zu kurz. Tabelle seitlich wischen, wenn sie nicht passt.</p>
+    <div class="tabelle-scroll">
+      <table id="vergleich">
+        <thead>
+          <tr>
+            <th scope="col">Fluss</th>
+            <th scope="col">Strecke</th>
+            <th scope="col">Gesamt</th>
+            <th scope="col">2 Etappen</th>
+            <th scope="col">Höhenmeter</th>
+            <th scope="col">Belag</th>
+            <th scope="col">Hinweg</th>
+            <th scope="col">Rückweg</th>
+            <th scope="col">Quelle → Mündung?</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <div id="routen"></div>
+
+  <section class="wrap" id="bahn">
+    <h2>Räder im Zug</h2>
+    <table class="einfach" id="radmitnahme">
+      <thead><tr><th scope="col">Zug</th><th scope="col">Kosten pro Rad</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p>An beiden Radtagen (Sa = Feiertag, So) kosten die Räder in den Regionalzügen
+      <strong>nichts</strong>. Das Deutschlandticket enthält kein Rad, in BW ist das am Wochenende egal.</p>
+    <h3>Wochenende Sa 1.5. (Feiertag) und So 2.5.2027</h3>
+    <ul>
+      <li>Räder fahren Sa, So und an Feiertagen den ganzen Tag gratis mit.</li>
+      <li>Ob am Sa 1.5. der Samstags- oder der Feiertagsfahrplan gilt, war nicht zu finden
+        <span class="badge u">unsicher</span>. Am So gilt der Sonntagsfahrplan; der Sonntagstakt der
+        meisten Linien für die Rückfahrt ist <span class="badge u">unsicher</span>.</li>
+      <li>Der Freizeitexpress „Obere Donau“ fährt an Wochenenden von Mai bis Mitte Oktober; ob schon am
+        1. und 2.5., ist <span class="badge u">unsicher</span>.</li>
+      <li>Gratis heißt nicht reserviert: Feiertag plus Sonntag, die Radabteile dürften voll sein,
+        am So nachmittags auch durch Rückreisende. Also früh fahren, einen Zug Puffer einplanen,
+        Plan B haben <span class="badge u">Einschätzung, ohne Quelle</span>.</li>
+      <li>Die Nacht Sa → So früh buchen, weil Sa ein Feiertag mitten im langen Wochenende ist
+        <span class="badge u">Einschätzung, ohne Quelle</span>. Bett+Bike-Betriebe nehmen Radfahrer
+        auch für eine Nacht.</li>
+      <li>Zusatzvariante (d): Fr abends nach eurer Ankunft mit dem Caddy zum Start fahren und dort
+        übernachten. Passt gut zu Neckar und Enz, bei der Donau möglich, bei der Kinzig lohnt es kaum.</li>
+    </ul>
+    <p class="quellen-kurz" id="radmitnahme-quellen"></p>
+  </section>
+
+  <section class="wrap frage" id="frage">
+    <h2>Welche Tour nehmen wir?</h2>
+    <p>Hier ist nichts entschieden. Sag Bescheid, welche dir am besten gefällt.</p>
+  </section>
+</main>
+</div>
+
+<footer class="wrap">
+  <p>Alle Angaben stammen aus der Recherche im Projekt (docs/recherche/), Stand 19.12.2026.
+    Karte: © OpenStreetMap-Mitwirkende.</p>
+</footer>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
